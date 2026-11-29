@@ -24290,11 +24290,511 @@ Hash routes: #YYYY-MM-DD and #YYYY-MM-DD/NN (story). These are permanent keepabl
       },
       "exceptions": []
     }
+  },
+{
+  "date": "2026-11-29",
+  "issueTitle": "Cloud security, oil quotas and public costs",
+  "displayDate": "Sunday, November 29, 2026",
+  "shortDate": "Nov 29",
+  "title": "Daily Briefing",
+  "deck": "The Air Force assesses a breach of its flagship cloud platform. OPEC+ confronts divided oil-capacity claims, initial Iowa tests show no detonation-linked lead in water, a Medicare drug-pricing model takes legal effect, and North Carolina's temporary fuel-tax suspension nears its end.",
+  "readTime": "8 min read",
+  "stories": [
+    {
+      "number": "01",
+      "category": "Technology · cybersecurity and military cloud infrastructure",
+      "art": "infrastructure",
+      "title": "Air Force investigates a Cloud One breach as public accounts diverge on scope",
+      "summary": [
+        "Hackers penetrated the U.S. Air Force's Cloud One environment. Reuters reported that the intrusion was found during an upgrade, that some migrations and application updates were paused, and that one source described access to the cloud control plane. The identity of the attackers, the vulnerability and whether data were stolen remain unknown.",
+        "A later Associated Press account, citing a person familiar with the incident, said the breach began earlier in 2026, had been mitigated and did not affect mission-critical or classified systems. The Air Force has not publicly confirmed the operational details; it says it does not discuss the security posture of specific systems."
+      ],
+      "why": "Cloud One supplies shared infrastructure for personnel, logistics and mission applications. A control-plane compromise can create risk across many tenants, but the divergent accounts make it important to separate confirmed intrusion from unverified claims about damage. The incident is therefore both a security event and a test of evidence, segmentation and continuity in concentrated federal cloud services.",
+      "implications": [
+        [
+          "Cybersecurity",
+          "Shared military clouds need strong identity isolation, control-plane telemetry, rapid credential revocation and recovery plans that do not depend on the compromised administrative layer. A multi-provider architecture does not by itself eliminate common-management risk."
+        ],
+        [
+          "Defense operations",
+          "Paused migrations and blocked updates can create their own operational exposure even when classified networks are untouched. A credible after-action account will need to distinguish platform access, tenant access, data loss and actual mission effects."
+        ]
+      ],
+      "sources": [
+        [
+          "Reuters · breach report and Air Force response, November 27",
+          "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/"
+        ],
+        [
+          "Associated Press · later account of scope and mitigation, November 29",
+          "https://apnews.com/article/ea8437e0d7d1017838713ef11c984f82"
+        ],
+        [
+          "U.S. Air Force · Cloud One service description and hosted-system counts",
+          "https://software.af.mil/"
+        ],
+        [
+          "Government Accountability Office · federal cloud procurement and Cloud One context, July 2026",
+          "https://www.gao.gov/products/gao-26-107530"
+        ]
+      ],
+      "editorial": {
+        "domain": "technology",
+        "entities": [
+          "U.S. Air Force",
+          "Cloud One",
+          "U.S. Cyber Command",
+          "Leidos"
+        ],
+        "disputes": [
+          "reported operational disruption versus the Air Force-linked assessment that critical and classified systems were not affected"
+        ],
+        "technologies": [
+          "military cloud computing",
+          "cloud control planes",
+          "identity and access management",
+          "cyber incident response"
+        ],
+        "industries": [
+          "defense",
+          "cloud computing",
+          "federal information technology"
+        ],
+        "geographies": [
+          "United States"
+        ],
+        "mechanisms": [
+          "software vulnerability exploitation",
+          "administrator-rights restriction",
+          "migration pause",
+          "Cyber Command mitigation"
+        ],
+        "questions": [
+          "How should a military cloud limit blast radius and prove mission continuity after a control-plane intrusion?"
+        ]
+      }
+    },
+    {
+      "number": "02",
+      "category": "Economy · energy markets and oil supply",
+      "art": "economy",
+      "title": "OPEC+ confronts its 2027 quota split with oil output expected to stay frozen",
+      "summary": [
+        "OPEC+ ministers are meeting on November 29 with an agreement in principle to keep first-quarter 2027 production targets unchanged, Reuters reported. The group had planned to use its first independent review of members' sustainable production capacity to set new baselines, but Iraq and Kazakhstan challenged assessments they considered too low.",
+        "The decision is being made under unusually wide uncertainty. The war with Iran has disrupted Gulf production and exports, oil has traded above $100 a barrel, and Rystad Energy projects that a global surplus could reach 5 million barrels a day in 2027 if supply recovers. The meeting had not produced a final public statement when this edition closed."
+      ],
+      "why": "Holding targets would postpone rather than solve the dispute over whose capacity claims determine future market share. The unresolved baseline matters for oil prices, transport costs and inflation: quotas can be binding in a recovered market even when war damage currently keeps actual output below them.",
+      "implications": [
+        [
+          "Energy markets",
+          "An unchanged first-quarter target limits an immediate policy surprise, but price risk remains dominated by the path of Gulf exports and the credibility of each member's production claim."
+        ],
+        [
+          "Institutional cohesion",
+          "The United Arab Emirates' departure and public objections from Iraq and Kazakhstan show that quota design is also a rent-allocation problem. A technically independent capacity review cannot settle it unless members accept the measurement and distributional consequences."
+        ]
+      ],
+      "sources": [
+        [
+          "Reuters · November 29 meeting, agreement in principle and capacity dispute",
+          "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/"
+        ],
+        [
+          "OPEC · June mandate for the 2027 capacity assessment and November 29 meeting",
+          "https://www.opec.org/pr-detail/605-7-june-2026.html"
+        ],
+        [
+          "OPEC · November 1 decision and preceding production levels",
+          "https://www.opec.org/pr-detail/620-1-november-2026.html"
+        ],
+        [
+          "Washington Post · member divisions and 2027 quota stakes, November 29",
+          "https://www.washingtonpost.com/world/2026/11/29/opec-set-oil-production-targets-2027-amid-internal-divisions/"
+        ]
+      ],
+      "editorial": {
+        "domain": "economy",
+        "entities": [
+          "OPEC+",
+          "Saudi Arabia",
+          "Russia",
+          "Iraq",
+          "Kazakhstan"
+        ],
+        "disputes": [
+          "member production claims versus common quota discipline amid war-related uncertainty"
+        ],
+        "technologies": [
+          "oil production capacity assessment",
+          "petroleum export infrastructure"
+        ],
+        "industries": [
+          "oil and gas",
+          "shipping",
+          "transport fuels"
+        ],
+        "geographies": [
+          "Middle East",
+          "Russia",
+          "Central Asia",
+          "global oil market"
+        ],
+        "mechanisms": [
+          "production quotas",
+          "capacity review",
+          "voluntary supply adjustments",
+          "ministerial coordination"
+        ],
+        "questions": [
+          "Can OPEC+ set credible 2027 quotas before it resolves disputed capacity estimates and wartime export uncertainty?"
+        ]
+      }
+    },
+    {
+      "number": "03",
+      "category": "Environment · public health and hazardous waste",
+      "art": "climate",
+      "title": "Initial tests find no lead increase in water after Iowa ammunition-plant detonation",
+      "summary": [
+        "The Environmental Protection Agency reported that 64 initial post-detonation samples from drinking-water sources and recreational waters showed no lead attributable to the Army's November 25 destruction of 68 barrels of degraded lead azide at the Iowa Army Ammunition Plant. Real-time monitors also recorded no detectable airborne lead for 30 consecutive hours.",
+        "Those are early results, not a complete clearance. EPA collected more than 3,200 pre- and post-detonation samples and is still validating tap-water, soil, indoor and outdoor dust, and additional air data. Some pre-existing lead was present in water before the blast, which is why paired sampling matters for attribution."
+      ],
+      "why": "The first measurements reduce one immediate concern while leaving the broader environmental-health assessment open. They also materially change the earlier story: the central question is no longer whether a court will allow the disposal, but whether observed post-event exposures differ from the pre-event baseline.",
+      "implications": [
+        [
+          "Environmental health",
+          "Public interpretation should separate non-detection in the released samples from proof of no effect anywhere. Soil and dust results are especially important because lead exposure can persist on surfaces even when air monitors and source water show no increase."
+        ],
+        [
+          "Risk governance",
+          "Emergency hazardous-waste decisions gain legitimacy when agencies publish geolocated methods, baselines and laboratory results quickly. The same transparency can reveal pre-existing contamination that requires a different response."
+        ]
+      ],
+      "sources": [
+        [
+          "EPA · additional water results and sampling totals, November 28",
+          "https://www.epa.gov/newsreleases/new-lab-results-epa-provides-public-update-latest-sample-results-regarding-armys"
+        ],
+        [
+          "EPA · initial drinking-water results and methods, November 28",
+          "https://www.epa.gov/newsreleases/epa-releases-initial-water-source-lab-results-indicating-wednesdays-controlled"
+        ],
+        [
+          "EPA · site, emergency permit and public data links",
+          "https://www.epa.gov/ia/iowa-army-ammunition-plant-middletown-iowa-3"
+        ]
+      ],
+      "editorial": {
+        "domain": "environment",
+        "entities": [
+          "U.S. Environmental Protection Agency",
+          "U.S. Army",
+          "Iowa Army Ammunition Plant"
+        ],
+        "disputes": [
+          "controlled in-place disposal versus community concern about lead exposure"
+        ],
+        "technologies": [
+          "lead-azide disposal",
+          "real-time air monitoring",
+          "environmental laboratory sampling"
+        ],
+        "industries": [
+          "defense munitions",
+          "hazardous-waste management",
+          "drinking-water systems"
+        ],
+        "geographies": [
+          "Iowa",
+          "Mississippi River watershed",
+          "United States"
+        ],
+        "mechanisms": [
+          "emergency hazardous-waste permit",
+          "controlled detonation",
+          "paired pre- and post-event sampling",
+          "public data release"
+        ],
+        "questions": [
+          "Do the complete post-detonation data show that the Army's disposal method avoided meaningful off-site lead exposure?"
+        ],
+        "materialDevelopment": {
+          "evidenceUrl": "https://www.epa.gov/newsreleases/new-lab-results-epa-provides-public-update-latest-sample-results-regarding-armys",
+          "previousStatus": "The November 24 edition reported that an appeals court had allowed the planned detonation, while the resulting environmental exposure remained unknown.",
+          "newStatus": "The detonation is complete and EPA has released 64 initial water results showing no lead attributable to it, alongside 30 hours of zero-detect real-time airborne-lead readings; most laboratory results remain pending.",
+          "reason": "Primary measurements change the story from a legal authorization and modeled risk to an observed, still-incomplete environmental outcome."
+        }
+      }
+    },
+    {
+      "number": "04",
+      "category": "U.S. policy · Medicare and prescription-drug pricing",
+      "art": "government",
+      "title": "Medicare's international drug-price benchmark takes legal effect",
+      "summary": [
+        "The final rule for the Centers for Medicare and Medicaid Services' Global Benchmark for Efficient Drug Pricing Model takes effect November 30. The mandatory experiment will use rebates when selected, high-spending Medicare Part B drugs cost more than an international benchmark; it launches January 1, with reduced beneficiary coinsurance scheduled to begin April 1 in selected areas.",
+        "GLOBE covers a subset of clinician-administered drugs in oncology, rheumatology, immunology, ophthalmology and endocrinology that exceed $100 million in annual Original Medicare spending. CMS excluded biosimilars and their reference products once competition begins, orphan-only drugs, plasma products and certain cell and gene therapies."
+      ],
+      "why": "The model moves international reference pricing from a political proposal into an executable, randomized Medicare test. Because it covers roughly 25% of Original Medicare beneficiaries and preserves a comparison group, the policy can measure savings and access effects more credibly than a nationwide change—but its geographic design also creates unequal near-term treatment.",
+      "implications": [
+        [
+          "Household and public costs",
+          "If benchmark-linked rebates lower the net price, selected beneficiaries should face lower coinsurance and the Medicare trust fund should receive larger rebates. Effects will depend on which drugs and geographic areas CMS selects."
+        ],
+        [
+          "Pharmaceutical markets",
+          "Manufacturers may respond through launch timing, international net prices, rebates or portfolio choices. The experiment must watch for reduced access, provider incentives and price shifting rather than counting gross rebates alone."
+        ]
+      ],
+      "sources": [
+        [
+          "CMS · GLOBE model design, scope and timeline",
+          "https://www.cms.gov/priorities/innovation/innovation-models/globe"
+        ],
+        [
+          "Federal Register · final rule effective November 30",
+          "https://www.federalregister.gov/documents/2026/10/02/2026-20281/global-benchmark-for-efficient-drug-pricing-globe-model"
+        ],
+        [
+          "CMS · final-rule announcement and exclusions, September 30",
+          "https://www.cms.gov/newsroom/press-releases/cms-finalizes-new-mandatory-drug-payment-model-deliver-lower-drug-prices-beneficiaries-original"
+        ]
+      ],
+      "editorial": {
+        "domain": "policy",
+        "entities": [
+          "Centers for Medicare and Medicaid Services",
+          "Medicare beneficiaries",
+          "pharmaceutical manufacturers"
+        ],
+        "disputes": [
+          "lower public and patient drug costs versus manufacturer concerns about mandatory international benchmarking and access"
+        ],
+        "technologies": [
+          "oncology biologics",
+          "Part B clinician-administered drugs",
+          "health-payment analytics"
+        ],
+        "industries": [
+          "pharmaceuticals",
+          "health insurance",
+          "clinical care"
+        ],
+        "geographies": [
+          "United States",
+          "economically comparable countries"
+        ],
+        "mechanisms": [
+          "mandatory demonstration model",
+          "international reference pricing",
+          "manufacturer rebates",
+          "randomized geographic evaluation"
+        ],
+        "questions": [
+          "Can an international benchmark lower Medicare and beneficiary costs without reducing access or shifting prices elsewhere?"
+        ]
+      }
+    },
+    {
+      "number": "05",
+      "category": "North Carolina · public finance and transportation",
+      "art": "economy",
+      "title": "North Carolina's temporary fuel-tax suspension reaches its final day",
+      "summary": [
+        "North Carolina's temporary zero rate for the motor-fuel excise tax expires after November 30. Unless the law changes, the state's published 2026 rate of 41 cents per gallon resumes December 1 for gasoline, diesel and alternative fuels that are ordinarily subject to the tax.",
+        "Session Law 2026-62 suspended the tax from October 10 through November 30 and directed transfers from the Stabilization and Inflation Reserve to hold harmless the Highway Fund, Highway Trust Fund and several environmental and navigation accounts. Separate relief for specified highway use of dyed diesel continues through December 31."
+      ],
+      "why": "The expiration shifts road-funding costs back to motorists after a seven-week household-price intervention. Pump prices may not rise by exactly 41 cents on one day because inventories, wholesale costs and retailer margins adjust at different times, but the statutory tax liability and its incidence return.",
+      "implications": [
+        [
+          "Public finance",
+          "The reserve transfer kept transportation and environmental accounts whole during the holiday. Repeated suspensions would turn a temporary price intervention into an ongoing claim on general reserves and weaken the link between road use and road finance."
+        ],
+        [
+          "Households and business",
+          "Motorists, carriers and fuel suppliers face the restored rate, while qualified farmers, loggers, fishers and wildlife managers retain the narrower dyed-diesel exemption through year-end. Clear invoicing matters because the tax is embedded in retail fuel costs."
+        ]
+      ],
+      "sources": [
+        [
+          "North Carolina Department of Revenue · suspension dates and administration",
+          "https://www.ncdor.gov/taxes-forms/motor-fuels-tax/important-notices-and-frequently-asked-questions-about-motor-fuels-tax/important-notice-temporary-suspension-motor-fuel-excise-tax-and-dyed-diesel-enforcement"
+        ],
+        [
+          "North Carolina General Assembly · Session Law 2026-62",
+          "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/2025-2026/SL2026-62.html"
+        ],
+        [
+          "North Carolina Department of Revenue · published 2026 motor-fuel tax rate",
+          "https://www.ncdor.gov/taxes-forms/motor-fuels-tax/motor-fuels-tax-rates"
+        ],
+        [
+          "North Carolina Department of Revenue · November 23 carrier guidance",
+          "https://www.ncdor.gov/important-notice-reporting-guidance-motor-carriers-during-motor-fuel-tax-suspension"
+        ]
+      ],
+      "editorial": {
+        "domain": "regional",
+        "feature": "north-carolina",
+        "entities": [
+          "North Carolina Department of Revenue",
+          "North Carolina General Assembly",
+          "North Carolina motorists"
+        ],
+        "disputes": [
+          "temporary fuel-price relief versus stable user-fee financing for transportation and environmental funds"
+        ],
+        "technologies": [
+          "motor-fuel tax administration",
+          "fuel retail systems"
+        ],
+        "industries": [
+          "transportation",
+          "fuel retail",
+          "agriculture",
+          "public finance"
+        ],
+        "geographies": [
+          "North Carolina"
+        ],
+        "mechanisms": [
+          "temporary excise-tax suspension",
+          "Inflation Reserve transfers",
+          "statutory expiration",
+          "dyed-diesel exemption"
+        ],
+        "questions": [
+          "How should North Carolina balance short-term fuel-price relief with transparent and durable transportation finance?"
+        ]
+      }
+    }
+  ],
+  "signalTitle": "Five developments without a single policy thread",
+  "signal": [
+    "These stories do not resolve into one theme. Cloud One is an incident-response and military-continuity problem; OPEC+ is allocating market share under wartime uncertainty; Iowa's detonation is now an empirical exposure question; GLOBE is a health-payment experiment; and North Carolina is ending a temporary tax holiday.",
+    "The useful discipline across them is to keep status precise. A confirmed intrusion is not a confirmed mission failure. An agreement in principle is not a final OPEC statement. Initial non-detections are not a complete environmental clearance. A rule taking effect is not evidence that its model will work. A tax's statutory return does not dictate the exact one-day pump-price change."
+  ],
+  "editorialSelection": {
+    "historyDates": [
+      "2026-11-28",
+      "2026-11-27",
+      "2026-11-26",
+      "2026-11-25",
+      "2026-11-24",
+      "2026-11-23",
+      "2026-11-22"
+    ],
+    "assessments": [
+      {
+        "number": "01",
+        "title": "Air Force investigates a Cloud One breach as public accounts diverge on scope",
+        "rawPenalty": 9.285714285714288,
+        "penalty": 9.285714285714288,
+        "override": false,
+        "development": null,
+        "matchedDates": [
+          "2026-11-28",
+          "2026-11-27",
+          "2026-11-26",
+          "2026-11-25",
+          "2026-11-24",
+          "2026-11-23",
+          "2026-11-22"
+        ]
+      },
+      {
+        "number": "02",
+        "title": "OPEC+ confronts its 2027 quota split with oil output expected to stay frozen",
+        "rawPenalty": 7.571428571428571,
+        "penalty": 7.571428571428571,
+        "override": false,
+        "development": null,
+        "matchedDates": [
+          "2026-11-28",
+          "2026-11-27",
+          "2026-11-26",
+          "2026-11-25",
+          "2026-11-24",
+          "2026-11-23",
+          "2026-11-22"
+        ]
+      },
+      {
+        "number": "03",
+        "title": "Initial tests find no lead increase in water after Iowa ammunition-plant detonation",
+        "rawPenalty": 12.428571428571427,
+        "penalty": 0,
+        "override": true,
+        "development": {
+          "evidenceUrl": "https://www.epa.gov/newsreleases/new-lab-results-epa-provides-public-update-latest-sample-results-regarding-armys",
+          "previousStatus": "The November 24 edition reported that an appeals court had allowed the planned detonation, while the resulting environmental exposure remained unknown.",
+          "newStatus": "The detonation is complete and EPA has released 64 initial water results showing no lead attributable to it, alongside 30 hours of zero-detect real-time airborne-lead readings; most laboratory results remain pending.",
+          "reason": "Primary measurements change the story from a legal authorization and modeled risk to an observed, still-incomplete environmental outcome."
+        },
+        "matchedDates": [
+          "2026-11-28",
+          "2026-11-27",
+          "2026-11-26",
+          "2026-11-25",
+          "2026-11-24",
+          "2026-11-23",
+          "2026-11-22"
+        ]
+      },
+      {
+        "number": "04",
+        "title": "Medicare's international drug-price benchmark takes legal effect",
+        "rawPenalty": 8.571428571428573,
+        "penalty": 8.571428571428573,
+        "override": false,
+        "development": null,
+        "matchedDates": [
+          "2026-11-28",
+          "2026-11-27",
+          "2026-11-26",
+          "2026-11-25",
+          "2026-11-24",
+          "2026-11-23",
+          "2026-11-22"
+        ]
+      },
+      {
+        "number": "05",
+        "title": "North Carolina's temporary fuel-tax suspension reaches its final day",
+        "rawPenalty": 11.428571428571429,
+        "penalty": 11.428571428571429,
+        "override": false,
+        "development": null,
+        "matchedDates": [
+          "2026-11-28",
+          "2026-11-27",
+          "2026-11-26",
+          "2026-11-25",
+          "2026-11-24",
+          "2026-11-23",
+          "2026-11-22"
+        ]
+      }
+    ],
+    "diversity": {
+      "counts": {
+        "technology": 1,
+        "economy": 1,
+        "environment": 1,
+        "policy": 1,
+        "regional": 1
+      },
+      "warnings": [],
+      "exception": null,
+      "needsEditorialDecision": false
+    },
+    "exceptions": []
   }
+}
 ]
 }
 </script>
-<script src="artwork-archive.js?v=5560e1615b2e"></script>
+<script src="artwork-archive.js?v=64e3a2793cf1"></script>
 <script src="artwork.js?v=04d711e222e1"></script>
 <script>
 (function(){

@@ -3580,6 +3580,68 @@
         "seed": 4197442090,
         "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Frequent North Carolina bus routes connect Triangle employment centers\"><title>National data show rapid Triangle bus-ridership growth</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-11-28-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-11-28-05)\"><path d=\"M75 130H265V520H75Z\" fill=\"#1b4a6b\"/><path d=\"M110 195H230M110 270H230M110 345H230M110 420H205\" stroke=\"#f4ead7\" stroke-width=\"19\"/><path d=\"M265 315H385V165H515M385 315V475H515\" fill=\"none\" stroke=\"#2c241d\" stroke-width=\"28\"/><circle cx=\"385\" cy=\"315\" r=\"52\" fill=\"#c98a12\"/><path d=\"M515 105H735V255H515Z\" fill=\"#1d5f47\"/><path d=\"M515 385H735V535H515Z\" fill=\"#7a1f33\"/><path d=\"M555 180H695M555 460H695\" stroke=\"#f4ead7\" stroke-width=\"21\"/><path d=\"M515 165H555M515 475H555\" stroke=\"#c4452c\" stroke-width=\"27\"/><g fill=\"#7c5a3e\"><circle cx=\"315\" cy=\"315\" r=\"17\"/><circle cx=\"455\" cy=\"315\" r=\"17\"/></g></g></svg>"
       }
+    },
+    "2026-11-29": {
+      "01": {
+        "version": 2,
+        "date": "2026-11-29",
+        "number": "01",
+        "category": "Technology · cybersecurity and military cloud infrastructure",
+        "topic": "infrastructure",
+        "title": "Air Force investigates a Cloud One breach as public accounts diverge on scope",
+        "composition": "military-cloud-control-plane",
+        "signature": "plate:military-cloud-control-plane",
+        "seed": 117121208,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A military cloud control plane is isolated from separate mission and personnel systems\"><title>Air Force investigates a Cloud One breach as public accounts diverge on scope</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-11-29-01\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-11-29-01)\"><path d=\"M70 105H325V535H70Z\" fill=\"#2c241d\"/><path d=\"M105 170H290M105 245H290M105 320H290M105 395H250\" stroke=\"#f4ead7\" stroke-width=\"21\"/><path d=\"M325 315H420\" stroke=\"#c4452c\" stroke-width=\"31\"/><path d=\"M420 205L505 145L590 205V390Q505 475 420 390Z\" fill=\"#7a1f33\"/><path d=\"M470 305L495 330L545 270\" fill=\"none\" stroke=\"#f4ead7\" stroke-width=\"21\"/><path d=\"M590 260H720V115H590ZM590 370H720V525H590Z\" fill=\"#1b4a6b\"/><path d=\"M620 180H690M620 450H690\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M505 145V80\" stroke=\"#c98a12\" stroke-width=\"22\" stroke-dasharray=\"15 12\"/></g></svg>"
+      },
+      "02": {
+        "version": 2,
+        "date": "2026-11-29",
+        "number": "02",
+        "category": "Economy · energy markets and oil supply",
+        "topic": "energy",
+        "title": "OPEC+ confronts its 2027 quota split with oil output expected to stay frozen",
+        "composition": "oil-quota-capacity-scale",
+        "signature": "plate:oil-quota-capacity-scale",
+        "seed": 2589533819,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Oil capacity claims balance against a shared production quota\"><title>OPEC+ confronts its 2027 quota split with oil output expected to stay frozen</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-11-29-02\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-11-29-02)\"><path d=\"M75 505H725\" stroke=\"#2c241d\" stroke-width=\"23\"/><path d=\"M190 505V235M610 505V235\" stroke=\"#7c5a3e\" stroke-width=\"25\"/><path d=\"M105 235H275M525 235H695\" stroke=\"#7c5a3e\" stroke-width=\"25\"/><path d=\"M120 255Q190 390 260 255Z\" fill=\"#1b4a6b\"/><path d=\"M540 255Q610 445 680 255Z\" fill=\"#1d5f47\"/><path d=\"M400 95V500\" stroke=\"#2c241d\" stroke-width=\"28\"/><path d=\"M190 170H610\" stroke=\"#c98a12\" stroke-width=\"30\"/><circle cx=\"400\" cy=\"170\" r=\"48\" fill=\"#7a1f33\"/><path d=\"M350 360H450V515H350Z\" fill=\"#2c241d\"/><path d=\"M370 410H430M370 460H430\" stroke=\"#f4ead7\" stroke-width=\"16\"/><path d=\"M315 115H485\" stroke=\"#c4452c\" stroke-width=\"18\" stroke-dasharray=\"24 14\"/></g></svg>"
+      },
+      "03": {
+        "version": 2,
+        "date": "2026-11-29",
+        "number": "03",
+        "category": "Environment · public health and hazardous waste",
+        "topic": "climate",
+        "title": "Initial tests find no lead increase in water after Iowa ammunition-plant detonation",
+        "composition": "lead-water-sampling-grid",
+        "signature": "plate:lead-water-sampling-grid",
+        "seed": 3697327690,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Paired water samples compare pre- and post-detonation lead readings\"><title>Initial tests find no lead increase in water after Iowa ammunition-plant detonation</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-11-29-03\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-11-29-03)\"><path d=\"M60 155H340V525H60Z\" fill=\"#1b4a6b\"/><path d=\"M100 225H300M100 315H300M100 405H300\" stroke=\"#f4ead7\" stroke-width=\"22\"/><g fill=\"#c98a12\" stroke=\"#2c241d\" stroke-width=\"10\"><circle cx=\"140\" cy=\"225\" r=\"28\"/><circle cx=\"255\" cy=\"315\" r=\"28\"/><circle cx=\"165\" cy=\"405\" r=\"28\"/></g><path d=\"M340 335H440\" stroke=\"#c4452c\" stroke-width=\"30\"/><path d=\"M440 105H735V535H440Z\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"20\"/><path d=\"M480 180H685M480 255H685M480 330H650\" stroke=\"#7c5a3e\" stroke-width=\"18\"/><path d=\"M505 440H555L585 395L620 470L675 365\" fill=\"none\" stroke=\"#1d5f47\" stroke-width=\"22\"/><circle cx=\"700\" cy=\"120\" r=\"46\" fill=\"#7a1f33\"/><path d=\"M675 120H725M700 95V145\" stroke=\"#f4ead7\" stroke-width=\"13\"/></g></svg>"
+      },
+      "04": {
+        "version": 2,
+        "date": "2026-11-29",
+        "number": "04",
+        "category": "U.S. policy · Medicare and prescription-drug pricing",
+        "topic": "government",
+        "title": "Medicare's international drug-price benchmark takes legal effect",
+        "composition": "medicare-drug-benchmark",
+        "signature": "plate:medicare-drug-benchmark",
+        "seed": 3742340,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A Medicare drug price is compared with an international benchmark and rebate path\"><title>Medicare&#39;s international drug-price benchmark takes legal effect</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-11-29-04\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-11-29-04)\"><path d=\"M65 120H315V515H65Z\" fill=\"#1b4a6b\"/><path d=\"M105 190H275M105 265H275M105 340H235\" stroke=\"#f4ead7\" stroke-width=\"20\"/><path d=\"M315 315H405\" stroke=\"#c98a12\" stroke-width=\"31\"/><circle cx=\"470\" cy=\"315\" r=\"74\" fill=\"#7a1f33\"/><path d=\"M435 315H505M470 280V350\" stroke=\"#f4ead7\" stroke-width=\"19\"/><path d=\"M544 315H615V175H730M615 315V470H730\" fill=\"none\" stroke=\"#2c241d\" stroke-width=\"27\"/><path d=\"M650 115H750V235H650ZM650 410H750V530H650Z\" fill=\"#1d5f47\"/><path d=\"M675 175H725M675 470H725\" stroke=\"#f4ead7\" stroke-width=\"16\"/><path d=\"M420 505H550\" stroke=\"#c4452c\" stroke-width=\"25\" stroke-dasharray=\"23 14\"/></g></svg>"
+      },
+      "05": {
+        "version": 2,
+        "date": "2026-11-29",
+        "number": "05",
+        "category": "North Carolina · public finance and transportation",
+        "topic": "energy",
+        "title": "North Carolina's temporary fuel-tax suspension reaches its final day",
+        "composition": "nc-fuel-tax-expiry",
+        "signature": "plate:nc-fuel-tax-expiry",
+        "seed": 941848126,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A North Carolina fuel-tax holiday crosses an expiration line into restored road funding\"><title>North Carolina&#39;s temporary fuel-tax suspension reaches its final day</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-11-29-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-11-29-05)\"><path d=\"M70 145H290V520H70Z\" fill=\"#1b4a6b\"/><path d=\"M105 190H255V295H105Z\" fill=\"#f4ead7\"/><path d=\"M290 245H345V430Q345 470 390 430V205L355 155\" fill=\"none\" stroke=\"#2c241d\" stroke-width=\"23\"/><path d=\"M430 95V555\" stroke=\"#7a1f33\" stroke-width=\"25\" stroke-dasharray=\"34 18\"/><path d=\"M500 145H730V520H500Z\" fill=\"#1d5f47\"/><path d=\"M535 210H695M535 285H695M535 360H650\" stroke=\"#f4ead7\" stroke-width=\"20\"/><path d=\"M535 450H695\" stroke=\"#c98a12\" stroke-width=\"27\"/><path d=\"M360 485H500\" stroke=\"#c4452c\" stroke-width=\"29\"/><circle cx=\"610\" cy=\"100\" r=\"42\" fill=\"#7c5a3e\"/></g></svg>"
+      }
     }
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.FieldBriefArtworkArchive=archive;})(typeof window==='object'?window:{});

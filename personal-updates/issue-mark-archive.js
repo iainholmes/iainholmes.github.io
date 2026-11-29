@@ -2805,5 +2805,38 @@
       "recentWindow": 3
     },
     "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 061: AI agents / sampling\"><title>Field Brief · 061 · AI agents / sampling</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(70 110) scale(1.75)\"><circle cx=\"50\" cy=\"50\" r=\"44\" fill=\"#8a2a36\"/><path d=\"M24 16V84M50 6V94M76 16V84M14 27H86M6 52H94M16 77H84\" stroke=\"#f1e6d0\" stroke-width=\"5\"/></g><g transform=\"translate(265 270) scale(2.75)\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><path d=\"M12 50H50V12\" fill=\"none\" stroke=\"#8a2a36\" stroke-width=\"8\"/><circle cx=\"66\" cy=\"66\" r=\"9\" fill=\"#c5ad88\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 061 / 2026-11-28</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">AI agents / sampling</text></g></svg>"
+  },
+  "fb:2026-11-29": {
+    "key": "fb",
+    "date": "2026-11-29",
+    "no": "062",
+    "identity": "Field Brief",
+    "theme": "institutions",
+    "framing": "The Air Force assesses a breach of its flagship cloud platform. OPEC+ confronts divided oil-capacity claims, initial Iowa tests show no detonation-linked lead in water, a Medicare drug-pricing model takes legal effect, and North Carolina's temporary fuel-tax suspension nears its end. Five developments without a single policy thread These stories do not resolve into one theme. Cloud One is an incident-response and military-continuity problem; OPEC+ is allocating market share under wartime uncertainty; Iowa's detonation is now an empirical exposure question; GLOBE is a health-payment experiment; and North Carolina is ending a temporary tax holiday. The useful discipline across them is to keep status precise. A confirmed intrusion is not a confirmed mission failure. An agreement in principle is not a final OPEC statement. Initial non-detections are not a complete environmental clearance. A rule taking effect is not evidence that its model will work. A tax's statutory return does not dictate the exact one-day pump-price change.",
+    "version": 6,
+    "subject": "capacity",
+    "composition": "study-central-boundary-control-loop-comparison-pair-shared-load",
+    "signature": "issue:study-central-boundary-control-loop-comparison-pair-shared-load",
+    "phrase": "Cloud security / limits & scope",
+    "seed": 1725731482,
+    "geometry": "<g transform=\"translate(65 175) scale(1.8)\"><path d=\"M15 70V22H78V70H50\" fill=\"none\" stroke=\"$ink\" stroke-width=\"9\"/><circle cx=\"50\" cy=\"70\" r=\"19\" fill=\"$accent\"/><path d=\"M50 45V12M34 28L50 12L66 28\" fill=\"none\" stroke=\"$support\" stroke-width=\"6\"/></g><g transform=\"translate(353 105) scale(1.75)\"><path d=\"M5 16H35V85H5Z\" fill=\"$ink\"/><path d=\"M65 16H95V85H65Z\" fill=\"$accent\"/><path d=\"M43 39H57M43 61H57\" stroke=\"$support\" stroke-width=\"6\"/></g><g transform=\"translate(395 365) scale(1.15)\"><path d=\"M2 20H98V35H2ZM12 35H30V95H12ZM70 35H88V72H70Z\" fill=\"$ink\"/><path d=\"M43 35H57V60H43Z\" fill=\"$accent\"/><path d=\"M65 89H94\" stroke=\"$support\" stroke-width=\"9\"/></g><path d=\"M290 90V505M275 90H305M275 505H305\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 61,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 062: Cloud security / limits &amp; scope\"><title>Field Brief · 062 · Cloud security / limits &amp; scope</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 175) scale(1.8)\"><path d=\"M15 70V22H78V70H50\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><circle cx=\"50\" cy=\"70\" r=\"19\" fill=\"#8a2a36\"/><path d=\"M50 45V12M34 28L50 12L66 28\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"6\"/></g><g transform=\"translate(353 105) scale(1.75)\"><path d=\"M5 16H35V85H5Z\" fill=\"#221a14\"/><path d=\"M65 16H95V85H65Z\" fill=\"#8a2a36\"/><path d=\"M43 39H57M43 61H57\" stroke=\"#c5ad88\" stroke-width=\"6\"/></g><g transform=\"translate(395 365) scale(1.15)\"><path d=\"M2 20H98V35H2ZM12 35H30V95H12ZM70 35H88V72H70Z\" fill=\"#221a14\"/><path d=\"M43 35H57V60H43Z\" fill=\"#8a2a36\"/><path d=\"M65 89H94\" stroke=\"#c5ad88\" stroke-width=\"9\"/></g><path d=\"M290 90V505M275 90H305M275 505H305\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 062 / 2026-11-29</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Cloud security / limits &amp; scope</text></g></svg>"
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.PeriodicalsMarkArchive=archive;})(typeof window==='object'?window:{});
