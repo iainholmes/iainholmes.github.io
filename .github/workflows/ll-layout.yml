@@ -27,6 +27,7 @@ jobs:
           node scripts/test_reading_exhibits.cjs
           node scripts/test_editorial_folio.cjs
           node scripts/test_notebook.cjs
+          node scripts/test_methods_directory.cjs
           node scripts/test_field_register.cjs
           node scripts/test_publishing.cjs
           node scripts/test_ll_editorial_recovery.cjs

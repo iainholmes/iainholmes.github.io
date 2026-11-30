@@ -263,7 +263,11 @@
         "2026-11-27-el-nino-food"
       ],
       "synthesis": "2026-11-27-connections",
-      "revisited": [],
+      "revisited": [
+        "identification",
+        "incidence",
+        "counterfactual-reasoning"
+      ],
       "added": [
         "interacting-distortions"
       ],

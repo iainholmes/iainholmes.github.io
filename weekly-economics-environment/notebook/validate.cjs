@@ -89,6 +89,7 @@ function validate(input={}){
   for(const id of [...review.revisited,...review.added])if(!concepts.get(id)?.dates.has(date))fail('reviewed concept '+id+' lacks a reference to '+date);
   for(const id of review.added)if(concepts.get(id).first!==date)fail('new concept '+id+' already belongs to an earlier edition');
  }
+ require('./methods-directory.cjs').validate({editions:editions.map(e=>({date:e[1],html:e[0]})),concepts,reviews});
  return {editions:editions.length,concepts:concepts.size,newestReviewed:dates.at(-1)};
 }
 module.exports={validate};

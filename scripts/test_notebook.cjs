@@ -75,7 +75,8 @@ rejected({notebook:notebook.replace('</article>','</article>'+now.get('complemen
 {const first=notebook.match(/<li data-kind="reading"><a href="..\/#electrification">[\s\S]*?<\/li>/)[0];rejected({notebook:notebook.replace(first,first+first)},/duplicate references/);}
 // An honestly reviewed issue needs no arbitrary glossary additions or references.
 const nextDate=new Date(Date.parse(dates.at(-1)+'T12:00:00Z')+7*86400000).toISOString().slice(0,10),ids=Array.from({length:5},(_,i)=>nextDate+'-reading-'+(i+1));
-const next='<section class="edition" data-edition="'+nextDate+'">'+ids.map(id=>'<article class="entry" id="'+id+'"></article>').join('')+'<section class="synthesis" id="'+nextDate+'-connections"></section></section>';
+const methods=id=>'<section class="knowledge"><div class="eyebrow">Methods</div><h2>Private fixture directory</h2><div class="notebook-preview"><a href="notebook/#'+id+'">A relevant canonical concept</a></div><p><a href="notebook/">Open the cumulative Notebook</a></p></section>';
+const next='<section class="edition" data-edition="'+nextDate+'">'+ids.map(id=>'<article class="entry" id="'+id+'"></article>').join('')+'<section class="synthesis" id="'+nextDate+'-connections"></section>'+methods('identification')+'</section>';
 const future=journal.replace('</main>',next+'</main>'),r=copy();
 rejected({journal:future},/missing documented review/);
 r.reviews[nextDate]={reviewedOn:nextDate,readings:ids,synthesis:nextDate+'-connections',revisited:[],added:[],note:'All five readings and synthesis reviewed; no distinct reusable addition or substantive revisit warranted.'};
@@ -84,7 +85,7 @@ eq(validate({journal:future,notebook,reviews:r}),{editions:dates.length+1,concep
 // Private, far-future inputs exercise growth without relying on the live archive's next slot.
 {
  const date='9999-12-03',stamp='3 December 9999',id='private-notebook-fixture',readingIds=Array.from({length:5},(_,i)=>'private-notebook-reading-'+i),synthesis='private-notebook-synthesis';
- const edition='<section class="edition" data-edition="'+date+'" data-title="Private Fixture Edition"><div class="eyebrow edition-label">No. 999</div>'+readingIds.map(id=>'<article class="entry" id="'+id+'"></article>').join('')+'<section class="synthesis" id="'+synthesis+'"></section></section>';
+ const edition='<section class="edition" data-edition="'+date+'" data-title="Private Fixture Edition"><div class="eyebrow edition-label">No. 999</div>'+readingIds.map(id=>'<article class="entry" id="'+id+'"></article>').join('')+'<section class="synthesis" id="'+synthesis+'"></section>'+methods(id)+'</section>';
  const group='<li class="appearance" data-edition="'+date+'"><div class="appearance-edition"><p class="edition-folio">No. 999 · <time datetime="'+date+'">'+stamp+'</time></p><p class="edition-title">Private Fixture Edition</p></div><ul class="appearance-readings">'+readingIds.slice(0,2).map((id,i)=>'<li data-kind="reading"><a href="../#'+id+'">A deliberately long, substantive reference label '+i+'</a></li>').join('')+'</ul></li>';
  const first=now.get('complementarity'),last=first.match(/<p class="revisited">[\s\S]*?<\/p>/)[0],newLast='<p class="revisited">Last revisited · <time datetime="'+date+'">'+stamp+'</time></p>';
  const revisited=first.replace('</ol>',group+'</ol>').replace(last,newLast);

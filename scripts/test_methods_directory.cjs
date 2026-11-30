@@ -1,0 +1,31 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {validate}=require('../weekly-economics-environment/notebook/methods-directory.cjs');
+let assertions=0;const eq=(a,b)=>{assert.deepEqual(a,b);assertions++},bad=(input,re)=>{assert.throws(()=>validate(input),re);assertions++};
+const directory=body=>'<section class="edition"><section class="knowledge"><h2>Methods</h2>'+body+'<footer><a href="notebook/">Notebook</a></footer></section></section>';
+const link=id=>'<a href="notebook/#'+id+'">'+id+'</a>',preview=ids=>'<div class="method-directory"><div class="notebook-preview">'+ids.map(link).join('')+'</div></div>';
+const concepts=new Map([['existing',{}],['new-entry',{}],['long-new-concept-identifier',{}]]),date='2099-03-06';
+const fixture=body=>({editions:[{date,html:directory(body)}],concepts,reviews:{reviews:{[date]:{added:[]}}}});
+const valid=fixture(preview(['existing']));eq(validate(valid),{editions:1,links:1});
+const snapshot=JSON.stringify(valid);validate(valid);eq(JSON.stringify(valid),snapshot);
+bad(fixture(''),/missing individual/);
+bad(fixture('<div class="method-directory"><a href="notebook/">Open the Notebook</a></div>'),/missing individual/);
+bad(fixture(preview(['unknown'])),/unresolved concept/);
+bad(fixture(preview(['existing','existing'])),/duplicate concept/);
+bad(fixture('<div class="method-directory">'+link('existing')+'</div>'),/accepted preview or authored details/);
+bad(fixture(preview(['existing']).replace('>existing<','><')),/empty concept label/);
+const missingReturn=fixture(preview(['existing']));missingReturn.editions[0].html=missingReturn.editions[0].html.replace('<a href="notebook/">Notebook</a>','');bad(missingReturn,/return link missing/);
+const added=fixture(preview(['existing']));added.reviews.reviews[date].added=['new-entry'];bad(added,/new concept.*absent/);
+added.editions[0].html=directory(preview(['existing','new-entry','long-new-concept-identifier']));eq(validate(added),{editions:1,links:3});
+const details=fixture('<div class="method-directory"><details><summary>Existing concept</summary><p>Authored analytical detail.</p>'+link('existing')+'</details></div>');eq(validate(details),{editions:1,links:1});
+const older={date:'2099-02-27',html:directory(preview(['existing']))};
+const growth={...added,editions:[older,...added.editions],reviews:{reviews:{...added.reviews.reviews,[older.date]:{added:['new-entry']}}}};
+eq(validate(growth),{editions:2,links:4});
+// The real read-only publication gate must reject the exact class of omission,
+// not only this helper's private fixtures.
+const fs=require('node:fs'),journal=fs.readFileSync('weekly-economics-environment/index.html','utf8'),gate=require('../weekly-economics-environment/notebook/validate.cjs');
+const input={journal};gate.validate(input);assertions++;
+const section=journal.match(/<section class="knowledge"[^>]*>[\s\S]*?<\/section>/)[0];
+const broken=section.replace(/<div class="notebook-preview">[\s\S]*?<\/div>/,'');
+assert.throws(()=>gate.validate({journal:journal.replace(section,broken)}),/missing individual/);assertions++;
+console.log(assertions+' Methods directory, canonical-link, new-concept discovery and future-growth checks passed.');
