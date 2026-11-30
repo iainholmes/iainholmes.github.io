@@ -24790,11 +24790,189 @@ Hash routes: #YYYY-MM-DD and #YYYY-MM-DD/NN (story). These are permanent keepabl
     },
     "exceptions": []
   }
+},
+{
+  "date": "2026-11-30",
+  "issueTitle": "Chip diversion, cyber capacity and energy choices",
+  "displayDate": "Monday, November 30, 2026",
+  "shortDate": "Nov 30",
+  "title": "Daily Briefing",
+  "deck": "Gigabyte traces an export-restricted AI server through Malaysia to Shanghai. Cyber responders report an October capacity crunch, Taiwan voters reverse the island's nuclear-free policy, lower U.S. fuel-economy standards take effect, and North Carolina enacts a wide budget-adjustment law.",
+  "readTime": "9 min read",
+  "stories": [
+    {
+      "number": "01",
+      "category": "Technology",
+      "art": "chip-export-route-trace",
+      "title": "Gigabyte traces an export-restricted Nvidia server in Shanghai to a Malaysian customer",
+      "summary": [
+        "Gigabyte said serial numbers tied a 72-chip Blackwell server reported in Shanghai to a sample system exported to a Malaysian customer in late 2025. The Taiwanese manufacturer said it followed applicable export procedures and does not know how the server reached China.",
+        "Separately, the U.S. Bureau of Industry and Security placed seven entities in Malaysia, Singapore and Thailand on the Entity List over what it called a significant risk of diverting advanced-computing items to China. Gigabyte did not identify its customer or establish that the customer was one of those entities, so the evidence traces a route without assigning responsibility."
+      ],
+      "why": "The trace supplies unusually concrete evidence of how export-controlled computing hardware can move through a third-country customer, while leaving the responsible parties and full route unresolved.",
+      "implications": [
+        ["Technology supply chains", "Serial-level tracing can expose a diversion after the fact, but effective prevention also requires stronger customer diligence and visibility into reexports."],
+        ["Trade and security", "The episode tests whether licensing and end-use assurances can govern restricted AI hardware after an initially lawful shipment leaves the original seller."]
+      ],
+      "sources": [
+        ["Reuters", "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/"],
+        ["Focus Taiwan", "https://focustaiwan.tw/business/202611300010"],
+        ["U.S. Bureau of Industry and Security", "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"]
+      ],
+      "editorial": {
+        "domain": "technology",
+        "entities": ["Gigabyte Technology", "Nvidia", "U.S. Bureau of Industry and Security"],
+        "disputes": ["licensed third-country exports versus diversion of restricted AI hardware into China"],
+        "technologies": ["Blackwell AI accelerators", "AI server racks", "hardware serial-number tracing"],
+        "industries": ["semiconductors", "server manufacturing", "cloud computing"],
+        "geographies": ["Taiwan", "Malaysia", "China", "United States"],
+        "mechanisms": ["export licensing", "Entity List restrictions", "customer end-use assurances", "reexport controls"],
+        "questions": ["Can export controls govern advanced-computing hardware after an initially licensed sale through a third country?"]
+      }
+    },
+    {
+      "number": "02",
+      "category": "Technology",
+      "art": "cyber-response-queue",
+      "title": "AI-driven intrusions strain the cyber incident-response market",
+      "summary": [
+        "A Reuters survey of 16 incident-response, technology and insurance firms found that most saw October breach demand rise by roughly 30% to 100%; several said they had turned away victims as responder capacity tightened. Wiz separately reported a threefold increase in investigation requests and linked recent cloud intrusions to agentic offensive frameworks.",
+        "The increase was not uniform: Rapid7 reported little change in severe cases, while Sophos and Huntress said overall counts were roughly flat. The evidence supports a sharp capacity crunch at several major responders, not a settled estimate of the entire market's incident volume."
+      ],
+      "why": "The immediate constraint is shifting from detecting attacks to having enough trained responders, forensic capacity and insurance-supported recovery services when many incidents arrive at once.",
+      "implications": [
+        ["Enterprise security", "Organizations may need reserved response capacity, behavioral detection and continuity plans tested against simultaneous cloud and identity failures."],
+        ["Insurance and policy", "Correlated demand can overwhelm shared expert pools, making response capacity a market-wide resilience problem rather than only an individual firm's security problem."]
+      ],
+      "sources": [
+        ["Reuters", "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-as-ai-powered-attacks-surge-2026-11-30/"],
+        ["Wiz Research", "https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks"]
+      ],
+      "editorial": {
+        "domain": "technology",
+        "entities": ["Wiz", "Palo Alto Networks", "Cisco", "Sygnia Consulting"],
+        "disputes": ["evidence of a broad AI-enabled attack surge versus firms reporting flat severe-incident counts"],
+        "technologies": ["agentic offensive frameworks", "cloud incident response", "behavioral threat detection"],
+        "industries": ["cybersecurity services", "cyber insurance", "cloud computing"],
+        "geographies": ["global"],
+        "mechanisms": ["incident-response retainers", "forensic triage", "capacity rationing", "insurance-supported recovery"],
+        "questions": ["How should firms and insurers manage a cyber response market whose demand can surge faster than expert capacity?"]
+      }
+    },
+    {
+      "number": "03",
+      "category": "Climate & energy",
+      "art": "taiwan-nuclear-ballot-grid",
+      "title": "Taiwan voters abolish the island's nuclear-free energy policy",
+      "summary": [
+        "Taiwan's Central Election Commission recorded 7,434,677 votes in favor and 4,557,768 against abolishing the nuclear-free-homeland policy, with 62.79% turnout. The proposal cleared the statutory threshold and reverses the government's formal policy direction.",
+        "The result does not itself restart or build a reactor. Taiwan's last operating reactor shut in 2025, and the Executive Yuan says any return still depends on safety review, waste arrangements and social consensus; one former plant is being refurbished for a possible restart after technical review."
+      ],
+      "why": "Taiwan is balancing electricity reliability, semiconductor and AI demand, carbon reduction, nuclear safety and unresolved waste management on an island with limited domestic energy resources.",
+      "implications": [
+        ["Energy planning", "The referendum expands the politically available generation mix, but cost, timing and grid value depend on plant-by-plant technical decisions."],
+        ["Environmental governance", "A pro-nuclear mandate does not resolve waste storage or safety oversight, and it does not remove the need to expand other low-carbon resources."]
+      ],
+      "sources": [
+        ["Taiwan Central Election Commission", "https://vote.cec.gov.tw/2026-ref/en/F1/00000000000000000.html"],
+        ["Associated Press", "https://apnews.com/article/taiwan-nuclear-free-homeland-policy-election-ai-e4ca5bd52b6f53aed44626aa22ae4767"]
+      ],
+      "editorial": {
+        "domain": "environment",
+        "entities": ["Taiwan Central Election Commission", "Taiwan Executive Yuan", "Kuomintang", "Democratic Progressive Party"],
+        "disputes": ["power reliability and decarbonization versus nuclear safety and waste management"],
+        "technologies": ["nuclear reactors", "semiconductor-fab power systems", "grid planning"],
+        "industries": ["electricity", "semiconductors", "advanced manufacturing"],
+        "geographies": ["Taiwan"],
+        "mechanisms": ["national referendum", "reactor safety review", "energy-mix planning"],
+        "questions": ["How will Taiwan translate a pro-nuclear referendum into a safe, financeable and lower-carbon power strategy?"]
+      }
+    },
+    {
+      "number": "04",
+      "category": "U.S. policy",
+      "art": "fuel-economy-lifetime-tradeoff",
+      "title": "Lower U.S. fuel-economy standards take effect for model years through 2031",
+      "summary": [
+        "NHTSA's SAFE Vehicles Rule III takes effect today, lowering the stringency of corporate-average fuel-economy standards for passenger cars and light trucks through model year 2031 and revising compliance rules. The agency estimates that the standards reduce the average vehicle's upfront price by $1,290 relative to its no-action baseline.",
+        "Environmental groups argue that additional fuel use and emissions outweigh those purchase-price savings; automakers emphasize regulatory alignment, model choice and affordability. The household result depends on miles driven, fuel prices and vehicle choice, while the rule's longer-term durability remains subject to litigation and future administrations."
+      ],
+      "why": "The rule changes automakers' compliance incentives, household purchase prices, lifetime fuel spending and emissions across one of the country's largest regulated consumer markets.",
+      "implications": [
+        ["Industry and consumers", "Lower compliance pressure can reduce near-term technology costs, while shifting more of a vehicle's expense into fuel purchased over its life."],
+        ["Environment and law", "The rule increases expected fuel consumption and associated emissions relative to the prior standards, and its assumptions are likely to be tested in court."]
+      ],
+      "sources": [
+        ["National Highway Traffic Safety Administration", "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-19964.htm"],
+        ["U.S. Department of Transportation", "https://www.transportation.gov/briefing-room/president-trump-transportation-secretary-duffy-finalize-freedom-means-affordable-cars"],
+        ["Associated Press", "https://apnews.com/article/403742074c3f3140aaa1d10829daf35f"]
+      ],
+      "editorial": {
+        "domain": "policy",
+        "entities": ["National Highway Traffic Safety Administration", "U.S. automakers", "U.S. drivers"],
+        "disputes": ["lower upfront vehicle costs and model choice versus higher fuel use and environmental costs"],
+        "technologies": ["fuel-efficiency technologies", "electric vehicles", "light-duty vehicle powertrains"],
+        "industries": ["automotive manufacturing", "transport fuels", "consumer finance"],
+        "geographies": ["United States"],
+        "mechanisms": ["corporate average fuel economy standards", "manufacturer compliance pathways", "federal final rule"],
+        "questions": ["How should federal vehicle policy trade upfront affordability against lifetime fuel expense, oil use and emissions?"]
+      }
+    },
+    {
+      "number": "05",
+      "category": "North Carolina",
+      "art": "nc-budget-allocation-ledger",
+      "title": "North Carolina's broad budget-adjustment bill becomes law without the governor's signature",
+      "summary": [
+        "Senate Bill 177 took effect at midnight after Governor Josh Stein allowed it to become law without signing it. The measure includes $40 million for school-bus fuel, $31 million for film grants and a $46.4 million recurring UNC enrollment adjustment beginning in 2027-28, alongside many policy and local-spending provisions.",
+        "Stein cited benefits for schools, universities, defense, Hurricane Helene recovery and reentry services, while criticizing the bill's compressed process and geographic distribution. The law also reverses a requirement that schools advertise suicide-prevention and mental-health resources, leaving implementation and oversight questions across its disparate provisions."
+      ],
+      "why": "The law reallocates more than $100 million and changes education, economic-development, public-safety and local-government policy just before control of the General Assembly shifts.",
+      "implications": [
+        ["Education and development", "School transportation, UNC enrollment and film incentives receive material funding, with their value depending on subsequent allocation and performance."],
+        ["Accountability", "The late-session process, county distribution and reversal of a school mental-health notice requirement remain live oversight questions after enactment."]
+      ],
+      "sources": [
+        ["North Carolina General Assembly", "https://www.ncleg.gov/BillLookUp/2025/S177"],
+        ["Conference report", "https://webservices.ncleg.gov/ViewBillDocument/2025/10396/1/S177-CR-NBC-18181"],
+        ["Governor of North Carolina", "https://governor.nc.gov/news/press-releases/2026/11/29/governor-stein-responds-senate-bill-177"],
+        ["WRAL", "https://www.wral.com/news/nccapitol/stein-takes-action-on-gop-spending-bill-november-2026/"]
+      ],
+      "editorial": {
+        "domain": "regional",
+        "feature": "north-carolina",
+        "entities": ["North Carolina General Assembly", "Governor Josh Stein", "UNC System", "North Carolina school districts"],
+        "disputes": ["education and economic-development spending versus transparency, geographic allocation and late-session policy changes"],
+        "technologies": ["school transportation systems", "film production infrastructure"],
+        "industries": ["public finance", "education", "film production", "defense"],
+        "geographies": ["North Carolina"],
+        "mechanisms": ["bill becoming law without signature", "state appropriations", "recurring enrollment adjustment", "local earmarks"],
+        "questions": ["Will North Carolina's compressed budget-adjustment law deliver statewide value commensurate with its cost and process tradeoffs?"]
+      }
+    }
+  ],
+  "signalTitle": "Five decisions, no single governing logic",
+  "signal": [
+    "These developments do not resolve into one theme. The Gigabyte trace is an export-enforcement problem; the cyber surge is a professional-capacity constraint; Taiwan's vote changes an energy-policy mandate; the vehicle rule reallocates costs over time; and North Carolina's law bundles appropriations with state-policy changes.",
+    "The useful common discipline is status. A traced server does not identify the diverter. A vendor-reported response surge is not a uniform market count. A referendum does not restart a reactor. An effective rule does not settle lifetime household welfare. Enacted appropriations do not demonstrate results."
+  ],
+  "editorialSelection": {
+    "historyDates": ["2026-11-29", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24", "2026-11-23"],
+    "assessments": [
+      {"number": "01", "title": "Gigabyte traces an export-restricted Nvidia server in Shanghai to a Malaysian customer", "rawPenalty": 5.714285714285714, "penalty": 5.714285714285714, "override": false, "development": null, "matchedDates": ["2026-11-29", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24", "2026-11-23"]},
+      {"number": "02", "title": "AI-driven intrusions strain the cyber incident-response market", "rawPenalty": 8.571428571428571, "penalty": 8.571428571428571, "override": false, "development": null, "matchedDates": ["2026-11-29", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24", "2026-11-23"]},
+      {"number": "03", "title": "Taiwan voters abolish the island's nuclear-free energy policy", "rawPenalty": 3.7142857142857144, "penalty": 3.7142857142857144, "override": false, "development": null, "matchedDates": ["2026-11-29", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24", "2026-11-23"]},
+      {"number": "04", "title": "Lower U.S. fuel-economy standards take effect for model years through 2031", "rawPenalty": 16, "penalty": 16, "override": false, "development": null, "matchedDates": ["2026-11-29", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24", "2026-11-23"]},
+      {"number": "05", "title": "North Carolina's broad budget-adjustment bill becomes law without the governor's signature", "rawPenalty": 10.000000000000002, "penalty": 10.000000000000002, "override": false, "development": null, "matchedDates": ["2026-11-29", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24", "2026-11-23"]}
+    ],
+    "diversity": {"counts": {"technology": 2, "environment": 1, "policy": 1, "regional": 1}, "warnings": [], "exception": null, "needsEditorialDecision": false},
+    "exceptions": []
+  }
 }
 ]
 }
 </script>
-<script src="artwork-archive.js?v=64e3a2793cf1"></script>
+<script src="artwork-archive.js?v=ed83fc866541"></script>
 <script src="artwork.js?v=04d711e222e1"></script>
 <script>
 (function(){

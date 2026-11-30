@@ -2838,5 +2838,45 @@
       "recentWindow": 3
     },
     "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 062: Cloud security / limits &amp; scope\"><title>Field Brief · 062 · Cloud security / limits &amp; scope</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 175) scale(1.8)\"><path d=\"M15 70V22H78V70H50\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><circle cx=\"50\" cy=\"70\" r=\"19\" fill=\"#8a2a36\"/><path d=\"M50 45V12M34 28L50 12L66 28\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"6\"/></g><g transform=\"translate(353 105) scale(1.75)\"><path d=\"M5 16H35V85H5Z\" fill=\"#221a14\"/><path d=\"M65 16H95V85H65Z\" fill=\"#8a2a36\"/><path d=\"M43 39H57M43 61H57\" stroke=\"#c5ad88\" stroke-width=\"6\"/></g><g transform=\"translate(395 365) scale(1.15)\"><path d=\"M2 20H98V35H2ZM12 35H30V95H12ZM70 35H88V72H70Z\" fill=\"#221a14\"/><path d=\"M43 35H57V60H43Z\" fill=\"#8a2a36\"/><path d=\"M65 89H94\" stroke=\"#c5ad88\" stroke-width=\"9\"/></g><path d=\"M290 90V505M275 90H305M275 505H305\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 062 / 2026-11-29</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Cloud security / limits &amp; scope</text></g></svg>"
+  },
+  "fb:2026-11-30": {
+    "key": "fb",
+    "date": "2026-11-30",
+    "no": "063",
+    "identity": "Field Brief",
+    "theme": "allocation",
+    "framing": "Gigabyte traces an export-restricted AI server through Malaysia to Shanghai. Cyber responders report an October capacity crunch, Taiwan voters reverse the island's nuclear-free policy, lower U.S. fuel-economy standards take effect, and North Carolina enacts a wide budget-adjustment law. Five decisions, no single governing logic These developments do not resolve into one theme. The Gigabyte trace is an export-enforcement problem; the cyber surge is a professional-capacity constraint; Taiwan's vote changes an energy-policy mandate; the vehicle rule reallocates costs over time; and North Carolina's law bundles appropriations with state-policy changes. The useful common discipline is status. A traced server does not identify the diverter. A vendor-reported response surge is not a uniform market count. A referendum does not restart a reactor. An effective rule does not settle lifetime household welfare. Enacted appropriations do not demonstrate results.",
+    "version": 6,
+    "subject": "infrastructure",
+    "composition": "spread-unequal-dialogue-corridor-node-staffed-bench",
+    "signature": "issue:spread-unequal-dialogue-corridor-node-staffed-bench",
+    "phrase": "Chip diversion / productive capacity",
+    "seed": 2227083858,
+    "geometry": "<g transform=\"translate(65 115) scale(3.15)\"><path d=\"M5 50H95\" stroke=\"$ink\" stroke-width=\"12\"/><path d=\"M50 5V95\" stroke=\"$support\" stroke-width=\"8\"/><circle cx=\"50\" cy=\"50\" r=\"18\" fill=\"$accent\"/><path d=\"M15 20H35V40H15ZM65 60H85V80H65Z\" fill=\"$ink\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M5 57H95V68H5ZM16 68V96M84 68V96\" fill=\"$ink\" stroke=\"$ink\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"22\" r=\"16\" fill=\"$accent\"/><path d=\"M31 54V44Q50 29 69 44V54Z\" fill=\"$support\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "03"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 14
+      },
+      {
+        "concept": "enforcement",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 62,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 063: Chip diversion / productive capacity\"><title>Field Brief · 063 · Chip diversion / productive capacity</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 115) scale(3.15)\"><path d=\"M5 50H95\" stroke=\"#221a14\" stroke-width=\"12\"/><path d=\"M50 5V95\" stroke=\"#c5ad88\" stroke-width=\"8\"/><circle cx=\"50\" cy=\"50\" r=\"18\" fill=\"#8a2a36\"/><path d=\"M15 20H35V40H15ZM65 60H85V80H65Z\" fill=\"#221a14\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M5 57H95V68H5ZM16 68V96M84 68V96\" fill=\"#221a14\" stroke=\"#221a14\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"22\" r=\"16\" fill=\"#8a2a36\"/><path d=\"M31 54V44Q50 29 69 44V54Z\" fill=\"#c5ad88\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 063 / 2026-11-30</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Chip diversion / productive capacity</text></g></svg>"
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.PeriodicalsMarkArchive=archive;})(typeof window==='object'?window:{});

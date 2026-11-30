@@ -3642,6 +3642,68 @@
         "seed": 941848126,
         "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A North Carolina fuel-tax holiday crosses an expiration line into restored road funding\"><title>North Carolina&#39;s temporary fuel-tax suspension reaches its final day</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-11-29-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-11-29-05)\"><path d=\"M70 145H290V520H70Z\" fill=\"#1b4a6b\"/><path d=\"M105 190H255V295H105Z\" fill=\"#f4ead7\"/><path d=\"M290 245H345V430Q345 470 390 430V205L355 155\" fill=\"none\" stroke=\"#2c241d\" stroke-width=\"23\"/><path d=\"M430 95V555\" stroke=\"#7a1f33\" stroke-width=\"25\" stroke-dasharray=\"34 18\"/><path d=\"M500 145H730V520H500Z\" fill=\"#1d5f47\"/><path d=\"M535 210H695M535 285H695M535 360H650\" stroke=\"#f4ead7\" stroke-width=\"20\"/><path d=\"M535 450H695\" stroke=\"#c98a12\" stroke-width=\"27\"/><path d=\"M360 485H500\" stroke=\"#c4452c\" stroke-width=\"29\"/><circle cx=\"610\" cy=\"100\" r=\"42\" fill=\"#7c5a3e\"/></g></svg>"
       }
+    },
+    "2026-11-30": {
+      "01": {
+        "version": 2,
+        "date": "2026-11-30",
+        "number": "01",
+        "category": "Technology",
+        "topic": "trade",
+        "title": "Gigabyte traces an export-restricted Nvidia server in Shanghai to a Malaysian customer",
+        "composition": "chip-serial-diversion-map",
+        "signature": "plate:chip-serial-diversion-map",
+        "seed": 1189932797,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A server serial record forks from an approved destination toward a restricted market\"><title>Gigabyte traces an export-restricted Nvidia server in Shanghai to a Malaysian customer</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-11-30-01\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-11-30-01)\"><path d=\"M65 115H315V525H65Z\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"19\"/><path d=\"M105 180H275M105 250H275M105 320H235\" stroke=\"#1b4a6b\" stroke-width=\"19\"/><path d=\"M145 430H235\" stroke=\"#7a1f33\" stroke-width=\"28\" stroke-dasharray=\"16 12\"/><path d=\"M315 315H430\" stroke=\"#c98a12\" stroke-width=\"30\"/><circle cx=\"465\" cy=\"315\" r=\"58\" fill=\"#2c241d\"/><path d=\"M520 280L625 155H735M520 350L625 475H735\" fill=\"none\" stroke=\"#c4452c\" stroke-width=\"27\"/><path d=\"M625 95H750V215H625Z\" fill=\"#1d5f47\"/><path d=\"M625 415H750V535H625Z\" fill=\"#7c5a3e\"/><path d=\"M655 155H720M655 475H720\" stroke=\"#f4ead7\" stroke-width=\"17\"/></g></svg>"
+      },
+      "02": {
+        "version": 2,
+        "date": "2026-11-30",
+        "number": "02",
+        "category": "Technology",
+        "topic": "infrastructure",
+        "title": "AI-driven intrusions strain the cyber incident-response market",
+        "composition": "cyber-triage-bottleneck",
+        "signature": "plate:cyber-triage-bottleneck",
+        "seed": 2987255375,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Many intrusion alerts narrow through a forensic triage bottleneck\"><title>AI-driven intrusions strain the cyber incident-response market</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-11-30-02\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-11-30-02)\"><path d=\"M55 100H245V210H55ZM55 260H245V370H55ZM55 420H245V530H55Z\" fill=\"#1b4a6b\"/><path d=\"M90 155H210M90 315H210M90 475H210\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M245 155L430 285M245 315H430M245 475L430 345\" fill=\"none\" stroke=\"#7a1f33\" stroke-width=\"27\"/><path d=\"M430 245H530V385H430Z\" fill=\"#2c241d\"/><path d=\"M530 315H610\" stroke=\"#c98a12\" stroke-width=\"32\"/><path d=\"M610 165H745V465H610Z\" fill=\"#1d5f47\"/><path d=\"M642 225H713M642 300H713M642 375H690\" stroke=\"#f4ead7\" stroke-width=\"18\"/><circle cx=\"480\" cy=\"315\" r=\"24\" fill=\"#c4452c\"/></g></svg>"
+      },
+      "03": {
+        "version": 2,
+        "date": "2026-11-30",
+        "number": "03",
+        "category": "Climate & energy",
+        "topic": "energy",
+        "title": "Taiwan voters abolish the island's nuclear-free energy policy",
+        "composition": "nuclear-mandate-review",
+        "signature": "plate:nuclear-mandate-review",
+        "seed": 3789287338,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A pro-nuclear ballot passes into separate safety, waste and grid reviews\"><title>Taiwan voters abolish the island&#39;s nuclear-free energy policy</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-11-30-03\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-11-30-03)\"><circle cx=\"160\" cy=\"315\" r=\"96\" fill=\"#7a1f33\"/><path d=\"M115 315L148 348L212 280\" fill=\"none\" stroke=\"#f4ead7\" stroke-width=\"23\"/><path d=\"M256 315H365\" stroke=\"#c98a12\" stroke-width=\"30\"/><path d=\"M365 95H735V535H365Z\" fill=\"#2c241d\"/><path d=\"M410 155H690M410 255H690M410 355H690M410 455H650\" stroke=\"#f4ead7\" stroke-width=\"20\"/><circle cx=\"475\" cy=\"205\" r=\"34\" fill=\"#1d5f47\"/><circle cx=\"600\" cy=\"305\" r=\"34\" fill=\"#1b4a6b\"/><circle cx=\"500\" cy=\"425\" r=\"34\" fill=\"#7c5a3e\"/><path d=\"M475 205L600 305L500 425\" fill=\"none\" stroke=\"#c4452c\" stroke-width=\"18\"/></g></svg>"
+      },
+      "04": {
+        "version": 2,
+        "date": "2026-11-30",
+        "number": "04",
+        "category": "U.S. policy",
+        "topic": "government",
+        "title": "Lower U.S. fuel-economy standards take effect for model years through 2031",
+        "composition": "cafe-cost-road",
+        "signature": "plate:cafe-cost-road",
+        "seed": 947572883,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"An automobile crosses from an upfront price marker into a longer fuel-cost road\"><title>Lower U.S. fuel-economy standards take effect for model years through 2031</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-11-30-04\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-11-30-04)\"><path d=\"M55 450H745\" stroke=\"#7c5a3e\" stroke-width=\"58\"/><path d=\"M95 115H325V330H95Z\" fill=\"#1b4a6b\"/><path d=\"M135 180H285M135 250H245\" stroke=\"#f4ead7\" stroke-width=\"20\"/><path d=\"M325 225H430\" stroke=\"#c98a12\" stroke-width=\"29\"/><path d=\"M405 390H610L570 300H455Z\" fill=\"#1d5f47\"/><circle cx=\"460\" cy=\"430\" r=\"41\" fill=\"#2c241d\"/><circle cx=\"565\" cy=\"430\" r=\"41\" fill=\"#2c241d\"/><path d=\"M610 225H735V95H610M610 225V345H735\" fill=\"none\" stroke=\"#7a1f33\" stroke-width=\"25\"/><path d=\"M650 155H715M650 285H715\" stroke=\"#c4452c\" stroke-width=\"18\"/><path d=\"M650 520H735\" stroke=\"#2c241d\" stroke-width=\"20\" stroke-dasharray=\"22 14\"/></g></svg>"
+      },
+      "05": {
+        "version": 2,
+        "date": "2026-11-30",
+        "number": "05",
+        "category": "North Carolina",
+        "topic": "government",
+        "title": "North Carolina's broad budget-adjustment bill becomes law without the governor's signature",
+        "composition": "nc-appropriation-branches",
+        "signature": "plate:nc-appropriation-branches",
+        "seed": 2484701910,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A state-law record branches into North Carolina education and economic-development accounts\"><title>North Carolina&#39;s broad budget-adjustment bill becomes law without the governor&#39;s signature</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-11-30-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-11-30-05)\"><path d=\"M65 115H330V525H65Z\" fill=\"#2c241d\"/><path d=\"M105 185H290M105 260H290M105 335H250\" stroke=\"#f4ead7\" stroke-width=\"20\"/><path d=\"M190 430H275\" stroke=\"#c98a12\" stroke-width=\"27\"/><path d=\"M330 315H425\" stroke=\"#c4452c\" stroke-width=\"30\"/><path d=\"M425 315H535V155H735M535 315H735M425 315H535V475H735\" fill=\"none\" stroke=\"#1b4a6b\" stroke-width=\"27\"/><circle cx=\"425\" cy=\"315\" r=\"46\" fill=\"#7a1f33\"/><path d=\"M575 95H750V215H575Z\" fill=\"#1d5f47\"/><path d=\"M575 255H750V375H575Z\" fill=\"#7c5a3e\"/><path d=\"M575 415H750V535H575Z\" fill=\"#c98a12\"/><path d=\"M610 155H715M610 315H715M610 475H715\" stroke=\"#f4ead7\" stroke-width=\"18\"/></g></svg>"
+      }
     }
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.FieldBriefArtworkArchive=archive;})(typeof window==='object'?window:{});
