@@ -445,27 +445,34 @@ html[data-mode="night"] .pd-drawer{background-color:var(--paper)}
 .foot .ih-workbook-signature .wb-signature{margin:0;color:var(--muted)}
 </style>
 <style id="ih-house-dividers">
-/* IH_HOUSE_DIVIDER_V1: refine an existing structural rule; preserve its box. */
+/* IH_HOUSE_DIVIDER_V1: title, results, worked-solution entry and Ledger record boundary. */
 .ps-title,
-.res-top {
+.res-top,
+.solutions>.sol:first-of-type,
+.ledger-manage {
   --ih-divider-ink:var(--navy);
   --ih-divider-terminal:var(--teal);
   --ih-divider-cap:clamp(10px,1.2vw,18px);
   --ih-divider-shoulder:calc(var(--ih-divider-cap) + 6px);
   position:relative;
-  border-bottom-color:transparent;
 }
+.ps-title,.res-top {border-bottom-color:transparent}
+.solutions>.sol:first-of-type,.ledger-manage {border-top-color:transparent}
 .ps-title::after,
-.res-top::after {
-  content:"";position:absolute;inset-inline:0;bottom:-2px;height:4px;pointer-events:none;
+.res-top::after,
+.solutions>.sol:first-of-type::before,
+.ledger-manage::before {
+  content:"";position:absolute;inset-inline:0;height:4px;pointer-events:none;
   background:linear-gradient(to right,var(--ih-divider-terminal) 0 var(--ih-divider-shoulder),var(--ih-divider-ink) var(--ih-divider-shoulder) calc(100% - var(--ih-divider-shoulder)),var(--ih-divider-terminal) calc(100% - var(--ih-divider-shoulder)) 100%);
   clip-path:polygon(0 0,var(--ih-divider-cap) 0,var(--ih-divider-shoulder) 33.333%,calc(100% - var(--ih-divider-shoulder)) 33.333%,calc(100% - var(--ih-divider-cap)) 0,100% 0,100% 100%,calc(100% - var(--ih-divider-cap)) 100%,calc(100% - var(--ih-divider-shoulder)) 66.667%,var(--ih-divider-shoulder) 66.667%,var(--ih-divider-cap) 100%,0 100%);
 }
+.ps-title::after,.res-top::after {bottom:-2px}
+.solutions>.sol:first-of-type::before,.ledger-manage::before {top:-1px}
 @media(forced-colors:active) { .ps-title::after,
-.res-top::after {background:CanvasText} }
+.res-top::after,.solutions>.sol:first-of-type::before,.ledger-manage::before {background:CanvasText} }
 @media print { .ps-title,
-.res-top {border-bottom-color:currentColor} .ps-title::after,
-.res-top::after {display:none} }
+.res-top {border-bottom-color:currentColor} .solutions>.sol:first-of-type,.ledger-manage {border-top-color:currentColor} .ps-title::after,
+.res-top::after,.solutions>.sol:first-of-type::before,.ledger-manage::before {display:none} }
 </style>
 </head>
 <body>
