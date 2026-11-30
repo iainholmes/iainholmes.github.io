@@ -86,9 +86,10 @@ test('Travel markup exposes explicit area search and a route comparison continua
     assert.ok(html.includes('id="'+id+'"') && render.includes('id="'+id+'"'),id);
 });
 test('Unverified outdoor meal is a lead, not a dog-access claim',()=>{
-  const a=activityFromOSM({id:99,type:'node',lat:35.91,lon:-79.05,tags:{name:'Test Cafe',amenity:'restaurant'}});
+  const a=activityFromOSM({id:99,type:'node',lat:35.91,lon:-79.05,tags:{name:'Test Cafe',amenity:'restaurant',outdoor_seating:'yes'}});
   assert.equal(a.category,'meal');
   assert.match(a.dog,/unverified/i);
+  assert.equal(activityFromOSM({id:101,type:'node',lat:35.91,lon:-79.05,tags:{name:'Indoor Cafe',amenity:'restaurant'}}),null);
   assert.equal(activityFromOSM({id:100,type:'node',lat:35.91,lon:-79.05,tags:{name:'No Dogs',amenity:'cafe',dog:'no'}}),null);
 });
 const testAsync=async(name,fn)=>{await fn();tests++;console.log('PASS',name);};
@@ -125,14 +126,14 @@ test('Calm planner markup has search dialog, area chooser and whole-map feedback
   for(const id of ['stop-search-dialog','open-town-search','route-activity-results','map-fit-feedback'])
     assert.ok(html.includes('id="'+id+'"')&&source.includes('id="'+id+'"'),id);
   assert.ok(html.includes('Show Entire Journey'));
-  assert.ok(!html.includes('Fit Route</button>'));
+  assert.match(html, /id="travel-map-fit"[^>]*>Fit Route<\/button>/);
 });
 test('Route-area chooser does not flood the screen with individual waiting panels',()=>{
   const view=readFileSync(new URL('../assets/js/travel-view.js',import.meta.url),'utf8');
   assert.ok(view.includes("route-area-button"));
   assert.ok(view.includes("route-activity-results"));
   assert.ok(!view.includes("journey-segment'),heading"));
-  assert.ok(view.includes("function fitRoute(announce=false)"));
+  assert.ok(view.includes("function fitRoute(announce=false,"));
 });
 
 test('Exploring places does not change a trip before confirmation',()=>{
@@ -156,7 +157,7 @@ test('Route-shaping waypoints are reviewed instead of added immediately',()=>{
   const anchor=view.slice(view.indexOf("$('anchor-form').addEventListener"),view.indexOf("$('fit-trip').addEventListener"));
   assert.ok(anchor.includes('reviewTripChange('));
   assert.ok(anchor.includes('Recalculate via This Town'));
-  assert.ok(anchor.includes('action:async()=>{await rebuild('));
+  assert.match(anchor,/action:async\s*\(\)=>\{(?:const applied=)?await rebuild\(/);
 });
 test('Travel highlights the current corridor and clearly labels search as non-destructive',()=>{
   const html=readFileSync(new URL('../travel/index.html',import.meta.url),'utf8');
@@ -177,7 +178,7 @@ test('Travel map modes, explicit route navigation and noninteractive legend are 
  }
  assert.ok(provider.includes('setTravelTheme(mode)'));
  assert.ok(html.includes('role="note" aria-label="Map legend"'));
- assert.ok(html.includes('Step 03 · Build the Journey'));
+ assert.ok(/<span>03<\/span> Build the Journey/.test(html));
  assert.ok(html.includes('Refresh Route Suggestions'));
 });
 test('Town search continues after popup close and keeps a persistent results section',()=>{
@@ -333,7 +334,7 @@ test('All four Travel chapters share the accepted Step 03 heading size and font'
     'Step 04 supporting text needs proportional hierarchy');
   assert.ok(css.includes('.page-travel #plan-stage .journey-endpoints label'),
     'Step 01 field labels must be legible');
-  assert.ok(html.includes('atlas.css?v=20261101-routewide-float01'),
+  assert.ok((/atlas\.css\?v=[a-f0-9]{12}"/.test(html)),
     'new stylesheet should not use stale cached URL');
 });
 
@@ -360,7 +361,7 @@ test('Travel page title and four numbered headings use the Atlas title face',()=
     'Trip Table uses Latin Modern Roman, not Dunhill or VELENOR');
   assert.ok(css.includes('font:400 clamp(17px,1.1vw,19px)/1.5 var(--f-text)'),
     'the itinerary introduction remains regular text');
-  assert.ok(css.includes('atlas.css') && html.includes('atlas.css?v=20261101-routewide-float01'),
+  assert.ok(( /atlas\.css\?v=[a-f0-9]{12}"/.test(html)),
     'fresh stylesheet URL');
   assert.ok(!boundary.includes('var(--f-secondary)'), 'no alternative heading face in the Travel override');
   assert.equal((css.match(/[{]/g)||[]).length,(css.match(/[}]/g)||[]).length);
@@ -474,7 +475,7 @@ test('Route cards use the full Journey width, not an empty right-hand column',()
   assert.ok(css.includes('.page-travel #build-stage #route-activity-results{'));
   assert.ok(css.includes('grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr))'));
   assert.ok(css.includes('.page-travel #build-stage .destination-discovery{'));
-  assert.ok(html.includes('atlas.css?v=20261101-routewide-float01'));
+  assert.ok((/atlas\.css\?v=[a-f0-9]{12}"/.test(html)));
 });
 
 
@@ -534,7 +535,7 @@ test('Original MapLibre map floats alongside Step 03 and returns to its original
   assert.ok(view.includes("const mapSurface=$('travel-map')?.closest('.trip-map')"));
   assert.ok(view.includes("mapSurface.classList.toggle('is-floating',shouldOpen)"));
   assert.ok(view.includes("mapPlaceholder.hidden=!shouldOpen"));
-  assert.ok(view.includes('map?.resize()'));
+  assert.ok(view.includes('syncMapViewport()'));
   assert.ok(view.includes('window.innerWidth>=1120&&!mapFollowDismissed'));
   assert.ok(view.includes("event.key==='Escape'&&mapFloatOpen"));
   assert.ok(view.includes('if(id===\'route-stage\')floatMap(false)'),

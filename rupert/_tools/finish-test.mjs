@@ -18,7 +18,13 @@ const far=route([[-79,35],[-87,43],[-100,47],[-111,49],[-122,47]],3200,'2950');c
 const extras=Array.from({length:10},(_,i)=>route([[-79,35],[-100,49+i],[-122,47]],3200+i*30,'3000'));check(()=>assert.ok(routeFamilies([base,...extras]).length<=3));
 check(()=>assert.equal(routeFamilies([far,base])[0].minutes,3030));
 check(()=>assert.deepEqual(wholeJourneyBounds([base],origin,destination),[[-122.01,34.99],[-78.99,47.01]]));
-check(()=>assert.equal(opportunityZones(base).length,8));
+check(()=>{
+  const regions=opportunityZones(base);
+  assert.equal(regions.length,3,'A continental drive uses three broad discovery regions');
+  assert.equal(regions[0].regionStart,0);
+  assert.equal(regions.at(-1).regionEnd,base.minutes);
+  for(let i=1;i<regions.length;i++)assert.equal(regions[i-1].regionEnd,regions[i].regionStart);
+});
 check(()=>assert.ok(overnightZones(base).length>=5&&overnightZones(base).length<=8));
 check(()=>assert.equal(overnightZones(route([[-79,35],[-78,36]],120,'100')).length,0));
 check(()=>assert.ok(routeProgress({lat:40,lng:-100},base)>.3));
@@ -46,13 +52,13 @@ const weather=weatherParts({flagship:{headline_condition:'Fine in light rain; Su
 check(()=>assert.equal(weather.days[1].forecast,'mostly cloudy · high near 75 · 40% showers'));
 check(()=>assert.deepEqual(weatherParts({conditions:{days:[{day:'Saturday',forecast:'Sunny'},{day:'Sunday',forecast:'Cloudy'}],trail_note:'Leash required'}}).days,[{day:'Saturday',forecast:'Sunny'},{day:'Sunday',forecast:'Cloudy'}]));
 const warning=weatherParts({flagship:{condition_level:'adverse',headline_condition:'Saturday showers 50%; Sunday showers 70%'},conditions:{summary:'Saturday high near 75. Sunday 70% showers. Saturday morning is provisional.'}});check(()=>assert.equal(warning.days.length,2));check(()=>assert.match(warning.trail,/provisional/));check(()=>assert.equal(warning.adverse,true));
-const query=discoveryQuery(origin);for(const key of ['ice_cream','bakery','restaurant','biergarten','marketplace','garden_centre','outdoor','university','beach','viewpoint','ferry_terminal','footway','pier'])check(()=>assert.ok(query.includes(key)));
+const query=discoveryQuery(origin);for(const key of ['ice_cream','bakery','restaurant','marketplace','park','garden','nature_reserve','dog_park','viewpoint','picnic_site'])check(()=>assert.ok(query.includes(key)));
 check(()=>assert.ok(ACTIVITY_TYPES.length>=15));
 const sample={type:'node',id:1,lat:35,lon:-79,tags:{name:'Patio',amenity:'restaurant',outdoor_seating:'yes'}};
 check(()=>assert.match(activityFromOSM(sample).dog,/unverified/));check(()=>assert.equal(activityFromOSM({...sample,tags:{...sample.tags,dog:'no'}}),null));check(()=>assert.equal(activityFromOSM({...sample,tags:{...sample.tags,access:'private'}}),null));
 check(()=>assert.match(activityFromOSM({...sample,tags:{...sample.tags,dog:'yes'}}).dog,/OpenStreetMap/));
 const result=await discoverActivities(origin,{request:async(url,options)=>{assert.equal(options.referrerPolicy,'origin');assert.equal(options.method,'POST');return {ok:true,json:async()=>({elements:[sample,sample]})};}});check(()=>assert.equal(result.length,1));
-check(()=>assert.ok(query.includes('[name]->.near;')));
+check(()=>assert.ok(query.trim().split('\n').filter(line=>line.startsWith('nwr(')).every(line=>line.endsWith('["name"];'))));
 const alternatives=await drivingAlternatives(origin,{lat:36,lng:-78},{request:async url=>{assert.ok(String(url).includes('alternatives=true'));return {ok:true,json:async()=>({code:'Ok',routes:[{geometry:{type:'LineString',coordinates:[[-79,35],[-78,36]]},duration:3600,distance:16093.44,legs:[{steps:[{ref:'I-40',distance:15000}]}]}]})};}});check(()=>assert.equal(alternatives[0].corridor,'I-40'));
 const model={statuses:new Map(),groups:[],directory:[],counts:{all:0},features:[],bounds:null};const atlas=renderAtlas(model,{base:'../'});
 check(()=>assert.ok(!atlas.split('class="frame-options"')[1].split('</div></details>')[0].includes('id="recenter"')));
