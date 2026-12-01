@@ -318,6 +318,15 @@
       "official_url": "https://www.ncparks.gov/state-parks/dismal-swamp-state-park",
       "discrepancy": false,
       "note": "Current official home explicitly lists hiking and bike trails open; phones not working, park email dismal.swamp@ncparks.gov. Actual current map and trail table reviewed: sandy shared Canal Road2.2miles one way,4.4-mile return plus bridge approach; brown CR markers every half mile. Public visitor access GPS36.5057,-76.3551 at2294U.S.17N.; map shows parking east of canal and pedestrian bridge to visitor center, Canal Road north on park side. December gate and trails8a.m.–4:30p.m.; weekend visitor center9a.m.–4:30p.m.; free day use; attended leash no longer than6feet and no pets indoors. No swimming or paddling. About four hours each way from public Chapel Hill reference before breaks; early-arrival full-day limits explicit. Actual NWS forecast read: Saturday early showers/thunderstorms, partly sunny Sunday daytime, likely Sunday-night showers; no active alerts returned at retrieval. Provisional Sunday only with another forecast/access check; residual flooding or storm debris is not cleared by an open status. Immediately before release, refetched and compared home, trail table and news bytes to the genuinely reviewed sources; unchanged. Current posted open status is conditional on safe footing, never a storm clearance. Immediately before release, refetched and compared home, trail table and news bytes to the genuinely reviewed sources; unchanged. Current posted open status is conditional on safe footing, never a storm clearance."
+    },
+    {
+      "place_id": "merchants-cypress-point",
+      "status": "open",
+      "checked": "2026-12-01",
+      "checked_at": "2026-12-01T21:50:22.787Z",
+      "official_url": "https://www.ncparks.gov/state-parks/merchants-millpond-state-park",
+      "discrepancy": false,
+      "note": "Official park page lists hiking trails open and the family tent/trailer campground closed for construction. The trail table and dated park map confirm red-circle Cypress Point, an easy accessible loop of about 0.3 mile, with signed day-use parking separate from camping. Official access is at 176 Millpond Road. December park hours are 8 a.m.–6 p.m., visitor center 8 a.m.–5 p.m. Free day use; attended leash no longer than six feet; no pets in buildings. Keep back from the pond and wildlife and skip wet or unsafe footing. NWS active-alert endpoint for the public entrance returned no alerts at the recovery check. This says nothing about the missed weekend or future trail safety."
     }
   ],
   "official_hosts": [

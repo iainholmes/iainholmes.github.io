@@ -971,6 +971,54 @@
         "checked": "2026-12-01",
         "source": "https://www.ncparks.gov/state-parks/dismal-swamp-state-park"
       }
+    },
+    {
+      "id": "merchants-cypress-point",
+      "name": "Merchants Millpond State Park — Cypress Point",
+      "short_name": "Cypress Point",
+      "kind": "trail",
+      "region": "Gates County",
+      "access": {
+        "name": "Merchants Millpond public visitor access, 176 Millpond Road, Gatesville",
+        "lat": 36.4371,
+        "lng": -76.7016,
+        "coords_verified": true,
+        "coords_checked": "2026-12-01",
+        "coords_source": "NC State Parks official public visitor access GPS and address; current official park map shows signed day-use parking and red-blazed Cypress Point loop south of visitor center. Follow signs to day-use lot, not family campground."
+      },
+      "dog_policy": "Attended leash no longer than six feet; no pets inside buildings.",
+      "routes": [
+        {
+          "route_id": "merchants-cypress-point-loop@1",
+          "distance_mi": 0.3,
+          "shape": "loop",
+          "difficulty": "easy",
+          "surface": "Official accessible red-blazed pond-edge loop; check for wet surfaces."
+        }
+      ],
+      "links": [
+        {
+          "label": "Official park status and access",
+          "url": "https://www.ncparks.gov/state-parks/merchants-millpond-state-park"
+        },
+        {
+          "label": "Official trails",
+          "url": "https://www.ncparks.gov/state-parks/merchants-millpond-state-park/trails"
+        },
+        {
+          "label": "Official park map",
+          "url": "https://www.ncparks.gov/maps/merchants-millpond-state-park-map/open"
+        }
+      ],
+      "tags": [
+        "woodland",
+        "picnic"
+      ],
+      "closure": {
+        "status": "open",
+        "checked": "2026-12-01",
+        "source": "https://www.ncparks.gov/state-parks/merchants-millpond-state-park"
+      }
     }
   ]
 }

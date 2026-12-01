@@ -18,6 +18,10 @@ import { publishedPlates } from './plates.js';
 // Editorial slot and real publication date are separate; the timestamp stays machine-readable.
 function slotPublication(ed) {
   const date = publishedLabel(ed.published_at).replace(/^\S+\s/, '');
+  if (ed.archival_recovery || ed.corrections?.some(record => record.field === 'archival-recovery')) {
+    const intended = publishedLabel(expectedPublish(ed.slot, ed.weekend.start)).replace(/^\S+\s/, '');
+    return `<span>Archival recovery · Scheduled ${esc(intended)} · Published <time datetime="${esc(ed.published_at)}">${esc(date)}</time></span>`;
+  }
   return `<time datetime="${esc(ed.published_at)}">${esc(SLOT_LABEL[ed.slot].replace("'s Choice", ' edition'))} · ${esc(date)}</time>`;
 }
 

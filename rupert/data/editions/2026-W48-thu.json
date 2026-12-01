@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "id": "2026-W48-thu",
+  "slot": "thursday",
+  "status": "published",
+  "published_at": "2026-12-01T16:51:49-05:00",
+  "weekend": {
+    "start": "2026-11-28",
+    "end": "2026-11-29"
+  },
+  "flagship": {
+    "place_id": "merchants-cypress-point",
+    "title": "A small circuit at Cypress Point",
+    "standfirst": "A short red-blazed loop and a packed picnic by the millpond, conditional on safe weather and footing.",
+    "why_this_week": "Make this a pond-side pause rather than a mileage target. Follow the red circles around Cypress Point, keep Rupert close and watch the cypress shapes from the marked path. The official loop is only three-tenths of a mile; add time for a packed lunch in the designated picnic area, not a longer route through the closed family campground. It is a substantial drive for a short walk, best chosen when the millpond itself is the reason to go.",
+    "headline_condition": "Archival edition · original weekend has passed",
+    "condition_level": "adverse",
+    "snapshot": {
+      "as_of": "2026-12-01",
+      "route": {
+        "route_id": "merchants-cypress-point-loop@1",
+        "distance_mi": 0.3,
+        "shape": "loop",
+        "difficulty": "easy",
+        "surface": "Official accessible red-blazed pond-edge loop; check for wet surfaces."
+      },
+      "access": {
+        "name": "Merchants Millpond public visitor access, 176 Millpond Road, Gatesville",
+        "parking": "Navigate to the public visitor access at 176 Millpond Road and follow park signs to the day-use lot by Cypress Point. Use the official map: the loop is south of the visitor center, near the old canoe-rental area. The family tent/trailer campground is closed for construction. December gate hours 8 a.m.–6 p.m."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          205,
+          225
+        ]
+      },
+      "duration_h": [
+        0.5,
+        1.25
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets inside buildings.",
+        "water": "Carry drinking water and keep Rupert away from the pond edge; no swimming or paddling.",
+        "shade": "Cypress and wooded pond margins; picnic areas may be exposed.",
+        "watch_for": [
+          "Wet path surfaces",
+          "Pond wildlife, including alligators",
+          "Construction in closed family campground"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "photo": {
+      "id": "atlas-plate-f28f1e14088f",
+      "alt": "Engraved print of Rupert in his mustard collar standing beside a reed-lined waterway."
+    },
+    "sources": [
+      {
+        "kind": "park",
+        "label": "Official access, hours and dog rules",
+        "url": "https://www.ncparks.gov/state-parks/merchants-millpond-state-park",
+        "retrieved": "2026-12-01"
+      },
+      {
+        "kind": "park",
+        "label": "Official trail information",
+        "url": "https://www.ncparks.gov/state-parks/merchants-millpond-state-park/trails",
+        "retrieved": "2026-12-01"
+      },
+      {
+        "kind": "park",
+        "label": "Official park map",
+        "url": "https://www.ncparks.gov/maps/merchants-millpond-state-park-map/open",
+        "retrieved": "2026-12-01"
+      },
+      {
+        "kind": "park",
+        "label": "Official news and notices",
+        "url": "https://www.ncparks.gov/state-parks/merchants-millpond-state-park/news",
+        "retrieved": "2026-12-01"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "short-walk",
+      "picnic"
+    ],
+    "experience_id": "merchants-cypress-point-picnic",
+    "experience_basis": {
+      "activity_id": "leashed-pond-edge-walk",
+      "feature_id": "cypress-point-millpond",
+      "format_id": "accessible-loop-with-packed-picnic"
+    },
+    "panels": [
+      {
+        "label": "A pause, not a long hike",
+        "text": "The red-circle Cypress Point loop is 0.3 mile. Set aside time for a picnic, and weigh the drive against that short walk."
+      },
+      {
+        "label": "Keep out of the water",
+        "text": "Keep Rupert leashed and back from pond wildlife. No swimming or paddling; the closed family campground is not part of this plan."
+      }
+    ],
+    "qualities": {
+      "activity": "hike",
+      "expected_heat": "unknown"
+    },
+    "artwork": {
+      "image_id": "atlas-plate-f28f1e14088f",
+      "characters": [
+        "rupert"
+      ],
+      "brief": "Restrained environmental engraving: Rupert stands in full left-facing profile beside a diagonal, reed-lined waterway. Cream paper and layered slate-green reflections replace the recent sparse navy play bow, burgundy trot, ecru bust and curled forest study. This print adds depth without depicting a particular trail."
+    }
+  },
+  "local_trail": {
+    "place_id": "merchants-cypress-point",
+    "title": "One red-blazed circuit",
+    "line": "Walk the marked short loop only while its surfaces are safe.",
+    "snapshot": {
+      "as_of": "2026-12-01",
+      "route": {
+        "route_id": "merchants-cypress-point-loop@1",
+        "distance_mi": 0.3,
+        "shape": "loop",
+        "difficulty": "easy",
+        "surface": "Official accessible red-blazed pond-edge loop; check for wet surfaces."
+      },
+      "access": {
+        "name": "Merchants Millpond public visitor access, 176 Millpond Road, Gatesville",
+        "parking": "Navigate to the public visitor access at 176 Millpond Road and follow park signs to the day-use lot by Cypress Point. Use the official map: the loop is south of the visitor center, near the old canoe-rental area. The family tent/trailer campground is closed for construction. December gate hours 8 a.m.–6 p.m."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          205,
+          225
+        ]
+      },
+      "duration_h": [
+        0.25,
+        0.5
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets inside buildings.",
+        "water": "Carry drinking water and keep Rupert away from the pond edge; no swimming or paddling.",
+        "shade": "Cypress and wooded pond margins; picnic areas may be exposed.",
+        "watch_for": [
+          "Wet path surfaces",
+          "Pond wildlife, including alligators",
+          "Construction in closed family campground"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "short-walk"
+    ]
+  },
+  "away_mission": {
+    "place_id": "merchants-cypress-point",
+    "title": "Linger over a packed lunch",
+    "line": "Use the designated picnic area after the loop; do not extend into closed campground areas.",
+    "snapshot": {
+      "as_of": "2026-12-01",
+      "access": {
+        "name": "Merchants Millpond public visitor access, 176 Millpond Road, Gatesville",
+        "parking": "Navigate to the public visitor access at 176 Millpond Road and follow park signs to the day-use lot by Cypress Point. Use the official map: the loop is south of the visitor center, near the old canoe-rental area. The family tent/trailer campground is closed for construction. December gate hours 8 a.m.–6 p.m."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          205,
+          225
+        ]
+      },
+      "duration_h": [
+        0.5,
+        1.25
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets inside buildings.",
+        "water": "Carry drinking water and keep Rupert away from the pond edge; no swimming or paddling.",
+        "shade": "Cypress and wooded pond margins; picnic areas may be exposed.",
+        "watch_for": [
+          "Wet path surfaces",
+          "Pond wildlife, including alligators",
+          "Construction in closed family campground"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "short-walk"
+    ]
+  },
+  "wildcard": {
+    "place_id": "merchants-cypress-point",
+    "title": "Save it for another day",
+    "line": "Postpone for unsafe weather, wet footing or changed park status.",
+    "snapshot": {
+      "as_of": "2026-12-01",
+      "access": {
+        "name": "Merchants Millpond public visitor access, 176 Millpond Road, Gatesville",
+        "parking": "Navigate to the public visitor access at 176 Millpond Road and follow park signs to the day-use lot by Cypress Point. Use the official map: the loop is south of the visitor center, near the old canoe-rental area. The family tent/trailer campground is closed for construction. December gate hours 8 a.m.–6 p.m."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          205,
+          225
+        ]
+      },
+      "duration_h": [
+        0.25,
+        0.5
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets inside buildings.",
+        "water": "Carry drinking water and keep Rupert away from the pond edge; no swimming or paddling.",
+        "shade": "Cypress and wooded pond margins; picnic areas may be exposed.",
+        "watch_for": [
+          "Wet path surfaces",
+          "Pond wildlife, including alligators",
+          "Construction in closed family campground"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "short-walk"
+    ]
+  },
+  "mission": {
+    "text": "Let Rupert choose a few sniffing pauses without leaving the marked trail or disturbing wildlife.",
+    "tone": "explore"
+  },
+  "memory_prompt": {
+    "kind": "observation",
+    "text": "Where did Rupert pause along the short pond-side loop?"
+  },
+  "conditions": {
+    "kind": "unavailable",
+    "as_of": "2026-12-01T16:50:22-05:00",
+    "checked_at": "2026-12-01T21:50:22.787Z",
+    "summary": "Forecast unavailable for this archival edition because the original weekend has passed. The route and access details were checked on the recovery date. Check current park status and National Weather Service conditions before any future visit.",
+    "unavailable_reason": "The original November 28–29 weekend had ended before archival publication.",
+    "alerts": [],
+    "alerts_checked_at": "2026-12-01T21:46:44.083Z"
+  },
+  "practical": {
+    "best_window": "For a future visit, choose daylight after checking current access and weather. Finish well before the posted gate closure.",
+    "fees": "Free ordinary day use; boat rentals and reservations are separate.",
+    "bring": [
+      "Water and bowl",
+      "Six-foot leash and waste bags",
+      "Traction shoes",
+      "Official map offline"
+    ],
+    "closures_checked": "2026-12-01",
+    "closures_note": "Official park page lists hiking trails open and the family tent/trailer campground closed for construction. The trail table and dated park map confirm red-circle Cypress Point, an easy accessible loop of about 0.3 mile, with signed day-use parking separate from camping. Official access is at 176 Millpond Road. December park hours are 8 a.m.–6 p.m., visitor center 8 a.m.–5 p.m. Free day use; attended leash no longer than six feet; no pets in buildings. Keep back from the pond and wildlife and skip wet or unsafe footing. NWS active-alert endpoint for the public entrance returned no alerts at the recovery check. This says nothing about the missed weekend or future trail safety."
+  },
+  "corrections": [
+    {
+      "at": "2026-12-01T16:51:49-05:00",
+      "field": "archival-recovery",
+      "note": "Scheduled for November 26, 2026. Published after the intended weekend as an archival recovery."
+    }
+  ]
+}

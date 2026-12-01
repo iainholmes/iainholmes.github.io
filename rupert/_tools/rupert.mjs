@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { archivalRecordProblem } from './archival-release.mjs';
 import { loadRecommendationHistory } from './history-input.mjs';
 import { lockProblems } from './artwork-lock.mjs';
 import { plateNumberProblems } from './plate-numbers.mjs';
@@ -80,8 +81,10 @@ function checkEditions({ editions, schema, places, photos, accessChecks, complet
       if (parseDate(ed.weekend.start).dow !== 6) err(id, `weekend.start ${ed.weekend.start} is not a Saturday`);
       if (parseDate(ed.weekend.end).dow !== 0) err(id, `weekend.end ${ed.weekend.end} is not a Sunday`);
     }
-    if (ed.published_at && ed.weekend && nyDateString(new Date(ed.published_at)) >= ed.weekend.start)
-      err(id, 'published_at must fall before the weekend it is for');
+    if (ed.published_at && ed.weekend && nyDateString(new Date(ed.published_at)) >= ed.weekend.start) {
+      const problem = archivalRecordProblem(ed);
+      if (ed.status === 'draft' || problem) err(id, 'published_at must fall before the weekend it is for: ' + (problem || 'archival drafts retain the intended slot'));
+    }
     // Found by the W41 publishing test: a date-only as_of is read as UTC midnight and prints as the evening before.
     if (ed.conditions?.as_of && !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?[+-]\d{2}:\d{2}$/.test(ed.conditions.as_of))
       err(id, `conditions.as_of "${ed.conditions.as_of}" needs a time and offset, e.g. 2026-09-28T15:00:00-04:00`);
@@ -193,6 +196,7 @@ function manifestFrom(editions) {
       .sort((a, b) => a.published_at.localeCompare(b.published_at))
       .map(e => ({
         id: e.id, slot: e.slot, status: e.status, published_at: e.published_at, weekend: e.weekend,
+        ...(e.corrections?.some(record => record.field === 'archival-recovery') ? { archival_recovery: true } : {}),
         title: e.flagship.title, place_id: e.flagship.place_id,
         experience_key: e.flagship.experience_id || e.flagship.snapshot?.route?.route_id || null,
         options: ['flagship'].map(role => ({ role, title: e[role].title, place_id: e[role].place_id, seasons: e[role].seasons, experiences: e[role].experiences, crowd: e[role].snapshot.crowd })),
