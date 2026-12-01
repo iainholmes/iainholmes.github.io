@@ -24979,11 +24979,192 @@ Hash routes: #YYYY-MM-DD and #YYYY-MM-DD/NN (story). These are permanent keepabl
     "diversity": {"counts": {"technology": 2, "environment": 1, "policy": 1, "regional": 1}, "warnings": [], "exception": null, "needsEditorialDecision": false},
     "exceptions": []
   }
+},
+{
+  "date": "2026-12-01",
+  "issueTitle": "Cryptography, networks and institutional risk",
+  "displayDate": "Tuesday, December 1, 2026",
+  "shortDate": "Dec 1",
+  "title": "Daily Briefing",
+  "deck": "Anthropic's AI-assisted lattice result changes the long-run cryptography map without breaking today's standards. A million-path optical-network trial tests open disaster recovery, the UN records a historic slowdown in human development, an independent review sharpens the lessons of Silicon Valley Bank, and North Carolina redirects lithium-ion batteries away from disposal sites.",
+  "readTime": "8 min read",
+  "stories": [
+    {
+      "number": "01",
+      "category": "Technology · cryptography and AI-assisted research",
+      "art": "lattice-cryptography-structure",
+      "title": "Anthropic's lattice result changes the long-run cryptography map, not today's security",
+      "summary": [
+        "Anthropic released four papers, with Lean formalizations, describing results found with unreleased Claude models. The most prominent claim is a quantum, quasi-polynomial-time algorithm for certain structured lattice problems related to the mathematics behind the NIST standards ML-KEM and ML-DSA.",
+        "Independent reviewers say the result is theoretically important but not a practical break. At the parameter sets used by the standards, the new algorithm requires vastly more computation than the best known attacks, which are already beyond reach; Anthropic reported no improved classical attack on mainstream lattice systems."
+      ],
+      "why": "The result changes what researchers know about how security scales, while demonstrating that AI systems can contribute to original cryptanalysis. Conflating an asymptotic advance with a deployed-system compromise would produce the wrong operational response.",
+      "implications": [
+        ["Cybersecurity", "Organizations should continue post-quantum migration rather than pause it, while favoring hybrid deployments, higher supported security levels and systems that can replace an algorithm quickly."],
+        ["Standards and research", "NIST and other bodies face a stronger case for diversifying the mathematical foundations of standardized public-key systems and for sustained, independently reviewed AI-assisted cryptanalysis."]
+      ],
+      "sources": [
+        ["Anthropic · papers and formal proofs", "https://github.com/anthropics/formal-math/tree/main/lattices"],
+        ["Cryptography Incident Review Group · independent assessment", "https://cirg.org/statements/1/"],
+        ["Associated Press · reporting and outside perspectives", "https://apnews.com/article/88c9148acb39fb23fc344f0f53cd1596"],
+        ["Cloudflare · assessment of deployed post-quantum systems", "https://blog.cloudflare.com/pq-is-still-safe/"]
+      ],
+      "editorial": {
+        "domain": "technology",
+        "entities": ["Anthropic", "Cryptography Incident Review Group", "NIST"],
+        "disputes": ["theoretical asymptotic advance versus practical security of deployed post-quantum standards"],
+        "technologies": ["lattice cryptography", "post-quantum cryptography", "quantum algorithms", "AI-assisted mathematical research"],
+        "industries": ["cybersecurity", "software infrastructure", "financial services"],
+        "geographies": ["global"],
+        "mechanisms": ["formal proof", "independent cryptographic review", "standards diversification", "cryptographic agility"],
+        "questions": ["How should standards bodies respond when AI finds theoretically faster attacks that remain impractical at deployed parameters?"]
+      }
+    },
+    {
+      "number": "02",
+      "category": "Technology · telecom infrastructure and resilience",
+      "art": "optical-path-restoration",
+      "title": "A million-path optical-network trial halves disaster-recovery workload",
+      "summary": [
+        "NTT, 1Finity and NEC demonstrated centralized management and failure recovery across one million optical paths in a trial designed to approximate end-to-end connectivity across Japan. The system coordinated transmission equipment from different vendors through open interfaces and combined automated restoration with manual priority-setting for critical circuits.",
+        "The companies report that the workflow cut the operational workload covered by the trial by 50%, including choosing recovery methods and reconfiguring paths. The IOWN Global Forum recognized the underlying Open APN controller proof of concept; commercial-system development is planned to begin in 2027."
+      ],
+      "why": "Telecom resilience often depends on coordinating heterogeneous equipment quickly after a major failure. Open, automated control could reduce vendor lock-in and recovery time for high-capacity links serving data centers, public networks and other critical services.",
+      "implications": [
+        ["Infrastructure", "Carrier deployment would make restoration logic and open interfaces part of the operational critical path, raising the value of interoperability testing, secure control planes and manual fail-safe procedures."],
+        ["Technology markets", "A credible multivendor controller could shift competition from proprietary management stacks toward equipment performance and open integration, but a proof of concept does not establish production reliability or economics."]
+      ],
+      "sources": [
+        ["NTT · trial design, scale and results", "https://group.ntt/en/newsrelease/2026/12/01/261201a.html"],
+        ["NEC · independent publication of the joint results", "https://www.nec.com/en/press/202612/global_20261201_01.html"],
+        ["IOWN Global Forum · recognized proof-of-concept report", "https://iowngf.org/controller-for-e2e-optical-path-connection/"]
+      ],
+      "editorial": {
+        "domain": "technology",
+        "entities": ["NTT", "1Finity", "NEC", "IOWN Global Forum"],
+        "disputes": ["open multivendor network control versus proprietary management stacks"],
+        "technologies": ["optical networking", "Open APN", "network automation", "disaster recovery"],
+        "industries": ["telecommunications", "data centers", "network equipment"],
+        "geographies": ["Japan", "global telecom markets"],
+        "mechanisms": ["open interfaces", "automated path restoration", "proof-of-concept certification"],
+        "questions": ["Can open multivendor control move from a large simulation into secure carrier-scale production networks?"]
+      }
+    },
+    {
+      "number": "03",
+      "category": "Environment · human development and planetary hazards",
+      "art": "human-development-hazard-gap",
+      "title": "Human development records its slowest non-pandemic gain",
+      "summary": [
+        "The UN Development Programme's 2026 Human Development Report says the global index of health, education and income rose only 0.001 points in 2025—one fifth of its average annual increase from 1999 through 2019. Every developing region remains below its pre-2020 trajectory, and the projected shortfall for least-developed countries is about 2.5 times that of OECD countries.",
+        "The report introduces a Planetary Hazards Index covering heat and humidity, drought, extreme precipitation, floods, cyclones and wildfires. It finds that places with lower human-development scores tend to face greater exposure, while a new Nature Relationship Index shows that higher income alone does not guarantee better access to or stewardship of nature."
+      ],
+      "why": "The slowdown is not a single-year growth statistic. It indicates that gains in longevity, education and living standards have lost momentum while poorer societies face heavier climate and ecological risks and reduced development assistance.",
+      "implications": [
+        ["Development policy", "Health, education, income support and climate adaptation need joint evaluation because a hazard can erase human-capital gains, while weak services reduce the ability to recover."],
+        ["Public finance and environment", "The report strengthens the case for treating resilience and nature protection as productive investment, but its new indices will need transparent methods and country-level scrutiny before they guide funding."]
+      ],
+      "sources": [
+        ["UNDP · 2026 Human Development Report", "https://hdr.undp.org/content/human-development-report-2026"],
+        ["UNDP · release and headline findings", "https://www.undp.org/press-releases/global-human-development-progress-derailed-un-development-programme-warns"],
+        ["Reuters · independent report coverage", "https://www.reuters.com/world/un-report-shows-historic-low-progress-human-development-2026-12-01/"]
+      ],
+      "editorial": {
+        "domain": "environment",
+        "entities": ["United Nations Development Programme", "least-developed countries", "OECD countries"],
+        "disputes": ["development gains through extraction versus development compatible with nature protection"],
+        "technologies": ["Human Development Index", "Planetary Hazards Index", "Nature Relationship Index"],
+        "industries": ["development finance", "public health", "education", "agriculture"],
+        "geographies": ["global", "least-developed countries"],
+        "mechanisms": ["multidimensional measurement", "official development assistance", "climate adaptation", "nature investment"],
+        "questions": ["How can countries restore gains in health, education and income while reducing exposure to planetary hazards?"]
+      }
+    },
+    {
+      "number": "04",
+      "category": "U.S. policy · bank supervision and financial stability",
+      "art": "svb-supervision-escalation",
+      "title": "Independent SVB review finds supervisory action failed to cure known risks",
+      "summary": [
+        "The second interim report from a Federal Reserve-commissioned independent review says supervisors took substantial actions before Silicon Valley Bank failed in 2023, but those actions did not mitigate the bank's central interest-rate and liquidity vulnerabilities. The finding sharpens the distinction between recognizing risk and compelling effective remediation.",
+        "Fed Vice Chair for Supervision Michelle Bowman cited the report while describing a restructuring intended to align supervisory authority with accountability and speed escalation of material safety-and-soundness concerns. The inquiry is still underway, and this interim report's findings and causal account remain subject to further review."
+      ],
+      "why": "SVB's failure required extraordinary government intervention and exposed a gap between supervisory knowledge and outcome. The new evidence points toward decision rights, escalation and follow-through—not merely the quantity of examination activity—as central design problems.",
+      "implications": [
+        ["Financial stability", "Supervision needs clear triggers for stronger action when liquidity and interest-rate risks persist, while preserving due process and avoiding a checklist that substitutes documentation for remediation."],
+        ["Institutional accountability", "The Fed's restructuring can be judged against whether responsibility is traceable, material concerns are resolved on time and examiners can escalate without organizational drift; final recommendations are still pending."]
+      ],
+      "sources": [
+        ["Starling Advisory Group · second interim report", "https://insights.starlingtrust.com/content/feature/probative-inquiry-interim-report-public-exposure-draft"],
+        ["Federal Reserve · December 1 testimony and supervisory response", "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm"],
+        ["Federal Reserve · independent review project", "https://www.federalreserve.gov/supervisionreg/independent-review-of-the-2023-us-bank-failures.htm"],
+        ["Reuters · report context", "https://www.reuters.com/legal/transactional/fed-hired-consultant-provides-deeper-look-into-silicon-valley-banks-failure-2026-11-30/"]
+      ],
+      "editorial": {
+        "domain": "policy",
+        "entities": ["Federal Reserve", "Starling Advisory Group", "Silicon Valley Bank", "Federal Reserve Bank of San Francisco"],
+        "disputes": ["supervisory activity versus effective and timely remediation of bank risk"],
+        "technologies": ["liquidity-risk surveillance", "interest-rate risk measurement", "bank supervisory systems"],
+        "industries": ["banking", "financial regulation", "venture finance"],
+        "geographies": ["United States", "California"],
+        "mechanisms": ["independent review", "prudential supervision", "enforcement escalation", "organizational restructuring"],
+        "questions": ["How should bank supervisors convert known vulnerabilities into timely corrective action with accountable decisions?"]
+      }
+    },
+    {
+      "number": "05",
+      "category": "North Carolina · waste safety and recycling",
+      "art": "nc-battery-disposal-ban",
+      "title": "North Carolina bars lithium-ion batteries from landfills and incinerators",
+      "summary": [
+        "North Carolina's statewide disposal ban for lithium-ion batteries takes effect December 1. The batteries may no longer go into landfills or incinerators, and local governments are expected to provide or identify separate collection and recycling options for residents.",
+        "The rule responds to fires caused when damaged batteries are crushed or punctured in collection vehicles and waste facilities. It covers rechargeable batteries in phones, laptops, tools, e-bikes and many other products; safe storage, terminal protection and trained handling remain important after diversion from household trash."
+      ],
+      "why": "Lithium-ion batteries are a growing, distributed fire risk in the solid-waste system. The ban changes the legal destination, but its practical success depends on convenient collection, safe transport and sufficient recycling capacity.",
+      "implications": [
+        ["Local government and households", "Counties and municipalities need clear, accessible drop-off routes and public guidance so that compliance does not produce unsafe stockpiles or illegal dumping."],
+        ["Materials and safety", "Recovering critical materials can reduce waste and upstream demand, while damaged batteries require specialized packaging and emergency procedures throughout the collection chain."]
+      ],
+      "sources": [
+        ["North Carolina DEQ · guidance for local governments", "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/lithium-ion-batteries/lithium-ion-battery-information-local-governments"],
+        ["North Carolina DEQ · statewide landfill disposal bans", "https://www.deq.nc.gov/north-carolina-landfill-disposal-bans"],
+        ["North Carolina General Statutes · disposal prohibition", "https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_130A/GS_130A-309.10.pdf"]
+      ],
+      "editorial": {
+        "domain": "regional",
+        "feature": "north-carolina",
+        "entities": ["North Carolina Department of Environmental Quality", "North Carolina local governments", "battery retailers", "waste operators"],
+        "disputes": ["disposal convenience and local cost versus fire prevention and materials recovery"],
+        "technologies": ["lithium-ion batteries", "battery recycling", "hazardous-material handling"],
+        "industries": ["solid waste", "recycling", "consumer electronics", "electric mobility"],
+        "geographies": ["North Carolina"],
+        "mechanisms": ["statewide landfill ban", "incineration ban", "local collection planning", "retailer guidance"],
+        "questions": ["Can North Carolina build a convenient battery-recovery network without transferring fire risk to collection and transport sites?"]
+      }
+    }
+  ],
+  "signalTitle": "What changed, and what did not",
+  "signal": [
+    "These five do not form one policy story. The cryptography result changes theoretical knowledge without breaking deployed systems; the optical trial demonstrates scale without proving commercial readiness; the UN report measures a broad development slowdown; the SVB review concerns institutional follow-through; and North Carolina's ban changes waste practice.",
+    "The common editorial discipline is to preserve each development's boundary. A formal algorithm is not an exploit, a proof of concept is not a carrier rollout, an index is not a causal model, an interim review is not a final verdict, and a disposal ban is not yet a complete recycling network."
+  ],
+  "editorialSelection": {
+    "historyDates": ["2026-11-30", "2026-11-29", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24"],
+    "assessments": [
+      {"number": "01", "title": "Anthropic's lattice result changes the long-run cryptography map, not today's security", "rawPenalty": 5.857142857142857, "penalty": 5.857142857142857, "override": false, "development": null, "matchedDates": ["2026-11-30", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24"]},
+      {"number": "02", "title": "A million-path optical-network trial halves disaster-recovery workload", "rawPenalty": 9.571428571428571, "penalty": 9.571428571428571, "override": false, "development": null, "matchedDates": ["2026-11-30", "2026-11-29", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24"]},
+      {"number": "03", "title": "Human development records its slowest non-pandemic gain", "rawPenalty": 4.857142857142858, "penalty": 4.857142857142858, "override": false, "development": null, "matchedDates": ["2026-11-30", "2026-11-29", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24"]},
+      {"number": "04", "title": "Independent SVB review finds supervisory action failed to cure known risks", "rawPenalty": 8.714285714285715, "penalty": 8.714285714285715, "override": false, "development": null, "matchedDates": ["2026-11-30", "2026-11-29", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24"]},
+      {"number": "05", "title": "North Carolina bars lithium-ion batteries from landfills and incinerators", "rawPenalty": 9.571428571428573, "penalty": 9.571428571428573, "override": false, "development": null, "matchedDates": ["2026-11-30", "2026-11-29", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24"]}
+    ],
+    "diversity": {"counts": {"technology": 2, "environment": 1, "policy": 1, "regional": 1}, "warnings": [], "exception": null, "needsEditorialDecision": false},
+    "exceptions": []
+  }
 }
 ]
 }
 </script>
-<script src="artwork-archive.js?v=ed83fc866541"></script>
+<script src="artwork-archive.js?v=f8292c3bdbf9"></script>
 <script src="artwork.js?v=04d711e222e1"></script>
 <script>
 (function(){

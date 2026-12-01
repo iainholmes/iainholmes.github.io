@@ -2878,5 +2878,47 @@
       "recentWindow": 3
     },
     "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 063: Chip diversion / productive capacity\"><title>Field Brief · 063 · Chip diversion / productive capacity</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 115) scale(3.15)\"><path d=\"M5 50H95\" stroke=\"#221a14\" stroke-width=\"12\"/><path d=\"M50 5V95\" stroke=\"#c5ad88\" stroke-width=\"8\"/><circle cx=\"50\" cy=\"50\" r=\"18\" fill=\"#8a2a36\"/><path d=\"M15 20H35V40H15ZM65 60H85V80H65Z\" fill=\"#221a14\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M5 57H95V68H5ZM16 68V96M84 68V96\" fill=\"#221a14\" stroke=\"#221a14\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"22\" r=\"16\" fill=\"#8a2a36\"/><path d=\"M31 54V44Q50 29 69 44V54Z\" fill=\"#c5ad88\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 063 / 2026-11-30</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Chip diversion / productive capacity</text></g></svg>"
+  },
+  "fb:2026-12-01": {
+    "key": "fb",
+    "date": "2026-12-01",
+    "no": "064",
+    "identity": "Field Brief",
+    "theme": "institutions",
+    "framing": "Anthropic's AI-assisted lattice result changes the long-run cryptography map without breaking today's standards. A million-path optical-network trial tests open disaster recovery, the UN records a historic slowdown in human development, an independent review sharpens the lessons of Silicon Valley Bank, and North Carolina redirects lithium-ion batteries away from disposal sites. What changed, and what did not These five do not form one policy story. The cryptography result changes theoretical knowledge without breaking deployed systems; the optical trial demonstrates scale without proving commercial readiness; the UN report measures a broad development slowdown; the SVB review concerns institutional follow-through; and North Carolina's ban changes waste practice. The common editorial discipline is to preserve each development's boundary. A formal algorithm is not an exploit, a proof of concept is not a carrier rollout, an index is not a causal model, an interim review is not a final verdict, and a disposal ban is not yet a complete recycling network.",
+    "version": 6,
+    "subject": "infrastructure",
+    "composition": "spread-facing-measures-coupled-grid-aperture-frame",
+    "signature": "issue:spread-facing-measures-coupled-grid-aperture-frame",
+    "phrase": "Cryptography / capability limits",
+    "seed": 2285821849,
+    "geometry": "<g transform=\"translate(60 175) scale(2.4)\"><path d=\"M5 10H40V90H5ZM60 10H95V90H60Z\" fill=\"$ink\"/><path d=\"M40 32H60M40 68H60\" stroke=\"$accent\" stroke-width=\"10\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M5 7H95V93H5ZM27 29V72H73V29Z\" fill=\"$ink\" fill-rule=\"evenodd\"/><path d=\"M40 15V85M60 15V85\" stroke=\"$accent\" stroke-width=\"7\"/></g><path d=\"M315 100V500\" stroke=\"$support\" stroke-width=\"5\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "02"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 14
+      },
+      {
+        "concept": "risk",
+        "storyNumbers": [
+          "04"
+        ],
+        "score": 13
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 63,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 064: Cryptography / capability limits\"><title>Field Brief · 064 · Cryptography / capability limits</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(60 175) scale(2.4)\"><path d=\"M5 10H40V90H5ZM60 10H95V90H60Z\" fill=\"#221a14\"/><path d=\"M40 32H60M40 68H60\" stroke=\"#8a2a36\" stroke-width=\"10\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M5 7H95V93H5ZM27 29V72H73V29Z\" fill=\"#221a14\" fill-rule=\"evenodd\"/><path d=\"M40 15V85M60 15V85\" stroke=\"#8a2a36\" stroke-width=\"7\"/></g><path d=\"M315 100V500\" stroke=\"#c5ad88\" stroke-width=\"5\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 064 / 2026-12-01</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Cryptography / capability limits</text></g></svg>"
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.PeriodicalsMarkArchive=archive;})(typeof window==='object'?window:{});

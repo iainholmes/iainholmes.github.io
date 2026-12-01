@@ -3704,6 +3704,68 @@
         "seed": 2484701910,
         "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A state-law record branches into North Carolina education and economic-development accounts\"><title>North Carolina&#39;s broad budget-adjustment bill becomes law without the governor&#39;s signature</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-11-30-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-11-30-05)\"><path d=\"M65 115H330V525H65Z\" fill=\"#2c241d\"/><path d=\"M105 185H290M105 260H290M105 335H250\" stroke=\"#f4ead7\" stroke-width=\"20\"/><path d=\"M190 430H275\" stroke=\"#c98a12\" stroke-width=\"27\"/><path d=\"M330 315H425\" stroke=\"#c4452c\" stroke-width=\"30\"/><path d=\"M425 315H535V155H735M535 315H735M425 315H535V475H735\" fill=\"none\" stroke=\"#1b4a6b\" stroke-width=\"27\"/><circle cx=\"425\" cy=\"315\" r=\"46\" fill=\"#7a1f33\"/><path d=\"M575 95H750V215H575Z\" fill=\"#1d5f47\"/><path d=\"M575 255H750V375H575Z\" fill=\"#7c5a3e\"/><path d=\"M575 415H750V535H575Z\" fill=\"#c98a12\"/><path d=\"M610 155H715M610 315H715M610 475H715\" stroke=\"#f4ead7\" stroke-width=\"18\"/></g></svg>"
       }
+    },
+    "2026-12-01": {
+      "01": {
+        "version": 2,
+        "date": "2026-12-01",
+        "number": "01",
+        "category": "Technology · cryptography and AI-assisted research",
+        "topic": "research",
+        "title": "Anthropic's lattice result changes the long-run cryptography map, not today's security",
+        "composition": "lattice-cryptography-structure",
+        "signature": "plate:lattice-cryptography-structure",
+        "seed": 3087696302,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A structured lattice meets a separate practical-security boundary\"><title>Anthropic&#39;s lattice result changes the long-run cryptography map, not today&#39;s security</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-01-01\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-01-01)\"><path d=\"M70 110H390V510H70Z\" fill=\"#2c241d\"/><path d=\"M105 150L355 470M105 230L295 470M165 150L355 390M105 310L235 470M245 150L355 270\" stroke=\"#f4ead7\" stroke-width=\"13\"/><circle cx=\"215\" cy=\"310\" r=\"54\" fill=\"#c98a12\"/><path d=\"M445 90V530\" stroke=\"#7a1f33\" stroke-width=\"28\"/><path d=\"M505 165H725V455H505Z\" fill=\"#1b4a6b\"/><path d=\"M545 225H685M545 305H685M545 385H630\" stroke=\"#f4ead7\" stroke-width=\"20\"/><path d=\"M420 310H505\" stroke=\"#c4452c\" stroke-width=\"25\"/></g></svg>"
+      },
+      "02": {
+        "version": 2,
+        "date": "2026-12-01",
+        "number": "02",
+        "category": "Technology · telecom infrastructure and resilience",
+        "topic": "infrastructure",
+        "title": "A million-path optical-network trial halves disaster-recovery workload",
+        "composition": "multivendor-optical-controller",
+        "signature": "plate:multivendor-optical-controller",
+        "seed": 3928841543,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"One controller coordinates optical equipment from different vendors\"><title>A million-path optical-network trial halves disaster-recovery workload</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-01-02\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-01-02)\"><path d=\"M65 105H265V260H65ZM535 105H735V260H535ZM300 380H500V545H300Z\" fill=\"#2c241d\"/><path d=\"M105 155H225M575 155H695M340 435H460\" stroke=\"#f4ead7\" stroke-width=\"20\"/><path d=\"M265 183H400V380M535 183H400\" fill=\"none\" stroke=\"#1b4a6b\" stroke-width=\"27\"/><circle cx=\"400\" cy=\"183\" r=\"52\" fill=\"#c98a12\"/><path d=\"M370 183H430M400 153V213\" stroke=\"#7a1f33\" stroke-width=\"14\"/></g></svg>"
+      },
+      "03": {
+        "version": 2,
+        "date": "2026-12-01",
+        "number": "03",
+        "category": "Environment · human development and planetary hazards",
+        "topic": "climate",
+        "title": "Human development records its slowest non-pandemic gain",
+        "composition": "human-development-hazard-gap",
+        "signature": "plate:human-development-hazard-gap",
+        "seed": 2701562130,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Human-development gains narrow as planetary hazards rise unevenly\"><title>Human development records its slowest non-pandemic gain</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-01-03\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-01-03)\"><path d=\"M70 520V420H200V340H330V275H460V230H590V205H730V520Z\" fill=\"#1b4a6b\"/><path d=\"M90 420H185M220 340H315M350 275H445M480 230H575M610 205H715\" stroke=\"#f4ead7\" stroke-width=\"16\"/><path d=\"M80 115Q230 40 360 135T650 125\" fill=\"none\" stroke=\"#7a1f33\" stroke-width=\"38\"/><path d=\"M515 85L560 145L605 70L675 155\" fill=\"none\" stroke=\"#c98a12\" stroke-width=\"21\"/></g></svg>"
+      },
+      "04": {
+        "version": 2,
+        "date": "2026-12-01",
+        "number": "04",
+        "category": "U.S. policy · bank supervision and financial stability",
+        "topic": "finance",
+        "title": "Independent SVB review finds supervisory action failed to cure known risks",
+        "composition": "bank-risk-remediation",
+        "signature": "plate:bank-risk-remediation",
+        "seed": 3177121200,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Interest-rate and liquidity warnings fail to close a bank-risk gap\"><title>Independent SVB review finds supervisory action failed to cure known risks</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-01-04\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-01-04)\"><path d=\"M70 120H335V520H70Z\" fill=\"#2c241d\"/><path d=\"M110 190H295M110 270H295M110 350H245\" stroke=\"#f4ead7\" stroke-width=\"20\"/><path d=\"M335 320H465\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M465 155H725V520H465Z\" fill=\"#1b4a6b\"/><path d=\"M510 215L555 270L610 195L680 305\" fill=\"none\" stroke=\"#7a1f33\" stroke-width=\"24\"/><path d=\"M510 445H680\" stroke=\"#f4ead7\" stroke-width=\"24\"/><circle cx=\"465\" cy=\"320\" r=\"46\" fill=\"#c4452c\"/></g></svg>"
+      },
+      "05": {
+        "version": 2,
+        "date": "2026-12-01",
+        "number": "05",
+        "category": "North Carolina · waste safety and recycling",
+        "topic": "climate",
+        "title": "North Carolina bars lithium-ion batteries from landfills and incinerators",
+        "composition": "nc-battery-disposal-ban",
+        "signature": "plate:nc-battery-disposal-ban",
+        "seed": 1155184929,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A battery is diverted away from landfill and incineration\"><title>North Carolina bars lithium-ion batteries from landfills and incinerators</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-01-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-01-05)\"><path d=\"M70 405L210 270L350 405V535H70Z\" fill=\"#7c5a3e\"/><path d=\"M105 405H315M135 450H285M175 500H245\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M455 120H665V320H455Z\" fill=\"#2c241d\"/><path d=\"M665 185H720V255H665\" fill=\"#2c241d\"/><path d=\"M495 220H625\" stroke=\"#c98a12\" stroke-width=\"34\"/><path d=\"M350 365H455\" stroke=\"#c4452c\" stroke-width=\"29\"/><path d=\"M420 335L455 365L420 395\" fill=\"none\" stroke=\"#c4452c\" stroke-width=\"15\"/><path d=\"M455 410H715V535H455Z\" fill=\"#1d5f47\"/><path d=\"M500 472H670\" stroke=\"#f4ead7\" stroke-width=\"22\"/></g></svg>"
+      }
     }
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.FieldBriefArtworkArchive=archive;})(typeof window==='object'?window:{});
