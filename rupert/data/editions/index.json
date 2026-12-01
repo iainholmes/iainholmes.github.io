@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_by": "rupert/_tools/rupert.mjs",
-  "revision": "776709a41e07d64b",
+  "revision": "608f9eb5b1b53c43",
   "editions": [
     {
       "id": "2026-W40-tue",
@@ -955,6 +955,57 @@
       ],
       "photo_id": "atlas-plate-b62f56c9c38c",
       "path": "data/editions/2026-W49-tue.json"
+    },
+    {
+      "id": "2026-W48-thu",
+      "slot": "thursday",
+      "status": "published",
+      "published_at": "2026-12-01T16:51:49-05:00",
+      "weekend": {
+        "start": "2026-11-28",
+        "end": "2026-11-29"
+      },
+      "archival_recovery": true,
+      "title": "A small circuit at Cypress Point",
+      "place_id": "merchants-cypress-point",
+      "experience_key": "merchants-cypress-point-picnic",
+      "options": [
+        {
+          "role": "flagship",
+          "title": "A small circuit at Cypress Point",
+          "place_id": "merchants-cypress-point",
+          "seasons": [
+            "spring",
+            "autumn",
+            "winter"
+          ],
+          "experiences": [
+            "short-walk",
+            "picnic"
+          ],
+          "crowd": {
+            "typical_level": null,
+            "low_crowd_window": null,
+            "peak_period": null,
+            "weekend_vs_weekday": null,
+            "foot_traffic": null,
+            "dog_density": null,
+            "attendance": null,
+            "perceived_crowding": null
+          }
+        }
+      ],
+      "place_ids": [
+        "merchants-cypress-point"
+      ],
+      "place_roles": [
+        {
+          "place_id": "merchants-cypress-point",
+          "role": "flagship"
+        }
+      ],
+      "photo_id": "atlas-plate-f28f1e14088f",
+      "path": "data/editions/2026-W48-thu.json"
     }
   ]
 }

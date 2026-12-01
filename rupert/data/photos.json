@@ -513,6 +513,31 @@
         "composition_key": "navy-front-diagonal-playbow-low-paws-single-ball@1"
       },
       "plate_no": 19
+    },
+    {
+      "id": "atlas-plate-f28f1e14088f",
+      "file": "atlas-plate-f28f1e14088f",
+      "kind": "plate",
+      "provenance": "editorial",
+      "width": 1122,
+      "height": 1402,
+      "widths": [
+        800,
+        1122
+      ],
+      "alt": "Engraved print of Rupert in his mustard collar standing beside a reed-lined waterway.",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "caption": "TRA Plate No. 020",
+      "generation": {
+        "owner": "2026-W48-thu/flagship",
+        "created_at": "2026-12-01",
+        "style_version": "atlas-engraved-3",
+        "composition_key": "standing-left-full-profile-diagonal-waterway-reeds-cream@1"
+      },
+      "plate_no": 20
     }
   ]
 }

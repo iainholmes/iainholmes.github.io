@@ -10,6 +10,7 @@ import { accessProblem } from '../assets/js/core/publication.js';
 import { nyDateString } from '../assets/js/core/dates.js';
 import { expectedPublish } from '../assets/js/core/editions.js';
 import { cycleWeekend } from '../assets/js/core/cycles.js';
+import { ARCHIVAL_EDITION, isArchivalEdition } from './archival-release.mjs';
 import { loadRecommendationHistory } from './history-input.mjs';
 
 const ROOT=fileURLToPath(new URL('../',import.meta.url));
@@ -159,15 +160,17 @@ export async function stagePacket(root,packet,work,{candidateKey,now=new Date()}
   return {work,edition_id:ed.id,candidate_key:c.key};
 }
 
-export async function promoteAssembly(root,work,{apply=false}={}) {
+export async function promoteAssembly(root,work,{apply=false,archiveId}={}) {
   work=await privatePath(root,work);const state=await readJSON(join(work,'assembly.json')),r=join(work,'rupert');
   assert(state.version===2,'Reassemble with the current private handoff contract before publishing.');
   const history=await editionData(root),already=history.find(e=>e.id===state.edition_id);
   if(already) {assert(['published','withdrawn'].includes(already.status) && imageId(already)===state.art_id,'Slot already exists with a different association.');assert(!(await lockProblems(root,history,await readJSON(join(root,'data/photos.json')),{publicTree:true})).length,'Published retry integrity failed.');return {already_released:true};}
   assert(objectDigest(await assemblyBaseline(root))===objectDigest(state.base),'Atlas or identity files changed since private assembly; refetch/reassemble before release.');
   const target=await readJSON(join(r,`data/editions/${state.edition_id}.json`)),now=new Date();
-  assert(target.weekend.start===cycleWeekend(now).start && now>=expectedPublish(target.slot,target.weekend.start),'Guarded private release failed: target publication slot is not due; public checkout is unchanged.');
-  const check=spawnSync(process.execPath,[join(r,'_tools/publish.mjs'),'release',...(apply?['--apply']:[])],{encoding:'utf8',maxBuffer:4*1024*1024});
+  const archival = archiveId !== undefined;
+  if (archival) assert(archiveId === ARCHIVAL_EDITION && state.edition_id === archiveId && isArchivalEdition(target),'Wrong explicitly authorized archival slot.');
+  assert(archival || (target.weekend.start===cycleWeekend(now).start && now>=expectedPublish(target.slot,target.weekend.start)),'Guarded private release failed: target publication slot is not due; public checkout is unchanged.');
+  const check=spawnSync(process.execPath,[join(r,'_tools/publish.mjs'),...(archival ? ['archive-release', archiveId] : ['release']),...(apply?['--apply']:[])],{encoding:'utf8',maxBuffer:4*1024*1024});
   await writeFile(join(work,'release-validation.log'),check.stdout+check.stderr,{mode:0o600});
   const reason=check.stderr.split('\n').find(line=>line.startsWith(state.edition_id+': '));
   assert(check.status===0,'Guarded private release failed; public checkout is unchanged. '+(reason||'See private release log.'));
@@ -193,8 +196,8 @@ if(process.argv[1] && resolve(process.argv[1])===fileURLToPath(import.meta.url))
     else if(cmd==='seal') {const p=seal(await readJSON(input));await validatePreparation(p,ROOT);const path=await privatePath(ROOT,output);await writeFile(path,JSON.stringify(p,null,2)+'\n',{mode:0o600});console.log(recommendations?'Recommendations validated and sealed; publisher artwork and release approval are still required.':'Private packet validated and sealed; two candidates and unused artwork remain undisclosed.');}
     else if(cmd==='check') {await validatePreparation(await readJSON(input),ROOT);console.log(recommendations?'Recommendations verified; publisher artwork and release approval are still required.':'Private preparation verified; contents withheld.');}
     else if(cmd==='stage') {const r=await stagePacket(ROOT,await readJSON(input),output,{candidateKey:process.argv.includes('--alternative')?'alternative':undefined});console.log(JSON.stringify(r));}
-    else if(cmd==='publish') {textResult(await promoteAssembly(ROOT,input,{apply:process.argv.includes('--apply')}));}
-    else throw Error('Usage: private-staging.mjs init PRIVATE_STORE | seal PRIVATE_INPUT PRIVATE_PACKET [--recommendations] | check PRIVATE_PACKET [--recommendations] | stage PRIVATE_PACKET PRIVATE_WORK [--alternative] | publish PRIVATE_WORK [--apply]');
+    else if(cmd==='publish') {textResult(await promoteAssembly(ROOT,input,{apply:process.argv.includes('--apply'),archiveId:process.argv.find(a=>a.startsWith('--archive='))?.slice('--archive='.length)}));}
+    else throw Error('Usage: private-staging.mjs init PRIVATE_STORE | seal PRIVATE_INPUT PRIVATE_PACKET [--recommendations] | check PRIVATE_PACKET [--recommendations] | stage PRIVATE_PACKET PRIVATE_WORK [--alternative] | publish PRIVATE_WORK [--archive=2026-W48-thu] [--apply]');
   }catch(e){console.error(e.message);process.exitCode=1;}
 }
 function textResult(result){console.log(JSON.stringify(result));}

@@ -26,6 +26,11 @@ export function accessProblem(edition, checks, officialHosts) {
 export function releaseProblem(edition, { checks, officialHosts, reviews, now = new Date() }) {
   if (edition.status !== 'draft') return 'Only a draft may be released.';
   if (edition.weekend.start !== cycleWeekend(now).start || now < expectedPublish(edition.slot, edition.weekend.start)) return 'This publication slot is not due.';
+  return releaseEvidenceProblem(edition, { checks, officialHosts, reviews, now });
+}
+
+// The normal and explicitly authorized archival commands share every evidence gate.
+export function releaseEvidenceProblem(edition, { checks, officialHosts, reviews, now }) {
   const today = nyDateString(now), at = now.toISOString();
   const access = accessProblem({ ...edition, status: 'published', published_at: at }, checks, officialHosts);
   if (access) return access;
