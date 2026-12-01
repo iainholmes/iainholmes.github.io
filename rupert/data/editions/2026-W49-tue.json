@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "id": "2026-W49-tue",
+  "slot": "tuesday",
+  "status": "published",
+  "published_at": "2026-12-01T07:12:26-05:00",
+  "weekend": {
+    "start": "2026-12-05",
+    "end": "2026-12-06"
+  },
+  "flagship": {
+    "place_id": "dismal-swamp-canal-road",
+    "title": "Canal Road, out and back",
+    "standfirst": "A longer leashed walk on a sandy canal-side route, with an early finish and a substantial drive.",
+    "why_this_week": "The 2.2-mile Canal Road gives Rupert a straightforward longer walk through the swamp woods: follow the brown CR markers north and return the same way. Allow 4.4 miles plus the pedestrian-bridge approach from public parking, and turn around early if his energy or footing calls for it. This is a full day away, with roughly four hours driving each way from the public Chapel Hill reference before breaks. Choose it only when that travel is worthwhile and a 10 a.m. start is practical. Saturday currently includes early thunderstorms; Sunday daylight is the provisional choice after another forecast and access check. Flooding, hanging limbs or storm debris mean postpone, regardless of the posted open status.",
+    "headline_condition": "Saturday storms; Sunday provisional",
+    "condition_level": "adverse",
+    "snapshot": {
+      "as_of": "2026-12-01",
+      "route": {
+        "route_id": "dismal-canal-road-return@1",
+        "distance_mi": 4.4,
+        "shape": "out and back",
+        "difficulty": "easy",
+        "surface": "Sandy multiuse trail; 2.2 miles one way according to current official trail table. Allow extra time and distance for the approach from parking across the bridge. Wet ground and storm debris may persist."
+      },
+      "access": {
+        "name": "Dismal Swamp public visitor access, 2294 U.S. 17 N., South Mills",
+        "parking": "Use signed public parking at 2294 U.S. 17 N.; the official map shows the pedestrian bridge across the canal to the visitor center and park trails. Follow Canal Road north on the park side, using brown CR markers every half mile. Return by the same route. Do not enter from an unsigned roadside or continue onto other road trails. December gate and trails close at 4:30 p.m.; aim back at the car by 3:30 p.m."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          235,
+          255
+        ]
+      },
+      "duration_h": [
+        2,
+        3
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets inside buildings.",
+        "water": "Carry drinking water and a bowl. Keep Rupert out of canals and swamp water; no swimming or paddling.",
+        "shade": "Wooded canal corridor; wind-damaged limbs remain a concern even after warnings expire.",
+        "watch_for": [
+          "Storm debris and hanging limbs",
+          "Standing water and slippery footing",
+          "Cyclists on the shared trail",
+          "Early 4:30 p.m. trail and gate closure"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "photo": {
+      "id": "atlas-plate-b62f56c9c38c",
+      "alt": "Engraved print of Rupert in his mustard collar, bowing toward a tennis ball on a navy field."
+    },
+    "sources": [
+      {
+        "kind": "park",
+        "label": "Official access, hours and dog rules",
+        "url": "https://www.ncparks.gov/state-parks/dismal-swamp-state-park",
+        "retrieved": "2026-12-01"
+      },
+      {
+        "kind": "park",
+        "label": "Official trail information",
+        "url": "https://www.ncparks.gov/state-parks/dismal-swamp-state-park/trails",
+        "retrieved": "2026-12-01"
+      },
+      {
+        "kind": "park",
+        "label": "Official park map",
+        "url": "https://www.ncparks.gov/maps/dismal-swamp-state-park-map/open",
+        "retrieved": "2026-12-01"
+      },
+      {
+        "kind": "park",
+        "label": "Official news and notices",
+        "url": "https://www.ncparks.gov/state-parks/dismal-swamp-state-park/news",
+        "retrieved": "2026-12-01"
+      },
+      {
+        "kind": "forecast",
+        "label": "National Weather Service — dated weekend forecast and active alerts",
+        "url": "https://api.weather.gov/gridpoints/AKQ/90,36/forecast",
+        "retrieved": "2026-12-01"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "woodland",
+      "full-day"
+    ],
+    "experience_id": "dismal-canal-road-return",
+    "experience_basis": {
+      "activity_id": "leashed-canal-corridor-walk",
+      "feature_id": "dismal-swamp-canal-road",
+      "format_id": "sandy-four-mile-return"
+    },
+    "panels": [
+      {
+        "label": "One road, back the same way",
+        "text": "Brown CR markers identify Canal Road. Its 2.2-mile one-way length gives a 4.4-mile return walk, with a separate bridge approach from parking."
+      },
+      {
+        "label": "Early gate, weather check",
+        "text": "December trails and gate close at4:30p.m. Aim back at the car by3:30p.m. Saturday storms make Sunday provisional; recheck access and avoid residual flooding or debris."
+      }
+    ],
+    "qualities": {
+      "activity": "hike",
+      "expected_heat": "unknown"
+    },
+    "artwork": {
+      "image_id": "atlas-plate-b62f56c9c38c",
+      "brief": "Original engraved editorial illustration of Rupert in a play bow, wearing his mustard collar. No documentary location claim.",
+      "characters": [
+        "rupert"
+      ]
+    }
+  },
+  "local_trail": {
+    "place_id": "dismal-swamp-canal-road",
+    "title": "Turn back sooner",
+    "line": "Keep to Canal Road and turn around well before the far end if Rupert or the footing needs a shorter walk; the long drive remains.",
+    "snapshot": {
+      "as_of": "2026-12-01",
+      "access": {
+        "name": "Dismal Swamp public visitor access, 2294 U.S. 17 N., South Mills",
+        "parking": "Use signed public parking at 2294 U.S. 17 N.; the official map shows the pedestrian bridge across the canal to the visitor center and park trails. Follow Canal Road north on the park side, using brown CR markers every half mile. Return by the same route. Do not enter from an unsigned roadside or continue onto other road trails. December gate and trails close at 4:30 p.m.; aim back at the car by 3:30 p.m."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          235,
+          255
+        ]
+      },
+      "duration_h": [
+        0.5,
+        1
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets inside buildings.",
+        "water": "Carry drinking water and a bowl. Keep Rupert out of canals and swamp water; no swimming or paddling.",
+        "shade": "Wooded canal corridor; wind-damaged limbs remain a concern even after warnings expire.",
+        "watch_for": [
+          "Storm debris and hanging limbs",
+          "Standing water and slippery footing",
+          "Cyclists on the shared trail",
+          "Early 4:30 p.m. trail and gate closure"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "woodland"
+    ]
+  },
+  "away_mission": {
+    "place_id": "dismal-swamp-canal-road",
+    "title": "The full out-and-back",
+    "line": "Walk the signed Canal Road route to its end and return only if conditions, energy and daylight allow.",
+    "snapshot": {
+      "as_of": "2026-12-01",
+      "route": {
+        "route_id": "dismal-canal-road-return@1",
+        "distance_mi": 4.4,
+        "shape": "out and back",
+        "difficulty": "easy",
+        "surface": "Sandy multiuse trail; 2.2 miles one way according to current official trail table. Allow extra time and distance for the approach from parking across the bridge. Wet ground and storm debris may persist."
+      },
+      "access": {
+        "name": "Dismal Swamp public visitor access, 2294 U.S. 17 N., South Mills",
+        "parking": "Use signed public parking at 2294 U.S. 17 N.; the official map shows the pedestrian bridge across the canal to the visitor center and park trails. Follow Canal Road north on the park side, using brown CR markers every half mile. Return by the same route. Do not enter from an unsigned roadside or continue onto other road trails. December gate and trails close at 4:30 p.m.; aim back at the car by 3:30 p.m."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          235,
+          255
+        ]
+      },
+      "duration_h": [
+        2,
+        3
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets inside buildings.",
+        "water": "Carry drinking water and a bowl. Keep Rupert out of canals and swamp water; no swimming or paddling.",
+        "shade": "Wooded canal corridor; wind-damaged limbs remain a concern even after warnings expire.",
+        "watch_for": [
+          "Storm debris and hanging limbs",
+          "Standing water and slippery footing",
+          "Cyclists on the shared trail",
+          "Early 4:30 p.m. trail and gate closure"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "woodland"
+    ]
+  },
+  "wildcard": {
+    "place_id": "dismal-swamp-canal-road",
+    "title": "Save the journey",
+    "line": "Postpone for active warnings, standing water, hanging limbs, unsafe footing or an official closure. An outdoor picnic is not a storm fallback.",
+    "snapshot": {
+      "as_of": "2026-12-01",
+      "access": {
+        "name": "Dismal Swamp public visitor access, 2294 U.S. 17 N., South Mills",
+        "parking": "Use signed public parking at 2294 U.S. 17 N.; the official map shows the pedestrian bridge across the canal to the visitor center and park trails. Follow Canal Road north on the park side, using brown CR markers every half mile. Return by the same route. Do not enter from an unsigned roadside or continue onto other road trails. December gate and trails close at 4:30 p.m.; aim back at the car by 3:30 p.m."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          235,
+          255
+        ]
+      },
+      "duration_h": [
+        0.25,
+        0.5
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets inside buildings.",
+        "water": "Carry drinking water and a bowl. Keep Rupert out of canals and swamp water; no swimming or paddling.",
+        "shade": "Wooded canal corridor; wind-damaged limbs remain a concern even after warnings expire.",
+        "watch_for": [
+          "Storm debris and hanging limbs",
+          "Standing water and slippery footing",
+          "Cyclists on the shared trail",
+          "Early 4:30 p.m. trail and gate closure"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "woodland"
+    ]
+  },
+  "mission": {
+    "text": "Let Rupert choose a few sniffing pauses without leaving the marked trail or disturbing wildlife.",
+    "tone": "explore"
+  },
+  "memory_prompt": {
+    "kind": "observation",
+    "text": "Where did Rupert stop longest along the sandy canal road?"
+  },
+  "conditions": {
+    "kind": "forecast",
+    "as_of": "2026-12-01T05:18:01-05:00",
+    "checked_at": "2026-12-01T12:11:26.776Z",
+    "source": {
+      "label": "National Weather Service",
+      "url": "https://api.weather.gov/gridpoints/AKQ/90,36/forecast",
+      "issued_at": "2026-12-01T10:18:01.000Z",
+      "retrieved_at": "2026-12-01T12:11:26.776Z"
+    },
+    "days": [
+      {
+        "day": "Saturday",
+        "forecast": "Showers and thunderstorms before 7am. Partly sunny, with a high near 74. Chance of precipitation is 90%."
+      },
+      {
+        "day": "Sunday",
+        "forecast": "Partly sunny, with a high near 65."
+      }
+    ],
+    "summary": "Saturday: Showers and thunderstorms before 7am. Partly sunny, with a high near 74. Chance of precipitation is 90%. Sunday: Partly sunny, with a high near 65. Saturday night: Partly cloudy, with a low around 51. Sunday night: Rain showers likely after 7pm. Mostly cloudy, with a low around 54. Chance of precipitation is 60%.",
+    "alerts": [],
+    "alerts_checked_at": "2026-12-01T12:11:26.776Z",
+    "pivot": {
+      "if": "Thunder, heavy rain, flooded paths, fallen or hanging limbs, strong wind, unsafe footing or official closure",
+      "note": "Postpone rather than switching to another exposed outdoor route or picnic. Wait at least 30 minutes after the last thunder; after storms, recheck official status and turn back for water or debris."
+    },
+    "trail_note": "Saturday early thunderstorms are forecast. Prefer a provisional Sunday daylight walk only after another NWS and park-status check. Standing water, unstable limbs or storm debris mean postpone; stay on the marked road and keep Rupert out of canals."
+  },
+  "practical": {
+    "best_window": "Provisional Sunday 10 a.m.–1 p.m. on foot, only after a fresh weather, official access and post-storm trail check. Allow roughly four hours driving each way plus breaks from the public Chapel Hill reference. Return to the car by 3:30 p.m.; gate and trails close at 4:30 p.m. Saturday has early thunderstorms; Sunday-night showers are likely.",
+    "fees": "Free ordinary day use; boat rentals and reservations are separate.",
+    "bring": [
+      "Water and bowl",
+      "Six-foot leash and waste bags",
+      "Traction shoes",
+      "Official map offline"
+    ],
+    "closures_checked": "2026-12-01",
+    "closures_note": "Current official home explicitly lists hiking and bike trails open; phones not working, park email dismal.swamp@ncparks.gov. Actual current map and trail table reviewed: sandy shared Canal Road2.2miles one way,4.4-mile return plus bridge approach; brown CR markers every half mile. Public visitor access GPS36.5057,-76.3551 at2294U.S.17N.; map shows parking east of canal and pedestrian bridge to visitor center, Canal Road north on park side. December gate and trails8a.m.–4:30p.m.; weekend visitor center9a.m.–4:30p.m.; free day use; attended leash no longer than6feet and no pets indoors. No swimming or paddling. About four hours each way from public Chapel Hill reference before breaks; early-arrival full-day limits explicit. Actual NWS forecast read: Saturday early showers/thunderstorms, partly sunny Sunday daytime, likely Sunday-night showers; no active alerts returned at retrieval. Provisional Sunday only with another forecast/access check; residual flooding or storm debris is not cleared by an open status."
+  }
+}

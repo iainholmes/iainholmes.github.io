@@ -487,6 +487,32 @@
         "composition_key": "curled-overhead-pine-bed-forest-20261124"
       },
       "plate_no": 18
+    },
+    {
+      "id": "atlas-plate-b62f56c9c38c",
+      "file": "atlas-plate-b62f56c9c38c",
+      "kind": "plate",
+      "provenance": "editorial",
+      "width": 1122,
+      "height": 1402,
+      "widths": [
+        800,
+        1122
+      ],
+      "alt": "Engraved print of Rupert in his mustard collar, bowing toward a tennis ball on a navy field.",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "caption": "TRA Plate No. 019",
+      "source_note": "Original native ChatGPT editorial image generated and visually reviewed December 1, 2026 against approved Rupert likeness and engraved-print references. No documentary location claim.",
+      "generation": {
+        "owner": "2026-W49-tue/flagship",
+        "created_at": "2026-12-01",
+        "style_version": "atlas-engraved-3",
+        "composition_key": "navy-front-diagonal-playbow-low-paws-single-ball@1"
+      },
+      "plate_no": 19
     }
   ]
 }

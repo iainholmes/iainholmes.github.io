@@ -923,6 +923,54 @@
         "checked": "2026-11-24",
         "source": "https://www.ncparks.gov/state-parks/falls-lake-state-recreation-area"
       }
+    },
+    {
+      "id": "dismal-swamp-canal-road",
+      "name": "Dismal Swamp State Park — Canal Road",
+      "short_name": "Canal Road",
+      "kind": "trail",
+      "region": "Camden County",
+      "access": {
+        "name": "Dismal Swamp public visitor access, 2294 U.S. 17 N., South Mills",
+        "lat": 36.5057,
+        "lng": -76.3551,
+        "coords_verified": true,
+        "coords_checked": "2026-12-01",
+        "coords_source": "NC State Parks official public visitor access GPS and address. Official map shows parking east of the canal, pedestrian bridge to visitor center and Canal Road continuing north on park side. Follow signed public access and bridge; coordinates identify visitor access, not every trail junction."
+      },
+      "dog_policy": "Attended leash no longer than six feet; no pets inside buildings.",
+      "routes": [
+        {
+          "route_id": "dismal-canal-road-return@1",
+          "distance_mi": 4.4,
+          "shape": "out and back",
+          "difficulty": "easy",
+          "surface": "Sandy multiuse trail; 2.2 miles one way according to current official trail table. Allow extra time and distance for the approach from parking across the bridge. Wet ground and storm debris may persist."
+        }
+      ],
+      "links": [
+        {
+          "label": "Official status and access hours",
+          "url": "https://www.ncparks.gov/state-parks/dismal-swamp-state-park"
+        },
+        {
+          "label": "Official trails",
+          "url": "https://www.ncparks.gov/state-parks/dismal-swamp-state-park/trails"
+        },
+        {
+          "label": "Official park map",
+          "url": "https://www.ncparks.gov/maps/dismal-swamp-state-park-map/open"
+        }
+      ],
+      "tags": [
+        "woodland",
+        "full-day"
+      ],
+      "closure": {
+        "status": "open",
+        "checked": "2026-12-01",
+        "source": "https://www.ncparks.gov/state-parks/dismal-swamp-state-park"
+      }
     }
   ]
 }

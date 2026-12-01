@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_by": "rupert/_tools/rupert.mjs",
-  "revision": "ea662801e10a8682",
+  "revision": "776709a41e07d64b",
   "editions": [
     {
       "id": "2026-W40-tue",
@@ -905,6 +905,56 @@
       ],
       "photo_id": "atlas-plate-d848d6684522",
       "path": "data/editions/2026-W48-tue.json"
+    },
+    {
+      "id": "2026-W49-tue",
+      "slot": "tuesday",
+      "status": "published",
+      "published_at": "2026-12-01T07:12:26-05:00",
+      "weekend": {
+        "start": "2026-12-05",
+        "end": "2026-12-06"
+      },
+      "title": "Canal Road, out and back",
+      "place_id": "dismal-swamp-canal-road",
+      "experience_key": "dismal-canal-road-return",
+      "options": [
+        {
+          "role": "flagship",
+          "title": "Canal Road, out and back",
+          "place_id": "dismal-swamp-canal-road",
+          "seasons": [
+            "spring",
+            "autumn",
+            "winter"
+          ],
+          "experiences": [
+            "woodland",
+            "full-day"
+          ],
+          "crowd": {
+            "typical_level": null,
+            "low_crowd_window": null,
+            "peak_period": null,
+            "weekend_vs_weekday": null,
+            "foot_traffic": null,
+            "dog_density": null,
+            "attendance": null,
+            "perceived_crowding": null
+          }
+        }
+      ],
+      "place_ids": [
+        "dismal-swamp-canal-road"
+      ],
+      "place_roles": [
+        {
+          "place_id": "dismal-swamp-canal-road",
+          "role": "flagship"
+        }
+      ],
+      "photo_id": "atlas-plate-b62f56c9c38c",
+      "path": "data/editions/2026-W49-tue.json"
     }
   ]
 }
