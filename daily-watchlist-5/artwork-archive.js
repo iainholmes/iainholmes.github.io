@@ -3766,6 +3766,68 @@
         "seed": 1155184929,
         "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A battery is diverted away from landfill and incineration\"><title>North Carolina bars lithium-ion batteries from landfills and incinerators</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-01-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-01-05)\"><path d=\"M70 405L210 270L350 405V535H70Z\" fill=\"#7c5a3e\"/><path d=\"M105 405H315M135 450H285M175 500H245\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M455 120H665V320H455Z\" fill=\"#2c241d\"/><path d=\"M665 185H720V255H665\" fill=\"#2c241d\"/><path d=\"M495 220H625\" stroke=\"#c98a12\" stroke-width=\"34\"/><path d=\"M350 365H455\" stroke=\"#c4452c\" stroke-width=\"29\"/><path d=\"M420 335L455 365L420 395\" fill=\"none\" stroke=\"#c4452c\" stroke-width=\"15\"/><path d=\"M455 410H715V535H455Z\" fill=\"#1d5f47\"/><path d=\"M500 472H670\" stroke=\"#f4ead7\" stroke-width=\"22\"/></g></svg>"
       }
+    },
+    "2026-12-02": {
+      "01": {
+        "version": 2,
+        "date": "2026-12-02",
+        "number": "01",
+        "category": "Technology · biological AI",
+        "topic": "research",
+        "title": "CellGemma turns single-cell data into testable cancer-screening hypotheses",
+        "composition": "cellgemma-perturbation-screen",
+        "signature": "plate:cellgemma-perturbation-screen",
+        "seed": 1179422348,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A single-cell model narrows virtual perturbations into laboratory-tested candidates\"><title>CellGemma turns single-cell data into testable cancer-screening hypotheses</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-02-01\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-02-01)\"><path d=\"M55 115H225V510H55Z\" fill=\"#2c241d\"/><path d=\"M92 170H188M92 235H188M92 300H188M92 365H188M92 430H188\" stroke=\"#f4ead7\" stroke-width=\"16\"/><path d=\"M225 315H330\" stroke=\"#c98a12\" stroke-width=\"28\"/><circle cx=\"405\" cy=\"315\" r=\"112\" fill=\"#1b4a6b\"/><path d=\"M340 260Q405 200 470 260Q405 320 340 260ZM340 370Q405 310 470 370Q405 430 340 370Z\" fill=\"#f4ead7\"/><circle cx=\"405\" cy=\"315\" r=\"31\" fill=\"#7a1f33\"/><path d=\"M517 165H745V465H517Z\" fill=\"#1d5f47\"/><path d=\"M555 225H705M555 305H705M555 385H660\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M517 315H485\" stroke=\"#c4452c\" stroke-width=\"25\"/></g></svg>"
+      },
+      "02": {
+        "version": 2,
+        "date": "2026-12-02",
+        "number": "02",
+        "category": "Technology · cloud silicon",
+        "topic": "infrastructure",
+        "title": "Amazon adds SRAM to Trainium as custom chips press the inference bottleneck",
+        "composition": "sram-inference-path",
+        "signature": "plate:sram-inference-path",
+        "seed": 3080536481,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Prompt prefill and SRAM decoding follow separate paths through one inference system\"><title>Amazon adds SRAM to Trainium as custom chips press the inference bottleneck</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-02-02\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-02-02)\"><path d=\"M55 120H280V285H55Z\" fill=\"#1b4a6b\"/><path d=\"M95 175H240M95 230H200\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M280 205H395V315\" fill=\"none\" stroke=\"#2c241d\" stroke-width=\"28\"/><circle cx=\"395\" cy=\"355\" r=\"70\" fill=\"#c98a12\"/><path d=\"M430 300H555V120H735V310H555\" fill=\"none\" stroke=\"#7a1f33\" stroke-width=\"28\"/><path d=\"M585 155H700M585 215H700M585 275H700\" stroke=\"#f4ead7\" stroke-width=\"16\"/><path d=\"M465 355H555V515H735\" fill=\"none\" stroke=\"#c4452c\" stroke-width=\"30\"/><path d=\"M585 405H690M585 465H650\" stroke=\"#2c241d\" stroke-width=\"20\"/></g></svg>"
+      },
+      "03": {
+        "version": 2,
+        "date": "2026-12-02",
+        "number": "03",
+        "category": "Environment · PFAS and agriculture",
+        "topic": "climate",
+        "title": "EPA finalizes voluntary PFAS safeguards for biosolids used on land",
+        "composition": "biosolids-pfas-buffer",
+        "signature": "plate:biosolids-pfas-buffer",
+        "seed": 3601973289,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Biosolids move toward farmland while a protective buffer separates water and exposure\"><title>EPA finalizes voluntary PFAS safeguards for biosolids used on land</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-02-03\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-02-03)\"><path d=\"M55 105H265V325H55Z\" fill=\"#7c5a3e\"/><ellipse cx=\"160\" cy=\"105\" rx=\"105\" ry=\"35\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"15\"/><path d=\"M265 225H370V410\" fill=\"none\" stroke=\"#c4452c\" stroke-width=\"28\"/><path d=\"M370 410L485 250L575 410Z\" fill=\"#1d5f47\"/><path d=\"M405 385H540M430 350H520\" stroke=\"#f4ead7\" stroke-width=\"16\"/><path d=\"M575 410H745V535H575Z\" fill=\"#1b4a6b\"/><path d=\"M590 465Q625 430 660 465T730 465\" fill=\"none\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M520 115V535\" stroke=\"#7a1f33\" stroke-width=\"21\" stroke-dasharray=\"26 18\"/><circle cx=\"520\" cy=\"115\" r=\"34\" fill=\"#c98a12\"/></g></svg>"
+      },
+      "04": {
+        "version": 2,
+        "date": "2026-12-02",
+        "number": "04",
+        "category": "U.S. policy · permitting",
+        "topic": "government",
+        "title": "Congress sends a bipartisan permitting overhaul to the President",
+        "composition": "permitting-final-passage",
+        "signature": "plate:permitting-final-passage",
+        "seed": 1674764666,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Votes from both chambers converge on a final permitting bill awaiting signature\"><title>Congress sends a bipartisan permitting overhaul to the President</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-02-04\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-02-04)\"><path d=\"M55 115H265V295H55Z\" fill=\"#1b4a6b\"/><path d=\"M535 115H745V295H535Z\" fill=\"#7a1f33\"/><path d=\"M95 175H225M95 235H190M575 175H705M575 235H670\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M265 205H350V340M535 205H450V340\" fill=\"none\" stroke=\"#c98a12\" stroke-width=\"28\"/><circle cx=\"400\" cy=\"340\" r=\"55\" fill=\"#c4452c\"/><path d=\"M250 410H550V555H250Z\" fill=\"#2c241d\"/><path d=\"M295 455H505M295 505H455\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M400 395V410\" stroke=\"#c4452c\" stroke-width=\"24\"/></g></svg>"
+      },
+      "05": {
+        "version": 2,
+        "date": "2026-12-02",
+        "number": "05",
+        "category": "North Carolina · health care competition",
+        "topic": "research",
+        "title": "North Carolina weighs hospital-merger oversight before January recommendations",
+        "composition": "nc-hospital-merger-review",
+        "signature": "plate:nc-hospital-merger-review",
+        "seed": 4282382631,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Two hospital systems meet inside a North Carolina merger-review frame\"><title>North Carolina weighs hospital-merger oversight before January recommendations</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-02-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-02-05)\"><path d=\"M55 220L185 120L315 220V500H55Z\" fill=\"#1b4a6b\"/><path d=\"M485 220L615 120L745 220V500H485Z\" fill=\"#1d5f47\"/><path d=\"M140 500V365H230V500M570 500V365H660V500\" fill=\"#f4ead7\"/><path d=\"M185 255V325M150 290H220M615 255V325M580 290H650\" stroke=\"#f4ead7\" stroke-width=\"24\"/><path d=\"M315 315H485\" stroke=\"#c98a12\" stroke-width=\"30\"/><path d=\"M340 95H460V535H340Z\" fill=\"none\" stroke=\"#7a1f33\" stroke-width=\"21\"/><path d=\"M365 180H435M365 260H435M365 420H420\" stroke=\"#2c241d\" stroke-width=\"18\"/><circle cx=\"400\" cy=\"340\" r=\"43\" fill=\"#c4452c\"/></g></svg>"
+      }
     }
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.FieldBriefArtworkArchive=archive;})(typeof window==='object'?window:{});

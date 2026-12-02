@@ -25160,11 +25160,512 @@ Hash routes: #YYYY-MM-DD and #YYYY-MM-DD/NN (story). These are permanent keepabl
     "diversity": {"counts": {"technology": 2, "environment": 1, "policy": 1, "regional": 1}, "warnings": [], "exception": null, "needsEditorialDecision": false},
     "exceptions": []
   }
-}
+},
+  {
+    "date": "2026-12-02",
+    "issueTitle": "Models, infrastructure and public safeguards",
+    "displayDate": "Wednesday, December 2, 2026",
+    "shortDate": "Dec 2",
+    "title": "Daily Briefing",
+    "deck": "CellGemma turns single-cell data into laboratory-tested cancer hypotheses, Amazon separates inference into an SRAM-accelerated path, EPA finalizes voluntary PFAS safeguards for land-applied biosolids, Congress completes a bipartisan permitting overhaul, and North Carolina weighs stronger hospital-merger oversight.",
+    "readTime": "8 min read",
+    "stories": [
+      {
+        "title": "CellGemma turns single-cell data into testable cancer-screening hypotheses",
+        "category": "Technology · biological AI",
+        "summary": [
+          "Google DeepMind and collaborators released CellGemma, a 4.5-billion-parameter biological foundation model trained on more than 564 million single-cell profiles and fine-tuned across 15,905 perturbations. Across 32 held-out settings, the researchers report that it recovered 49% of achievable biological signal, compared with 33% for a population-mean baseline.",
+          "The team used virtual gene-knockdown and 15,000-compound screens to identify ways to raise GPNMB antigen expression in thyroid-carcinoma cell lines. Prospective laboratory tests found compounds that increased surface GPNMB and improved killing by GPNMB-targeted CAR T cells in some cell lines. This is proof of concept in cells, not a clinical treatment."
+        ],
+        "why": "The result moves biological AI beyond retrospective benchmarks toward model-guided experiments. If it generalizes, virtual perturbation screens could narrow costly wet-lab searches; the next evidence is replication across more cell types, healthy-tissue selectivity and in-vivo validation.",
+        "implications": [
+          [
+            "Biotechnology",
+            "A model spanning chemical, genetic, cytokine and clinical perturbations could help rank experiments across modalities, but context-specific effects make laboratory confirmation indispensable."
+          ],
+          [
+            "AI evaluation",
+            "The prospective tests used perturbations absent from training. Independent replication and broader biological coverage will determine whether the reported advantage is durable."
+          ]
+        ],
+        "editorial": {
+          "domain": "technology",
+          "entities": [
+            "Google DeepMind",
+            "University of Pennsylvania",
+            "University of Michigan"
+          ],
+          "disputes": [
+            "biological-model validation",
+            "clinical generalization"
+          ],
+          "technologies": [
+            "biological foundation model",
+            "single-cell transcriptomics",
+            "virtual perturbation screening",
+            "CAR T cell assay"
+          ],
+          "industries": [
+            "biotechnology",
+            "drug discovery",
+            "cancer research"
+          ],
+          "geographies": [
+            "United States"
+          ],
+          "mechanisms": [
+            "open model release",
+            "prospective laboratory validation",
+            "residual response prediction"
+          ],
+          "questions": [
+            "Can a foundation model prioritize perturbations that produce reproducible biological effects beyond population-mean baselines?"
+          ]
+        },
+        "number": "01",
+        "art": "cellgemma-perturbation-screen",
+        "sources": [
+          [
+            "Google DeepMind · CellGemma release",
+            "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+          ],
+          [
+            "Google DeepMind and collaborators · technical report",
+            "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf"
+          ],
+          [
+            "Hugging Face · CellGemma model collection",
+            "https://huggingface.co/collections/google/cellgemma"
+          ]
+        ]
+      },
+      {
+        "title": "Amazon adds SRAM to Trainium as custom chips press the inference bottleneck",
+        "category": "Technology · cloud silicon",
+        "summary": [
+          "Amazon introduced Trainium3SR in limited preview, pairing Trainium3 with a specialized SRAM-based chip. Trainium3 handles compute-heavy prompt prefill; the companion chip takes over memory-bound decoding, where model weights must be read repeatedly as tokens are generated.",
+          "Amazon says its Ergo coding model reaches up to 2,200 output tokens per second on the combined system. It also raised Trainium4's stated targets to 10 times Trainium3's compute, five times its memory bandwidth and twice its memory capacity before a planned second-half 2027 launch. Those are vendor claims, not independent benchmarks."
+        ],
+        "why": "Inference latency and memory movement increasingly shape the cost of AI services. Splitting prefill and decode across specialized silicon is a direct attempt to reduce that bottleneck and deepen hyperscalers' competition with merchant accelerators.",
+        "implications": [
+          [
+            "Technology markets",
+            "Cloud providers can use custom chips, networks and software as an integrated substitute for general-purpose accelerators. Adoption will depend on capacity, model support, price and developer portability."
+          ],
+          [
+            "Energy and economics",
+            "Higher throughput can reduce cost and energy per response, but faster inference may also increase total demand. Comparative efficiency needs standardized, workload-specific measurement."
+          ]
+        ],
+        "editorial": {
+          "domain": "technology",
+          "entities": [
+            "Amazon Web Services",
+            "Annapurna Labs"
+          ],
+          "disputes": [
+            "cloud accelerator competition",
+            "vendor benchmark comparability"
+          ],
+          "technologies": [
+            "SRAM inference accelerator",
+            "Trainium3SR",
+            "Trainium4",
+            "Graviton5",
+            "Nitro v7"
+          ],
+          "industries": [
+            "cloud computing",
+            "semiconductors",
+            "AI inference"
+          ],
+          "geographies": [
+            "United States",
+            "global cloud market"
+          ],
+          "mechanisms": [
+            "limited preview",
+            "vertical integration",
+            "memory-bandwidth optimization"
+          ],
+          "questions": [
+            "Can hyperscalers lower inference cost and latency enough with custom silicon to change accelerator competition?"
+          ]
+        },
+        "number": "02",
+        "art": "sram-inference-path",
+        "sources": [
+          [
+            "Amazon · Trainium3SR and Trainium4",
+            "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+          ],
+          [
+            "Reuters · Amazon model and chip announcements",
+            "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/"
+          ],
+          [
+            "The Register · SRAM architecture analysis",
+          "https://www.theregister.com/systems/2026/12/01/the-trainium4-choo-choo-is-still-rolling-down-the-track-with-bigger-promises-than-before/5313830"
+          ]
+        ]
+      },
+      {
+        "title": "EPA finalizes voluntary PFAS safeguards for biosolids used on land",
+        "category": "Environment · PFAS and agriculture",
+        "summary": [
+          "EPA issued final interim guidance for PFOA and PFOS in land-applied biosolids after a 90-day comment period that drew more than 49,000 submissions. It recommends avoiding application near fishable waters, drinking-water lakes or reservoirs, vulnerable groundwater and areas accessible to children under five; it also identifies higher-exposure uses such as grazing pasture, hay and silage.",
+          "For wastewater utilities, EPA recommends sampling, tracing industrial sources, pretreatment and public disclosure. The document does not change federal Part 503 requirements and is not enforceable; EPA says it is still gathering real-world data, consulting its Science Advisory Board and developing a proposed regulation."
+        ],
+        "why": "EPA reports that about 60% of U.S. sewage sludge is land applied, making biosolids a large waste-and-fertilizer pathway. The guidance can reduce exposure now, but voluntary implementation and incomplete national occurrence data leave protection uneven.",
+        "implications": [
+          [
+            "Environmental health",
+            "Site-specific setbacks and source control can reduce pathways into fish, drinking water, livestock and crops. Without a binding PFAS limit, monitoring and state rules will continue to differ."
+          ],
+          [
+            "Agriculture and waste",
+            "Biosolids are a lower-cost nutrient source and disposal route. Tighter practices may raise wastewater and farm costs, strengthening the case for upstream source reduction and implementation support."
+          ]
+        ],
+        "editorial": {
+          "domain": "environment",
+          "entities": [
+            "U.S. Environmental Protection Agency",
+            "wastewater treatment plants",
+            "farmers"
+          ],
+          "disputes": [
+            "PFAS risk characterization",
+            "voluntary guidance versus binding standards"
+          ],
+          "technologies": [
+            "biosolids sampling",
+            "industrial pretreatment",
+            "source tracing"
+          ],
+          "industries": [
+            "wastewater treatment",
+            "agriculture",
+            "biosolids management"
+          ],
+          "geographies": [
+            "United States",
+            "agricultural land"
+          ],
+          "mechanisms": [
+            "interim guidance",
+            "voluntary setbacks",
+            "source reduction",
+            "future rulemaking"
+          ],
+          "questions": [
+            "How much exposure can voluntary site controls prevent before EPA establishes enforceable PFAS rules for biosolids?"
+          ]
+        },
+        "number": "03",
+        "art": "biosolids-pfas-buffer",
+        "sources": [
+          [
+            "EPA · final PFAS biosolids guidance page",
+            "https://www.epa.gov/biosolids/guidance-reducing-risk-perfluorooctanoic-acid-pfoa-and-perfluorooctane-sulfonic-acid-pfos"
+          ],
+          [
+            "EPA · final guidance memorandum",
+            "https://www.epa.gov/system/files/documents/2026-12/guidance_for-reducing_risk_from_pfoa_pfos_in_biosolids_12_01_2026.pdf"
+          ],
+          [
+            "EPA · PFAS in sewage sludge program record",
+            "https://www.epa.gov/biosolids/and-polyfluoroalkyl-substances-pfas-sewage-sludge"
+          ]
+        ]
+      },
+      {
+        "title": "Congress sends a bipartisan permitting overhaul to the President",
+        "category": "U.S. policy · permitting",
+        "summary": [
+          "The House voted 249–176 on December 1 to concur in the Senate amendment to H.R. 2347, the Bipartisan American Affordability and Jobs Act. The Senate passed the package 62–33 on November 19. The final House vote completed congressional action; the bill was awaiting the President's signature at publication.",
+          "The package changes federal environmental-review timelines and litigation rules, creates permitting trackers and funds, revises transmission planning and approval, and includes provisions intended to keep new data-center power and grid costs from being shifted to other customers."
+        ],
+        "why": "Permitting duration and uncertainty can delay investment, but review and litigation also protect environmental, Tribal and historic interests. The bill changes those tradeoffs across many infrastructure systems rather than one project or agency.",
+        "implications": [
+          [
+            "Infrastructure and costs",
+            "Supporters expect clearer deadlines and faster approvals to reduce financing costs and unlock projects. Consumer-price effects will depend on actual construction, competition and cost allocation."
+          ],
+          [
+            "Law and environmental protection",
+            "Opponents warn that shorter claim windows, narrower remedies and consultation changes can limit meaningful review. Courts and agencies will determine how the language interacts with existing statutes."
+          ]
+        ],
+        "editorial": {
+          "domain": "public-policy",
+          "entities": [
+            "U.S. House of Representatives",
+            "U.S. Senate",
+            "White House"
+          ],
+          "disputes": [
+            "permitting speed versus procedural safeguards",
+            "infrastructure cost allocation"
+          ],
+          "technologies": [
+            "online permitting tracker",
+            "electric transmission planning"
+          ],
+          "industries": [
+            "energy infrastructure",
+            "transmission",
+            "mining",
+            "manufacturing",
+            "data centers"
+          ],
+          "geographies": [
+            "United States"
+          ],
+          "mechanisms": [
+            "congressional concurrence",
+            "statutory review deadlines",
+            "judicial-review limits",
+            "ratepayer protections"
+          ],
+          "questions": [
+            "Will faster federal approvals materially expand infrastructure without shifting excessive environmental and legal risk onto affected communities?"
+          ],
+          "materialDevelopment": {
+            "evidenceUrl": "https://clerk.house.gov/Votes/2026332",
+            "previousStatus": "The November 28 edition reported that the House had scheduled its next step on the Senate permitting and transmission package.",
+            "newStatus": "The House concurred in the Senate amendment 249–176 on December 1 after the Senate's 62–33 passage, completing congressional action and sending the bill to the President.",
+            "reason": "This changes the story from a scheduled procedural step to completed congressional passage under final statutory text; presidential signature is the remaining step."
+          }
+        },
+        "number": "04",
+        "art": "permitting-final-passage",
+        "sources": [
+          [
+            "U.S. House Clerk · roll call 332",
+            "https://clerk.house.gov/Votes/2026332"
+          ],
+          [
+            "U.S. Senate Daily Press · November 19 passage",
+            "https://www.dailypress.senate.gov/thursday-november-19-2026/"
+          ],
+          [
+            "House Rules Committee · final Senate amendment",
+            "https://rules.house.gov/bill/119/hr-2347"
+          ],
+          [
+            "White House · statement on passage",
+            "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/"
+          ]
+        ]
+      },
+      {
+        "title": "North Carolina weighs hospital-merger oversight before January recommendations",
+        "category": "North Carolina · health care competition",
+        "summary": [
+          "The North Carolina Health Care Affordability Commission used its November 30 meeting to debate stronger oversight of hospital mergers, certificate-of-need rules, rural access and administrative costs. The commission was created in June to develop data-informed affordability recommendations and includes bipartisan legislators, providers, insurers, researchers, employers and patient advocates.",
+          "The discussion follows Wake County's September approval of the Atrium Health–WakeMed combination, which still faces federal review. Members have not adopted a merger-review framework or agreed on who should wield authority. The commission expects to deliver its first recommendations in January 2027."
+        ],
+        "why": "Hospital consolidation can preserve financially vulnerable services, but it can also increase bargaining power, prices and the risk that local services close. State review authority would change how North Carolina evaluates those outcomes before a transaction is complete.",
+        "implications": [
+          [
+            "State policy",
+            "A credible framework would need transaction notice, access to price and service data, public input, enforceable conditions and a defined decision-maker. The recommendations remain advisory until enacted or adopted."
+          ],
+          [
+            "Regional health care",
+            "The WakeMed–Atrium case shows the limits of county oversight and the stakes for Raleigh. Future policy must distinguish service-preserving integration from consolidation that reduces competition."
+          ]
+        ],
+        "editorial": {
+          "feature": "north-carolina",
+          "domain": "north-carolina",
+          "entities": [
+            "North Carolina Health Care Affordability Commission",
+            "North Carolina Department of Health and Human Services",
+            "North Carolina State Treasurer"
+          ],
+          "disputes": [
+            "hospital consolidation",
+            "certificate-of-need policy",
+            "state merger-review authority"
+          ],
+          "technologies": [
+            "health-market data collection",
+            "price transparency"
+          ],
+          "industries": [
+            "hospitals",
+            "health insurance",
+            "rural health care"
+          ],
+          "geographies": [
+            "North Carolina",
+            "Raleigh",
+            "rural North Carolina"
+          ],
+          "mechanisms": [
+            "advisory commission",
+            "merger review",
+            "certificate-of-need law",
+            "January recommendations"
+          ],
+          "questions": [
+            "What state review structure can preserve access while limiting price-raising hospital consolidation in North Carolina?"
+          ]
+        },
+        "number": "05",
+        "art": "nc-hospital-merger-review",
+        "sources": [
+          [
+            "North Carolina Governor · Health Care Affordability Commission",
+            "https://governor.nc.gov/about/health-care-affordability-commission"
+          ],
+          [
+            "WFDD · November 30 commission meeting",
+            "https://www.wfdd.org/politics-government/2026-11-30/nc-commission-weighs-strategies-to-lower-health-care-costs"
+          ],
+          [
+            "North Carolina Governor · merger statement",
+            "https://governor.nc.gov/news/press-releases/2026/09/21/statement-governor-stein-reaction-atrium-wakemed-merger"
+          ],
+          [
+            "North Carolina Health News · oversight context",
+            "https://www.northcarolinahealthnews.org/2026/09/23/whats-next-for-the-atrium-wakemed-deal/"
+          ]
+        ]
+      }
+    ],
+    "signalTitle": "Models, infrastructure and institutional choices",
+    "signal": [
+      "The five developments are not one story. Two concern models and computing systems; one addresses a persistent contaminant in an agricultural waste stream; one would rewrite federal infrastructure procedure; and one asks how North Carolina should govern health-care consolidation.",
+      "Their next tests differ: CellGemma needs broader biological replication, Trainium3SR needs independent price-and-performance evidence, PFAS guidance needs implementation and rulemaking, the permitting bill needs signature and agency execution, and North Carolina's commission must turn debate into a specific recommendation."
+    ],
+    "editorialSelection": {
+      "historyDates": [
+        "2026-12-01",
+        "2026-11-30",
+        "2026-11-29",
+        "2026-11-28",
+        "2026-11-27",
+        "2026-11-26",
+        "2026-11-25"
+      ],
+      "assessments": [
+        {
+          "number": "01",
+          "title": "CellGemma turns single-cell data into testable cancer-screening hypotheses",
+          "rawPenalty": 7.571428571428572,
+          "penalty": 7.571428571428572,
+          "override": false,
+          "development": null,
+          "matchedDates": [
+            "2026-12-01",
+            "2026-11-30",
+            "2026-11-29",
+            "2026-11-28",
+            "2026-11-27",
+            "2026-11-26",
+            "2026-11-25"
+          ],
+          "reason": "A laboratory-validated biological-model result with a distinct entity, technology and experimental question."
+        },
+        {
+          "number": "02",
+          "title": "Amazon adds SRAM to Trainium as custom chips press the inference bottleneck",
+          "rawPenalty": 8,
+          "penalty": 8,
+          "override": false,
+          "development": null,
+          "matchedDates": [
+            "2026-12-01",
+            "2026-11-30",
+            "2026-11-29",
+            "2026-11-28",
+            "2026-11-27",
+            "2026-11-26",
+            "2026-11-25"
+          ],
+          "reason": "A new inference-memory architecture, not another export-control, model-capability or cloud-security story."
+        },
+        {
+          "number": "03",
+          "title": "EPA finalizes voluntary PFAS safeguards for biosolids used on land",
+          "rawPenalty": 6.857142857142857,
+          "penalty": 6.857142857142857,
+          "override": false,
+          "development": null,
+          "matchedDates": [
+            "2026-12-01",
+            "2026-11-30",
+            "2026-11-29",
+            "2026-11-28",
+            "2026-11-27",
+            "2026-11-26",
+            "2026-11-25"
+          ],
+          "reason": "Final nationwide PFAS guidance for a distinct agricultural exposure pathway."
+        },
+        {
+          "number": "04",
+          "title": "Congress sends a bipartisan permitting overhaul to the President",
+          "rawPenalty": 13.142857142857144,
+          "penalty": 0,
+          "override": true,
+          "development": {
+            "evidenceUrl": "https://clerk.house.gov/Votes/2026332",
+            "previousStatus": "The November 28 edition reported that the House had scheduled its next step on the Senate permitting and transmission package.",
+            "newStatus": "The House concurred in the Senate amendment 249–176 on December 1 after the Senate's 62–33 passage, completing congressional action and sending the bill to the President.",
+            "reason": "This changes the story from a scheduled procedural step to completed congressional passage under final statutory text; presidential signature is the remaining step."
+          },
+          "matchedDates": [
+            "2026-12-01",
+            "2026-11-30",
+            "2026-11-29",
+            "2026-11-28",
+            "2026-11-27",
+            "2026-11-26",
+            "2026-11-25"
+          ],
+          "reason": "A documented material return from a scheduled House step to final congressional passage."
+        },
+        {
+          "number": "05",
+          "title": "North Carolina weighs hospital-merger oversight before January recommendations",
+          "rawPenalty": 14.285714285714286,
+          "penalty": 14.285714285714286,
+          "override": false,
+          "development": null,
+          "matchedDates": [
+            "2026-12-01",
+            "2026-11-30",
+            "2026-11-29",
+            "2026-11-28",
+            "2026-11-27",
+            "2026-11-26",
+            "2026-11-25"
+          ],
+          "reason": "The required North Carolina feature, focused on state health-care competition rather than the recent local subjects."
+        }
+      ],
+      "diversity": {
+        "counts": {
+          "technology": 2,
+          "environment": 1,
+          "public-policy": 1,
+          "north-carolina": 1
+        },
+        "warnings": [],
+        "exception": null,
+        "needsEditorialDecision": false
+      },
+      "exceptions": []
+    }
+  }
 ]
 }
 </script>
-<script src="artwork-archive.js?v=f8292c3bdbf9"></script>
+<script src="artwork-archive.js?v=f0599d0d357e"></script>
 <script src="artwork.js?v=04d711e222e1"></script>
 <script>
 (function(){

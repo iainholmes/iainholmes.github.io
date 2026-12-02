@@ -2920,5 +2920,47 @@
       "recentWindow": 3
     },
     "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 064: Cryptography / capability limits\"><title>Field Brief · 064 · Cryptography / capability limits</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(60 175) scale(2.4)\"><path d=\"M5 10H40V90H5ZM60 10H95V90H60Z\" fill=\"#221a14\"/><path d=\"M40 32H60M40 68H60\" stroke=\"#8a2a36\" stroke-width=\"10\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M5 7H95V93H5ZM27 29V72H73V29Z\" fill=\"#221a14\" fill-rule=\"evenodd\"/><path d=\"M40 15V85M60 15V85\" stroke=\"#8a2a36\" stroke-width=\"7\"/></g><path d=\"M315 100V500\" stroke=\"#c5ad88\" stroke-width=\"5\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 064 / 2026-12-01</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Cryptography / capability limits</text></g></svg>"
+  },
+  "fb:2026-12-02": {
+    "key": "fb",
+    "date": "2026-12-02",
+    "no": "065",
+    "identity": "Field Brief",
+    "theme": "institutions",
+    "framing": "CellGemma turns single-cell data into laboratory-tested cancer hypotheses, Amazon separates inference into an SRAM-accelerated path, EPA finalizes voluntary PFAS safeguards for land-applied biosolids, Congress completes a bipartisan permitting overhaul, and North Carolina weighs stronger hospital-merger oversight. Models, infrastructure and institutional choices The five developments are not one story. Two concern models and computing systems; one addresses a persistent contaminant in an agricultural waste stream; one would rewrite federal infrastructure procedure; and one asks how North Carolina should govern health-care consolidation. Their next tests differ: CellGemma needs broader biological replication, Trainium3SR needs independent price-and-performance evidence, PFAS guidance needs implementation and rulemaking, the permitting bill needs signature and agency execution, and North Carolina's commission must turn debate into a specific recommendation.",
+    "version": 6,
+    "subject": "infrastructure",
+    "composition": "spread-long-section-frequency-loop-observation-window",
+    "signature": "issue:spread-long-section-frequency-loop-observation-window",
+    "phrase": "Models / observation",
+    "seed": 1942635080,
+    "geometry": "<g transform=\"translate(70 110) scale(1.75)\"><path d=\"M12 20H75Q90 20 90 35V75H25Q10 75 10 60Z\" fill=\"none\" stroke=\"$ink\" stroke-width=\"9\"/><circle cx=\"25\" cy=\"75\" r=\"10\" fill=\"$accent\"/><circle cx=\"78\" cy=\"20\" r=\"10\" fill=\"$support\"/></g><g transform=\"translate(265 270) scale(2.75)\"><path d=\"M6 12H94V88H6Z\" fill=\"none\" stroke=\"$ink\" stroke-width=\"10\"/><path d=\"M17 50Q50 17 83 50Q50 83 17 50Z\" fill=\"$support\"/><circle cx=\"50\" cy=\"50\" r=\"16\" fill=\"$accent\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "02"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [
+          "01"
+        ],
+        "score": 13
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 64,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 065: Models / observation\"><title>Field Brief · 065 · Models / observation</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(70 110) scale(1.75)\"><path d=\"M12 20H75Q90 20 90 35V75H25Q10 75 10 60Z\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><circle cx=\"25\" cy=\"75\" r=\"10\" fill=\"#8a2a36\"/><circle cx=\"78\" cy=\"20\" r=\"10\" fill=\"#c5ad88\"/></g><g transform=\"translate(265 270) scale(2.75)\"><path d=\"M6 12H94V88H6Z\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"10\"/><path d=\"M17 50Q50 17 83 50Q50 83 17 50Z\" fill=\"#c5ad88\"/><circle cx=\"50\" cy=\"50\" r=\"16\" fill=\"#8a2a36\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 065 / 2026-12-02</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Models / observation</text></g></svg>"
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.PeriodicalsMarkArchive=archive;})(typeof window==='object'?window:{});
