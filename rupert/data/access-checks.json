@@ -327,6 +327,24 @@
       "official_url": "https://www.ncparks.gov/state-parks/merchants-millpond-state-park",
       "discrepancy": false,
       "note": "Official park page lists hiking trails open and the family tent/trailer campground closed for construction. The trail table and dated park map confirm red-circle Cypress Point, an easy accessible loop of about 0.3 mile, with signed day-use parking separate from camping. Official access is at 176 Millpond Road. December park hours are 8 a.m.–6 p.m., visitor center 8 a.m.–5 p.m. Free day use; attended leash no longer than six feet; no pets in buildings. Keep back from the pond and wildlife and skip wet or unsafe footing. NWS active-alert endpoint for the public entrance returned no alerts at the recovery check. This says nothing about the missed weekend or future trail safety."
+    },
+    {
+      "place_id": "eno-pump-station",
+      "status": "open",
+      "checked": "2026-12-03",
+      "checked_at": "2026-12-03T12:04:53.346Z",
+      "official_url": "https://www.ncparks.gov/state-parks/eno-river-state-park/trails",
+      "discrepancy": false,
+      "note": "Read official home, current trail table, dedicated access page, actual southside map, and November30 recovery blog. Park partial-closure banner retained: Pump Station loop explicitly OPEN; blog lists all trails at this access open. Bobbitt Hole and Pea Creek closures are elsewhere and are not routes in this plan. Verified red-circle1.5-mile easy loop, signed Rivermont parking and public GPS36.0594,-78.9652 at4023Rivermont Road from official home. Six-foot attended leash, no pets indoors, free day use. Official map GPS in its heading is for another access and was not used. Gate-hours coverage on the park home omits Pump Station: live official trail-steward MST Day Hike2 lists8a.m.–sunset/no overnight parking, attributed with this limitation. Provisional10a.m.–noon avoids boundary hours. No river contact or climbing historic ruins. Read actual NWS Saturday rain/fog, Sunday mostly cloudy with afternoon shower chance and Sunday-night thunderstorms100%; no active alerts at retrieval. This is conditional advice, not an assurance of safe footing."
+    },
+    {
+      "place_id": "eno-pump-station",
+      "status": "open",
+      "checked": "2026-12-03",
+      "checked_at": "2026-12-03T12:12:35.606Z",
+      "official_url": "https://www.ncparks.gov/state-parks/eno-river-state-park/trails",
+      "discrepancy": false,
+      "note": "Read official home, current trail table, dedicated access page, actual southside map, and November30 recovery blog. Park partial-closure banner retained: Pump Station loop explicitly OPEN; blog lists all trails at this access open. Bobbitt Hole and Pea Creek closures are elsewhere and are not routes in this plan. Verified red-circle1.5-mile easy loop, signed Rivermont parking and public GPS36.0594,-78.9652 at4023Rivermont Road from official home. Six-foot attended leash, no pets indoors, free day use. Official map GPS in its heading is for another access and was not used. Gate-hours coverage on the park home omits Pump Station: live official trail-steward MST Day Hike2 lists8a.m.–sunset/no overnight parking, attributed with this limitation. Provisional10a.m.–noon avoids boundary hours. No river contact or climbing historic ruins. Read actual NWS Saturday rain/fog, Sunday mostly cloudy with afternoon shower chance and Sunday-night thunderstorms100%; no active alerts at retrieval. This is conditional advice, not an assurance of safe footing. Immediately before release, refetched home, route table, recovery blog and access page; actual bytes unchanged. No park-wide clearance inferred: named loop and access only. Posted restrictions override trail-steward hours; plan10a.m.–noon and finish before dusk."
     }
   ],
   "official_hosts": [

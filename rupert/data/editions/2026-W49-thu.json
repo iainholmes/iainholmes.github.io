@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "id": "2026-W49-thu",
+  "slot": "thursday",
+  "status": "published",
+  "published_at": "2026-12-03T07:12:56-05:00",
+  "weekend": {
+    "start": "2026-12-05",
+    "end": "2026-12-06"
+  },
+  "flagship": {
+    "place_id": "eno-pump-station",
+    "title": "The short loop at Pump Station",
+    "standfirst": "A 1.5-mile loop beside the Eno, with old pump-station remains and a short drive from Chapel Hill.",
+    "why_this_week": "Take the red-circle Pump Station loop from the signed Rivermont Road access, keeping the walk to its official 1.5 miles. It passes wooded river margins and the remains of Durham’s former pumping station: enough to give Rupert a few sustained sniffing stops without making this another long journey. Keep him leashed and out of the river, stay off the remains, and follow the loop rather than extending onto connecting trails. Eno River State Park remains partly closed, but the current official trail table marks this loop open and the November 30 recovery update lists all trails at Pump Station open. Those statements do not clear every other access. Sunday morning is provisional: Saturday has showers and fog, Sunday has a chance of showers after 1 p.m., and Sunday night includes thunderstorms.",
+    "headline_condition": "Sunday morning provisional; wet paths",
+    "condition_level": "adverse",
+    "snapshot": {
+      "as_of": "2026-12-03",
+      "route": {
+        "route_id": "eno-pump-station-loop@1",
+        "distance_mi": 1.5,
+        "shape": "loop",
+        "difficulty": "easy",
+        "surface": "Natural woodland trail; roots, wet leaves and mud possible. Stay on the red circles marked loop."
+      },
+      "access": {
+        "name": "Eno River State Park — Pump Station Trail public access, 4023 Rivermont Road, Durham",
+        "parking": "Use the signed public Pump Station parking at4023 Rivermont Road, not Cole Mill, Fews Ford or roadside residential space. Official home GPS36.0594,-78.9652 identifies this access; the actual southside map shows parking and the red-circle loop. The Mountains-to-Sea trail steward lists8 a.m.–sunset and no overnight parking for Pump Station; the park home does not give a separate Pump Station hours table. Obey any posted restriction, plan10 a.m.–noon and leave well before dusk."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          25,
+          40
+        ]
+      },
+      "duration_h": [
+        0.75,
+        1.5
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets indoors.",
+        "water": "Carry drinking water and a bowl; keep Rupert out of the river or lake. No swimming or paddling.",
+        "shade": "Woodland with open water-edge sections.",
+        "watch_for": [
+          "Wet roots, leaves and mud",
+          "Rising water or storm debris",
+          "Marked loop junctions; no unplanned connecting trails"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "photo": {
+      "id": "atlas-plate-09fb0f3e20b6",
+      "alt": "Engraved woodland print of Rupert in his mustard collar, stepping down a root-lined stone path."
+    },
+    "sources": [
+      {
+        "kind": "park",
+        "label": "Official home information",
+        "url": "https://www.ncparks.gov/state-parks/eno-river-state-park",
+        "retrieved": "2026-12-03"
+      },
+      {
+        "kind": "park",
+        "label": "Official trails information",
+        "url": "https://www.ncparks.gov/state-parks/eno-river-state-park/trails",
+        "retrieved": "2026-12-03"
+      },
+      {
+        "kind": "park",
+        "label": "Official news information",
+        "url": "https://www.ncparks.gov/state-parks/eno-river-state-park/news",
+        "retrieved": "2026-12-03"
+      },
+      {
+        "kind": "park",
+        "label": "Official map information",
+        "url": "https://www.ncparks.gov/maps/eno-river-state-park-southside-accesses-map/open",
+        "retrieved": "2026-12-03"
+      },
+      {
+        "kind": "forecast",
+        "label": "National Weather Service — current weekend forecast and active alerts",
+        "url": "https://api.weather.gov/gridpoints/RAH/61,68/forecast",
+        "retrieved": "2026-12-03"
+      },
+      {
+        "kind": "park",
+        "label": "Official recovery update — access-specific open and closed trails",
+        "url": "https://www.ncparks.gov/state-parks/eno-river-state-park/blog/2026-10-24/tropical-chantal-recovery",
+        "retrieved": "2026-12-03"
+      },
+      {
+        "kind": "park",
+        "label": "Mountains-to-Sea trail steward — Pump Station hours and parking",
+        "url": "https://mountainstoseatrail.org/the-trail/segments/eno-river-day-hikes/eno-dayhike-2/",
+        "retrieved": "2026-12-03"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "woodland",
+      "short-walk"
+    ],
+    "experience_id": "eno-pump-station-loop",
+    "experience_basis": {
+      "activity_id": "leashed-woodland-loop",
+      "feature_id": "eno-pump-station",
+      "format_id": "marked-loop-with-sniff-stops"
+    },
+    "panels": [
+      {
+        "label": "Stay on the named loop",
+        "text": "red circles identify the 1.5-mile easy loop. Do not add connecting trails or enter closed areas."
+      },
+      {
+        "label": "A provisional morning",
+        "text": "Sunday 10 a.m.–noon is provisional after fresh access and weather checks. Saturday has rain and fog; Sunday-night thunderstorms are forecast. Postpone for unsafe footing or water."
+      }
+    ],
+    "qualities": {
+      "activity": "hike",
+      "expected_heat": "unknown"
+    },
+    "artwork": {
+      "image_id": "atlas-plate-09fb0f3e20b6",
+      "brief": "Original engraved editorial woodland illustration of Rupert stepping down a stone path in his mustard collar. No documentary location claim.",
+      "characters": [
+        "rupert"
+      ]
+    }
+  },
+  "local_trail": {
+    "place_id": "eno-pump-station",
+    "title": "A shorter turn-around",
+    "line": "Use the beginning of the marked trail and return the same way if Rupert or the footing needs less.",
+    "snapshot": {
+      "as_of": "2026-12-03",
+      "access": {
+        "name": "Eno River State Park — Pump Station Trail public access, 4023 Rivermont Road, Durham",
+        "parking": "Use the signed public Pump Station parking at4023 Rivermont Road, not Cole Mill, Fews Ford or roadside residential space. Official home GPS36.0594,-78.9652 identifies this access; the actual southside map shows parking and the red-circle loop. The Mountains-to-Sea trail steward lists8 a.m.–sunset and no overnight parking for Pump Station; the park home does not give a separate Pump Station hours table. Obey any posted restriction, plan10 a.m.–noon and leave well before dusk."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          25,
+          40
+        ]
+      },
+      "duration_h": [
+        0.25,
+        0.75
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets indoors.",
+        "water": "Carry drinking water and a bowl; keep Rupert out of the river or lake. No swimming or paddling.",
+        "shade": "Woodland with open water-edge sections.",
+        "watch_for": [
+          "Wet roots, leaves and mud",
+          "Rising water or storm debris",
+          "Marked loop junctions; no unplanned connecting trails"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "short-walk"
+    ]
+  },
+  "away_mission": {
+    "place_id": "eno-pump-station",
+    "title": "The complete marked loop",
+    "line": "Complete the named loop only if footing, energy and weather permit; add no connecting trails.",
+    "snapshot": {
+      "as_of": "2026-12-03",
+      "route": {
+        "route_id": "eno-pump-station-loop@1",
+        "distance_mi": 1.5,
+        "shape": "loop",
+        "difficulty": "easy",
+        "surface": "Natural woodland trail; roots, wet leaves and mud possible. Stay on the red circles marked loop."
+      },
+      "access": {
+        "name": "Eno River State Park — Pump Station Trail public access, 4023 Rivermont Road, Durham",
+        "parking": "Use the signed public Pump Station parking at4023 Rivermont Road, not Cole Mill, Fews Ford or roadside residential space. Official home GPS36.0594,-78.9652 identifies this access; the actual southside map shows parking and the red-circle loop. The Mountains-to-Sea trail steward lists8 a.m.–sunset and no overnight parking for Pump Station; the park home does not give a separate Pump Station hours table. Obey any posted restriction, plan10 a.m.–noon and leave well before dusk."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          25,
+          40
+        ]
+      },
+      "duration_h": [
+        0.75,
+        1.5
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets indoors.",
+        "water": "Carry drinking water and a bowl; keep Rupert out of the river or lake. No swimming or paddling.",
+        "shade": "Woodland with open water-edge sections.",
+        "watch_for": [
+          "Wet roots, leaves and mud",
+          "Rising water or storm debris",
+          "Marked loop junctions; no unplanned connecting trails"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "short-walk"
+    ]
+  },
+  "wildcard": {
+    "place_id": "eno-pump-station",
+    "title": "Postpone the walk",
+    "line": "Save the outing for another day if thunder, rising water, debris, closures or unsafe footing intervene. An outdoor picnic is not a storm shelter.",
+    "snapshot": {
+      "as_of": "2026-12-03",
+      "access": {
+        "name": "Eno River State Park — Pump Station Trail public access, 4023 Rivermont Road, Durham",
+        "parking": "Use the signed public Pump Station parking at4023 Rivermont Road, not Cole Mill, Fews Ford or roadside residential space. Official home GPS36.0594,-78.9652 identifies this access; the actual southside map shows parking and the red-circle loop. The Mountains-to-Sea trail steward lists8 a.m.–sunset and no overnight parking for Pump Station; the park home does not give a separate Pump Station hours table. Obey any posted restriction, plan10 a.m.–noon and leave well before dusk."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          25,
+          40
+        ]
+      },
+      "duration_h": [
+        0.25,
+        0.5
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets indoors.",
+        "water": "Carry drinking water and a bowl; keep Rupert out of the river or lake. No swimming or paddling.",
+        "shade": "Woodland with open water-edge sections.",
+        "watch_for": [
+          "Wet roots, leaves and mud",
+          "Rising water or storm debris",
+          "Marked loop junctions; no unplanned connecting trails"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "short-walk"
+    ]
+  },
+  "mission": {
+    "text": "Let Rupert choose a few sniffing stops without leaving the marked trail or approaching wildlife.",
+    "tone": "explore"
+  },
+  "memory_prompt": {
+    "kind": "observation",
+    "text": "Where did Rupert pause longest along the loop?"
+  },
+  "conditions": {
+    "kind": "forecast",
+    "as_of": "2026-12-03T06:46:22-05:00",
+    "checked_at": "2026-12-03T12:12:03.310Z",
+    "source": {
+      "label": "National Weather Service",
+      "url": "https://api.weather.gov/gridpoints/RAH/61,68/forecast",
+      "issued_at": "2026-12-03T11:46:22.000Z",
+      "retrieved_at": "2026-12-03T12:12:03.310Z"
+    },
+    "days": [
+      {
+        "day": "Saturday",
+        "forecast": "Rain showers likely and areas of fog before 10am. Partly sunny, with a high near 76. West wind 2 to 6 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible."
+      },
+      {
+        "day": "Sunday",
+        "forecast": "A chance of rain showers after 1pm. Mostly cloudy, with a high near 70. Chance of precipitation is 30%."
+      }
+    ],
+    "summary": "Saturday: Rain showers likely and areas of fog before 10am. Partly sunny, with a high near 76. West wind 2 to 6 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible. Sunday: A chance of rain showers after 1pm. Mostly cloudy, with a high near 70. Chance of precipitation is 30%. Saturday night: Mostly cloudy, with a low around 53. Sunday night: A chance of rain showers before 7pm, then showers and thunderstorms. Cloudy, with a low around 60. Chance of precipitation is 100%.",
+    "alerts": [],
+    "alerts_checked_at": "2026-12-03T12:12:03.310Z",
+    "pivot": {
+      "if": "Thunder, heavy rain, rising water, unstable limbs, unsafe footing or official closure",
+      "note": "Postpone; no exposed trail or picnic substitute. Wait at least30 minutes after the last thunder and recheck conditions; an open trail status does not establish safe footing."
+    },
+    "trail_note": "Saturday showers and fog may leave slippery roots and mud. Provisional Sunday 10 a.m.–noon only after checking the latest park status and weather; showers are possible after 1 p.m., thunderstorms Sunday night. Keep Rupert out of the river and off historic remains; postpone for rising water, debris or unsafe footing."
+  },
+  "practical": {
+    "best_window": "Provisional Sunday 10 a.m.–noon, after a fresh official-status and NWS check. Showers are possible after 1 p.m.; Sunday-night thunderstorms are forecast. Finish in daylight and postpone for mud, debris or rising water.",
+    "fees": "Free ordinary day use; reservations and camping are separate.",
+    "bring": [
+      "Water and bowl",
+      "Six-foot leash and waste bags",
+      "Traction shoes",
+      "Official map offline"
+    ],
+    "closures_checked": "2026-12-03",
+    "closures_note": "Read official home, current trail table, dedicated access page, actual southside map, and November30 recovery blog. Park partial-closure banner retained: Pump Station loop explicitly OPEN; blog lists all trails at this access open. Bobbitt Hole and Pea Creek closures are elsewhere and are not routes in this plan. Verified red-circle1.5-mile easy loop, signed Rivermont parking and public GPS36.0594,-78.9652 at4023 Rivermont Road from official home. Six-foot attended leash, no pets indoors, free day use. Official map GPS in its heading is for another access and was not used. Gate-hours coverage on the park home omits Pump Station: live official trail-steward MST Day Hike2 lists8 a.m.–sunset/no overnight parking, attributed with this limitation. Provisional10 a.m.–noon avoids boundary hours. No river contact or climbing historic ruins."
+  }
+}

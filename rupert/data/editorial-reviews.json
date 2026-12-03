@@ -125,6 +125,13 @@
       "conditions_as_of": "2026-12-01T16:50:22-05:00",
       "ready": true,
       "note": "Archival editorial review on December 1. NC State Parks lists hiking trails open and the family campground closed for construction. Official address, public parking, trail table and map support the accessible red-circle Cypress Point loop of about 0.3 mile; park leash and building restrictions confirmed. The route and practical notes retain conservative wet-footing and pond-wildlife advice. Verified NWS active alerts for the public entrance on the recovery date. The original weekend is past, so this release contains no retrospective forecast or weather clearance. The primary was rejected because December 1 released the same outing; the fallback passed the canonical reuse check. Inspected and approved the original 4:5 engraved Rupert plate and verified the stripped derivatives, checksums and visual originality against published plates."
+    },
+    {
+      "edition_id": "2026-W49-thu",
+      "reviewed_at": "2026-12-03T12:12:35.946Z",
+      "conditions_as_of": "2026-12-03T06:46:22-05:00",
+      "ready": true,
+      "note": "Read actual fresh canonical NWS forecast: Saturday showers/fog before10a.m., high76,70% rain; Sunday cloudy high70 with30% showers after1p.m.; Sunday-night showers/thunderstorms100%. No active alerts returned at actual retrieval. Advice selects provisional Sunday10a.m.–noon after another forecast/access check, not Saturday early travel or Sunday night; mud, water, debris or thunder mean postpone without exposed outdoor fallback. Current official home, trail table, recovery blog and access page refetched unchanged after genuine review: Pump Station red-circle1.5-mile easy loop explicitly OPEN and recovery update lists this access open, while park partial closures remain elsewhere. Public Rivermont parking/GPS36.0594,-78.9652 checked against official home and actual map, not map heading for another access. Six-foot leash, no buildings, no water contact/climbing remains, free day use. Home omits separate Pump Station hours; live official trail-steward MST information gives8a.m.–sunset/no overnight parking, attributed and limited;10a.m.–noon daylight window and posted restrictions govern. Visually inspected actual one new native original woodland stepping Rupert print against006 and latest six; athletic proportions, tapered tail, mustard collar, face, four natural legs, detailed carved woodland and distinct diagonal composition approved. Stripped JPEG derivatives, checksums/fingerprints and canonical packet/staging checks passed. Historical editions/photos/pins remain immutable."
     }
   ]
 }

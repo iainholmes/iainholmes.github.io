@@ -1019,6 +1019,54 @@
         "checked": "2026-12-01",
         "source": "https://www.ncparks.gov/state-parks/merchants-millpond-state-park"
       }
+    },
+    {
+      "id": "eno-pump-station",
+      "name": "Eno River State Park — Pump Station Trail",
+      "short_name": "Pump Station",
+      "kind": "trail",
+      "region": "Durham County",
+      "access": {
+        "name": "Eno River State Park — Pump Station Trail public access, 4023 Rivermont Road, Durham",
+        "lat": 36.0594,
+        "lng": -78.9652,
+        "coords_verified": true,
+        "coords_checked": "2026-12-03",
+        "coords_source": "NC State Parks current official home lists this exact public access GPS and address; actual official map reviewed to distinguish its parking and marked route from other entrances."
+      },
+      "dog_policy": "Attended leash no longer than six feet; no pets indoors.",
+      "routes": [
+        {
+          "route_id": "eno-pump-station-loop@1",
+          "distance_mi": 1.5,
+          "shape": "loop",
+          "difficulty": "easy",
+          "surface": "Natural woodland trail; roots, wet leaves and mud possible. Stay on the red circles marked loop."
+        }
+      ],
+      "links": [
+        {
+          "label": "Official access/status",
+          "url": "https://www.ncparks.gov/state-parks/eno-river-state-park"
+        },
+        {
+          "label": "Official trails",
+          "url": "https://www.ncparks.gov/state-parks/eno-river-state-park/trails"
+        },
+        {
+          "label": "Official map",
+          "url": "https://www.ncparks.gov/maps/eno-river-state-park-southside-accesses-map/open"
+        }
+      ],
+      "tags": [
+        "woodland",
+        "short-walk"
+      ],
+      "closure": {
+        "status": "open",
+        "checked": "2026-12-03",
+        "source": "https://www.ncparks.gov/state-parks/eno-river-state-park/trails"
+      }
     }
   ]
 }

@@ -776,6 +776,49 @@
       ],
       "headline_condition": "Saturday storms; Sunday provisional",
       "condition_level": "adverse"
+    },
+    {
+      "edition_id": "2026-W49-thu",
+      "replaced_at": "2026-12-03T12:12:03.310Z",
+      "conditions": {
+        "kind": "forecast",
+        "as_of": "2026-12-03T06:46:22-05:00",
+        "checked_at": "2026-12-03T12:06:32.985Z",
+        "source": {
+          "label": "National Weather Service",
+          "url": "https://api.weather.gov/gridpoints/RAH/61,68/forecast",
+          "issued_at": "2026-12-03T11:46:22.000Z",
+          "retrieved_at": "2026-12-03T12:06:32.985Z"
+        },
+        "days": [
+          {
+            "day": "Saturday",
+            "forecast": "Rain showers likely and areas of fog before 10am. Partly sunny, with a high near 76. West wind 2 to 6 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible."
+          },
+          {
+            "day": "Sunday",
+            "forecast": "A chance of rain showers after 1pm. Mostly cloudy, with a high near 70. Chance of precipitation is 30%."
+          }
+        ],
+        "summary": "Saturday: Rain showers likely and areas of fog before 10am. Partly sunny, with a high near 76. West wind 2 to 6 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible. Sunday: A chance of rain showers after 1pm. Mostly cloudy, with a high near 70. Chance of precipitation is 30%. Saturday night: Mostly cloudy, with a low around 53. Sunday night: A chance of rain showers before 7pm, then showers and thunderstorms. Cloudy, with a low around 60. Chance of precipitation is 100%.",
+        "alerts": [],
+        "alerts_checked_at": "2026-12-03T12:06:32.985Z",
+        "pivot": {
+          "if": "Thunder, heavy rain, rising water, unstable limbs, unsafe footing or official closure",
+          "note": "Postpone; do not switch to another exposed outdoor trail or picnic. Wait at least30minutes after the last thunder and recheck conditions."
+        },
+        "trail_note": "Saturday rain and fog may leave slippery roots and mud. Provisional Sunday morning only after fresh weather/access checks; Sunday-night thunderstorms are forecast. Keep Rupert out of the water."
+      },
+      "forecast_sources": [
+        {
+          "kind": "forecast",
+          "label": "National Weather Service — current weekend forecast and active alerts",
+          "url": "https://api.weather.gov/gridpoints/RAH/61,68/forecast",
+          "retrieved": "2026-12-03"
+        }
+      ],
+      "headline_condition": "Sunday morning provisional; wet paths",
+      "condition_level": "adverse"
     }
   ]
 }

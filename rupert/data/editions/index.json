@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_by": "rupert/_tools/rupert.mjs",
-  "revision": "608f9eb5b1b53c43",
+  "revision": "a62925f974cc69fd",
   "editions": [
     {
       "id": "2026-W40-tue",
@@ -1006,6 +1006,56 @@
       ],
       "photo_id": "atlas-plate-f28f1e14088f",
       "path": "data/editions/2026-W48-thu.json"
+    },
+    {
+      "id": "2026-W49-thu",
+      "slot": "thursday",
+      "status": "published",
+      "published_at": "2026-12-03T07:12:56-05:00",
+      "weekend": {
+        "start": "2026-12-05",
+        "end": "2026-12-06"
+      },
+      "title": "The short loop at Pump Station",
+      "place_id": "eno-pump-station",
+      "experience_key": "eno-pump-station-loop",
+      "options": [
+        {
+          "role": "flagship",
+          "title": "The short loop at Pump Station",
+          "place_id": "eno-pump-station",
+          "seasons": [
+            "spring",
+            "autumn",
+            "winter"
+          ],
+          "experiences": [
+            "woodland",
+            "short-walk"
+          ],
+          "crowd": {
+            "typical_level": null,
+            "low_crowd_window": null,
+            "peak_period": null,
+            "weekend_vs_weekday": null,
+            "foot_traffic": null,
+            "dog_density": null,
+            "attendance": null,
+            "perceived_crowding": null
+          }
+        }
+      ],
+      "place_ids": [
+        "eno-pump-station"
+      ],
+      "place_roles": [
+        {
+          "place_id": "eno-pump-station",
+          "role": "flagship"
+        }
+      ],
+      "photo_id": "atlas-plate-09fb0f3e20b6",
+      "path": "data/editions/2026-W49-thu.json"
     }
   ]
 }
