@@ -3828,6 +3828,68 @@
         "seed": 4282382631,
         "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Two hospital systems meet inside a North Carolina merger-review frame\"><title>North Carolina weighs hospital-merger oversight before January recommendations</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-02-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-02-05)\"><path d=\"M55 220L185 120L315 220V500H55Z\" fill=\"#1b4a6b\"/><path d=\"M485 220L615 120L745 220V500H485Z\" fill=\"#1d5f47\"/><path d=\"M140 500V365H230V500M570 500V365H660V500\" fill=\"#f4ead7\"/><path d=\"M185 255V325M150 290H220M615 255V325M580 290H650\" stroke=\"#f4ead7\" stroke-width=\"24\"/><path d=\"M315 315H485\" stroke=\"#c98a12\" stroke-width=\"30\"/><path d=\"M340 95H460V535H340Z\" fill=\"none\" stroke=\"#7a1f33\" stroke-width=\"21\"/><path d=\"M365 180H435M365 260H435M365 420H420\" stroke=\"#2c241d\" stroke-width=\"18\"/><circle cx=\"400\" cy=\"340\" r=\"43\" fill=\"#c4452c\"/></g></svg>"
       }
+    },
+    "2026-12-03": {
+      "01": {
+        "version": 2,
+        "date": "2026-12-03",
+        "number": "01",
+        "category": "Technology · cybersecurity",
+        "topic": "infrastructure",
+        "title": "NSA and major technology companies accelerate the post-quantum migration",
+        "composition": "pqc-migration-inventory",
+        "signature": "plate:pqc-migration-inventory",
+        "seed": 2608205454,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A cryptographic inventory passes through a post-quantum migration gate\"><title>NSA and major technology companies accelerate the post-quantum migration</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-03-01\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-03-01)\"><path d=\"M55 95H300V535H55Z\" fill=\"#2c241d\"/><path d=\"M95 160H260M95 230H260M95 300H220M95 370H260M95 440H220\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M300 315H420\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M420 105H535V525H420Z\" fill=\"#7a1f33\"/><path d=\"M455 170H500M455 245H500M455 320H500M455 395H500M455 470H500\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M535 315H625\" stroke=\"#c4452c\" stroke-width=\"31\"/><path d=\"M625 145H745V485H625Z\" fill=\"#1b4a6b\"/><path d=\"M655 215H715M655 315H715M655 415H715\" stroke=\"#f4ead7\" stroke-width=\"18\"/></g></svg>"
+      },
+      "02": {
+        "version": 2,
+        "date": "2026-12-03",
+        "number": "02",
+        "category": "Economy · work and skills",
+        "topic": "labor",
+        "title": "Employers foresee net job growth but a widening transition gap by 2032",
+        "composition": "workforce-transition-map",
+        "signature": "plate:workforce-transition-map",
+        "seed": 3782713982,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Declining roles cross a training bridge toward growing occupations\"><title>Employers foresee net job growth but a widening transition gap by 2032</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-03-02\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-03-02)\"><path d=\"M55 130H260V510H55Z\" fill=\"#7a1f33\"/><path d=\"M95 200H220M95 280H220M95 360H180M95 440H180\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M260 320H350\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M350 160H450V480H350Z\" fill=\"#2c241d\"/><path d=\"M385 220H415M385 300H415M385 380H415\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M450 320H540\" stroke=\"#c4452c\" stroke-width=\"31\"/><path d=\"M540 95H745V545H540Z\" fill=\"#1d5f47\"/><path d=\"M580 170H705M580 250H705M580 330H705M580 410H705M580 490H665\" stroke=\"#f4ead7\" stroke-width=\"18\"/></g></svg>"
+      },
+      "03": {
+        "version": 2,
+        "date": "2026-12-03",
+        "number": "03",
+        "category": "Environment · carbon markets",
+        "topic": "climate",
+        "title": "European buyers commit more than €120 million to permanent carbon removal",
+        "composition": "carbon-removal-offtakes",
+        "signature": "plate:carbon-removal-offtakes",
+        "seed": 3668487685,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Corporate offtakes finance three permanent carbon-removal pathways\"><title>European buyers commit more than €120 million to permanent carbon removal</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-03-03\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-03-03)\"><path d=\"M55 105H285V535H55Z\" fill=\"#2c241d\"/><path d=\"M95 175H245M95 255H245M95 335H210M95 415H245\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M285 320H395\" stroke=\"#c98a12\" stroke-width=\"31\"/><circle cx=\"430\" cy=\"320\" r=\"48\" fill=\"#7a1f33\"/><path d=\"M478 285L575 155H745M478 320H745M478 355L575 485H745\" fill=\"none\" stroke=\"#c4452c\" stroke-width=\"26\"/><circle cx=\"625\" cy=\"155\" r=\"47\" fill=\"#1d5f47\"/><path d=\"M625 110V200M580 155H670\" stroke=\"#f4ead7\" stroke-width=\"14\"/><path d=\"M590 270H705V370H590Z\" fill=\"#1b4a6b\"/><path d=\"M575 485L625 420L675 485L725 420\" fill=\"none\" stroke=\"#7c5a3e\" stroke-width=\"23\"/></g></svg>"
+      },
+      "04": {
+        "version": 2,
+        "date": "2026-12-03",
+        "number": "04",
+        "category": "U.S. policy · nutrition",
+        "topic": "government",
+        "title": "The United States proposes its first research definition of ultra-processed food",
+        "composition": "upf-research-definition",
+        "signature": "plate:upf-research-definition",
+        "seed": 75869074,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A draft food definition separates research evidence from future regulation\"><title>The United States proposes its first research definition of ultra-processed food</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-03-04\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-03-04)\"><path d=\"M55 100H335V540H55Z\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"20\"/><path d=\"M95 170H295M95 245H295M95 320H245M95 395H295\" stroke=\"#1b4a6b\" stroke-width=\"18\"/><path d=\"M335 320H440\" stroke=\"#c98a12\" stroke-width=\"31\"/><circle cx=\"475\" cy=\"320\" r=\"61\" fill=\"#7a1f33\"/><path d=\"M445 290L505 350M505 290L445 350\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M536 320H610\" stroke=\"#c4452c\" stroke-width=\"30\"/><path d=\"M610 115H745V525H610Z\" fill=\"#2c241d\"/><path d=\"M645 180H710M645 260H710M645 340H710M645 420H690\" stroke=\"#f4ead7\" stroke-width=\"18\"/></g></svg>"
+      },
+      "05": {
+        "version": 2,
+        "date": "2026-12-03",
+        "number": "05",
+        "category": "North Carolina · energy",
+        "topic": "energy",
+        "title": "Duke asks to operate Brunswick Nuclear Plant into the 2050s",
+        "composition": "brunswick-license-horizon",
+        "signature": "plate:brunswick-license-horizon",
+        "seed": 1708618191,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Two Brunswick reactors pass through an aging review toward a longer operating horizon\"><title>Duke asks to operate Brunswick Nuclear Plant into the 2050s</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-03-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-03-05)\"><path d=\"M55 475Q95 320 135 475M165 475Q205 290 245 475\" fill=\"none\" stroke=\"#2c241d\" stroke-width=\"28\"/><path d=\"M95 390H205\" stroke=\"#1d5f47\" stroke-width=\"28\"/><path d=\"M245 320H360\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M360 100H530V540H360Z\" fill=\"#7a1f33\"/><path d=\"M400 170H490M400 250H490M400 330H490M400 410H490M400 490H465\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M530 320H620\" stroke=\"#c4452c\" stroke-width=\"30\"/><path d=\"M620 135H745V505H620Z\" fill=\"#1b4a6b\"/><path d=\"M655 205H710M655 285H710M655 365H710M655 445H690\" stroke=\"#f4ead7\" stroke-width=\"18\"/></g></svg>"
+      }
     }
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.FieldBriefArtworkArchive=archive;})(typeof window==='object'?window:{});

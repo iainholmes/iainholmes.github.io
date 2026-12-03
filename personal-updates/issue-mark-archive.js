@@ -2962,5 +2962,45 @@
       "recentWindow": 3
     },
     "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 065: Models / observation\"><title>Field Brief · 065 · Models / observation</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(70 110) scale(1.75)\"><path d=\"M12 20H75Q90 20 90 35V75H25Q10 75 10 60Z\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><circle cx=\"25\" cy=\"75\" r=\"10\" fill=\"#8a2a36\"/><circle cx=\"78\" cy=\"20\" r=\"10\" fill=\"#c5ad88\"/></g><g transform=\"translate(265 270) scale(2.75)\"><path d=\"M6 12H94V88H6Z\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"10\"/><path d=\"M17 50Q50 17 83 50Q50 83 17 50Z\" fill=\"#c5ad88\"/><circle cx=\"50\" cy=\"50\" r=\"16\" fill=\"#8a2a36\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 065 / 2026-12-02</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Models / observation</text></g></svg>"
+  },
+  "fb:2026-12-03": {
+    "key": "fb",
+    "date": "2026-12-03",
+    "no": "066",
+    "identity": "Field Brief",
+    "theme": "complements",
+    "framing": "NSA urges an immediate post-quantum migration, employers project net job growth alongside a widening training gap, European buyers commit capital to permanent carbon removal, federal agencies propose a research definition of ultra-processed food, and Duke seeks to operate Brunswick Nuclear Plant into the 2050s. Five developments with different implementation horizons These developments do not form a single policy story. One accelerates a security migration, one models labor-market churn, one finances future carbon removal, one proposes a research vocabulary, and one begins a long nuclear licensing review. Their evidence clocks differ. Cryptographic inventories and training plans can start now; carbon-removal contracts must become verified storage; the food definition remains open to comment; and Brunswick's case requires years of safety and environmental review.",
+    "version": 6,
+    "subject": "labor",
+    "composition": "labor-pathways",
+    "signature": "issue:labor-pathways",
+    "phrase": "Cybersecurity / pathways",
+    "seed": 2344354635,
+    "geometry": "<path d=\"M75 125H205V255H75ZM75 350H205V480H75Z\" fill=\"$ink\"/><path d=\"M205 190H315V302M205 415H315V302\" fill=\"none\" stroke=\"$support\" stroke-width=\"20\"/><circle cx=\"315\" cy=\"302\" r=\"44\" fill=\"$accent\"/><path d=\"M359 302H430\" stroke=\"$accent\" stroke-width=\"24\"/><path d=\"M430 95H530V510H430Z\" fill=\"$ink\"/><path d=\"M458 155H502M458 230H502M458 305H502M458 380H502M458 455H502\" stroke=\"$paper\" stroke-width=\"15\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "labor",
+        "storyNumbers": [],
+        "score": 14
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [
+          "04"
+        ],
+        "score": 3
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 65,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 066: Cybersecurity / pathways\"><title>Field Brief · 066 · Cybersecurity / pathways</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><path d=\"M75 125H205V255H75ZM75 350H205V480H75Z\" fill=\"#221a14\"/><path d=\"M205 190H315V302M205 415H315V302\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"20\"/><circle cx=\"315\" cy=\"302\" r=\"44\" fill=\"#8a2a36\"/><path d=\"M359 302H430\" stroke=\"#8a2a36\" stroke-width=\"24\"/><path d=\"M430 95H530V510H430Z\" fill=\"#221a14\"/><path d=\"M458 155H502M458 230H502M458 305H502M458 380H502M458 455H502\" stroke=\"#f1e6d0\" stroke-width=\"15\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 066 / 2026-12-03</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Cybersecurity / pathways</text></g></svg>"
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.PeriodicalsMarkArchive=archive;})(typeof window==='object'?window:{});
