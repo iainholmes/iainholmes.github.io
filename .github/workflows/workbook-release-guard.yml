@@ -9,7 +9,11 @@ on:
       - 'personal-updates/issue-mark-archive.js'
       - 'personal-updates/index.html'
       - 'scripts/test_art_originality.cjs'
-      - 'scripts/fixtures/art-originality.cjs'
+      - 'scripts/fixtures/**'
+      - 'scripts/test_art_append_growth.cjs'
+      - 'scripts/test_publishing.cjs'
+      - 'scripts/check_periodicals_release.cjs'
+      - 'scripts/test_field_brief_editorial_cover.cjs'
       - '.github/workflows/workbook-release-guard.yml'
   push:
     branches: [master]
@@ -19,7 +23,11 @@ on:
       - 'personal-updates/issue-mark-archive.js'
       - 'personal-updates/index.html'
       - 'scripts/test_art_originality.cjs'
-      - 'scripts/fixtures/art-originality.cjs'
+      - 'scripts/fixtures/**'
+      - 'scripts/test_art_append_growth.cjs'
+      - 'scripts/test_publishing.cjs'
+      - 'scripts/check_periodicals_release.cjs'
+      - 'scripts/test_field_brief_editorial_cover.cjs'
       - '.github/workflows/workbook-release-guard.yml'
   workflow_dispatch:
 permissions:
@@ -34,13 +42,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Verify Workbook content and publication integrity
-        run: |
-          node scripts/test_workbook_learning.cjs
-          node scripts/test_workbook_marks.cjs
-          node scripts/test_workbook_cadence.cjs
-          node scripts/test_publishing.cjs
-          node scripts/test_hub_metadata.cjs
-          node scripts/test_periodicals.cjs
-      - name: Verify full-history artwork and prospective append-only invariants
-        run: node scripts/test_art_originality.cjs
+      - name: Verify isolated Workbook release contracts and future growth
+        run: node scripts/check_periodicals_release.cjs workbook
