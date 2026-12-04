@@ -355,6 +355,16 @@ function archiveNavigation(current) {
   return `<nav class="archive-switch" aria-label="Archive collections"><a href="${root || './'}"${current === 'editions' ? ' aria-current="page"' : ''}>Editions</a><a href="${root}plates/"${current === 'plates' ? ' aria-current="page"' : ''}>Plates</a></nav>`;
 }
 
+function platePublicationDates(edition) {
+  const actual = nyDateString(new Date(edition.published_at));
+  const intended = edition.archival_recovery ? nyDateString(expectedPublish(edition.slot, edition.weekend.start)) : null;
+  const primary = intended || actual;
+  return {
+    date: `<time datetime="${esc(intended || edition.published_at)}">${esc(shortDate(primary))} ${esc(primary.slice(0,4))}</time>`,
+    recovery: intended ? `<p class="register-status register-recovery">Archival recovery · Published <time datetime="${esc(edition.published_at)}">${esc(shortDate(actual).replace(/^\S+\s/, ''))} ${esc(actual.slice(0,4))}</time></p>` : '',
+  };
+}
+
 export function renderPlateRegister(manifest, ctx) {
   const entries = publishedPlates(manifest, ctx.photos, ctx.now);
   return `<div class="plate-register wrap"><header class="page-head"><h1>Archive</h1>${archiveNavigation('plates')}</header>
@@ -362,9 +372,10 @@ export function renderPlateRegister(manifest, ctx) {
   <div class="register-grid">${entries.map(({image:p,edition:e}) => {
     const no = `TRA Plate No. ${String(p.plate_no).padStart(3,'0')}`, widths = [...p.widths].sort((a,b)=>a-b);
     const src = w => `${ctx.base}photos/${p.file}-${w}.jpg`;
+    const dates = platePublicationDates(e);
     return `<figure class="register-print" id="plate-${String(p.plate_no).padStart(3,'0')}" data-plate="${p.plate_no}" data-edition="${esc(e.id)}">
       <a class="register-art" href="${esc(src(widths.at(-1)))}" aria-label="Inspect ${no}"><img src="${esc(src(widths.at(-1)))}" srcset="${widths.map(w=>`${esc(src(w))} ${w}w`).join(', ')}" sizes="(min-width: 1024px) 30vw, (min-width: 600px) 45vw, 90vw" width="${p.width}" height="${p.height}" alt="${esc(p.alt)}" loading="lazy" decoding="async"></a>
-      <figcaption><div class="register-ident"><p class="register-number">${no}</p><time datetime="${esc(e.published_at)}">${esc(shortDate(nyDateString(new Date(e.published_at))))} ${esc(nyDateString(new Date(e.published_at)).slice(0,4))}</time></div><h3><a class="register-edition" href="${ctx.base}edition/${esc(e.id)}/">${esc(titleCase(e.title))}</a></h3>${e.status === 'withdrawn' ? '<p class="register-status">Recommendation withdrawn · Historical plate</p>' : ''}</figcaption></figure>`;
+      <figcaption><div class="register-ident"><p class="register-number">${no}</p>${dates.date}</div><h3><a class="register-edition" href="${ctx.base}edition/${esc(e.id)}/">${esc(titleCase(e.title))}</a></h3>${dates.recovery}${e.status === 'withdrawn' ? '<p class="register-status">Recommendation withdrawn · Historical plate</p>' : ''}</figcaption></figure>`;
   }).join('') || '<p>No plates published.</p>'}</div></div>`;
 }
 
