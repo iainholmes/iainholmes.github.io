@@ -3584,6 +3584,139 @@ confetti or gamified copy. Verify desktop and ~390px mobile before one coherent 
           "refs": "Deaton (1985), Journal of Econometrics; Verbeek (2008), The Econometrics of Panel Data."
         }
       ]
+    },
+    {
+      "no": 19,
+      "date": "2026-12-04",
+      "minutes": 30,
+      "questions": [
+        {
+          "id": "q1",
+          "field": "Econometrics",
+          "kind": "multi",
+          "stem": "<p>A researcher estimates two linear outcome equations for the same cities. Each equation has exogenous regressors, but the regressor sets differ and the two disturbances are contemporaneously correlated within a city. Which statements about seemingly unrelated regressions (SUR) are defensible?</p>",
+          "options": [
+            "Equation-by-equation OLS remains consistent for each equation's coefficients under the stated exogeneity condition.",
+            "Feasible SUR can improve asymptotic efficiency by using cross-equation error covariance when the regressor sets differ.",
+            "If every equation instead had exactly the same regressors, the SUR coefficient estimates would equal the equation-by-equation OLS estimates.",
+            "Contemporaneous error correlation alone identifies structural simultaneity even if regressors are endogenous."
+          ],
+          "correct": [0, 1, 2],
+          "concepts": ["Seemingly unrelated regressions", "Cross-equation covariance", "GLS efficiency"],
+          "assistance": "<p>Separate consistency from efficiency. For each equation, ask whether its own regressors are orthogonal to its own disturbance; then ask whether covariance across equations contains information that a joint estimator can exploit.</p><p>Consider the special case in which every equation uses the same design matrix. In that case, the GLS transformation cannot create a new coefficient projection even though joint covariance still matters for cross-equation inference.</p>",
+          "explanation": "<p><b>(A), (B), and (C) are correct.</b> With equation-specific exogeneity, OLS consistently estimates each coefficient vector despite contemporaneously correlated disturbances. When equations use different regressors, feasible GLS can exploit the cross-equation covariance matrix and gain efficiency. With identical regressors in every equation, the SUR and OLS coefficient estimates coincide because the same projection is applied throughout the system, although estimated covariance remains useful for joint tests. Error correlation is not an instrument and does not repair endogenous regressors, so (D) is false.</p>",
+          "refs": "Zellner (1962), Journal of the American Statistical Association; Greene (2018), Econometric Analysis."
+        },
+        {
+          "id": "q2",
+          "field": "Microeconomics",
+          "kind": "single",
+          "stem": "<p>A monopsonistic employer faces a firm-level labor-supply elasticity of 3. At the profit-maximizing employment level, the marginal revenue product of labor is $32 per hour. Using the standard constant-elasticity markdown formula, what hourly wage does the firm pay?</p>",
+          "options": ["$8", "$24", "$32", "$42.67"],
+          "correct": [1],
+          "concepts": ["Monopsony", "Labor-supply elasticity", "Wage markdown"],
+          "assistance": "<p>An employer that must raise the wage to attract additional labor faces a marginal labor cost above the wage. With labor-supply elasticity ε, write marginal labor cost as the wage multiplied by 1 + 1/ε.</p><p>At an interior optimum, equate marginal labor cost to marginal revenue product, then solve for the wage. The wage should lie below the stated marginal product.</p>",
+          "explanation": "<p><b>(B) is correct.</b> Profit maximization sets marginal revenue product equal to marginal labor cost: 32 = <i>w</i>(1 + 1/3) = (4/3)<i>w</i>. Therefore <i>w</i> = 32(3/4) = $24. Equivalently, the wage-to-marginal-product ratio is ε/(1 + ε) = 3/4. A perfectly competitive labor market would pay the full $32 marginal product, whereas the upward-sloping firm labor supply creates the markdown.</p>",
+          "refs": "Manning (2003), Monopsony in Motion; Card, Cardoso, Heining & Kline (2018), Journal of Labor Economics."
+        },
+        {
+          "id": "q3",
+          "field": "Macroeconomics",
+          "kind": "multi",
+          "stem": "<p>After a deep recession, employment and output remain below their former trends even after aggregate demand recovers. Which statements are consistent with macroeconomic hysteresis?</p>",
+          "options": [
+            "Long unemployment spells can erode skills or labor-force attachment, allowing a temporary demand shortfall to affect later potential output.",
+            "Weak investment during the recession can leave a smaller capital stock and reduce the economy's subsequent productive capacity.",
+            "Any downward revision to estimated potential output proves that the recession caused a permanent structural loss.",
+            "Strong recoveries can sometimes reverse part of the apparent damage through re-entry, investment, and improved matching, so hysteresis need not be mechanically irreversible."
+          ],
+          "correct": [0, 1, 3],
+          "concepts": ["Macroeconomic hysteresis", "Potential output", "Scarring and reverse hysteresis"],
+          "assistance": "<p>Hysteresis means that a cyclical disturbance changes state variables or institutions that help determine the economy's later supply capacity. Trace possible channels through workers, capital, firm entry, and matching.</p><p>Keep that mechanism distinct from statistical trend estimation. A revised filter or forecast is evidence about measured potential, not by itself causal proof of a permanent loss.</p>",
+          "explanation": "<p><b>(A), (B), and (D) are correct.</b> Skill depreciation, labor-force exit, weaker matching, forgone capital formation, and reduced firm entry can transmit a temporary demand contraction into later productive capacity. Those mechanisms make potential output path-dependent. But potential output is unobserved and estimated with substantial real-time uncertainty, so a statistical revision alone cannot establish that the recession caused permanent damage; (C) is false. Re-entry, renewed investment, and tighter labor markets may repair some scarring, which motivates the idea of reverse hysteresis rather than treating every effect as irreversible.</p>",
+          "refs": "Blanchard & Summers (1986), NBER Macroeconomics Annual; Ball (2014), European Journal of Economics and Economic Policies."
+        },
+        {
+          "id": "q4",
+          "field": "Environmental economics",
+          "kind": "multi",
+          "stem": "<p>A jurisdiction has a binding cap-and-trade program with a fixed current compliance-period cap. It adds a subsidy that reduces electricity-sector demand for permits, but does not cancel permits or change the cap. Ignoring banking across periods, which statements are defensible?</p>",
+          "options": [
+            "The subsidy can reduce emissions from subsidized electricity sources while freeing permits for emissions elsewhere under the cap.",
+            "If the cap remains binding, aggregate covered emissions for the compliance period remain fixed by the number of usable permits.",
+            "A lower permit price proves that the overlapping subsidy reduces the total cost of meeting the cap relative to cap-and-trade alone.",
+            "Permit cancellation, an emissions-containment reserve, or a future cap adjustment can convert some subsidized abatement into a reduction in aggregate emissions."
+          ],
+          "correct": [0, 1, 3],
+          "concepts": ["Waterbed effect", "Overlapping climate policies", "Permit cancellation"],
+          "assistance": "<p>Follow the permit released when one covered source emits less. Under a fixed binding cap, that permit remains an asset that another covered source can use unless the policy removes it from circulation.</p><p>Distinguish the permit price from total resource cost. An extra instrument can change who abates and may move the system away from the cost-minimizing allocation generated by a uniform permit price.</p>",
+          "explanation": "<p><b>(A), (B), and (D) are correct.</b> The subsidy shifts abatement toward the supported sector and reduces its permit demand. With a fixed binding cap and no banking, another source can use the released permit, so total covered emissions remain equal to the cap—the classic waterbed effect. The permit price may fall even while the subsidy forces relatively expensive abatement and raises total social compliance cost, so (C) is false. Rules that cancel permits or tighten current or future supply can puncture the waterbed and make at least part of the overlapping policy's abatement additional.</p>",
+          "refs": "Goulder & Stavins (2011), American Economic Review Papers and Proceedings; Perino (2018), Nature Climate Change."
+        },
+        {
+          "id": "q5",
+          "field": "Causal inference",
+          "kind": "single",
+          "stem": "<p>A time-stratified case-crossover study compares each patient's air-pollution exposure on an emergency-visit day with that same patient's exposure on control days matched within the same month and day of week. Which interpretation is most defensible?</p>",
+          "options": [
+            "Self-matching randomizes exposure and therefore eliminates every source of confounding.",
+            "The design controls stable person characteristics by construction, while time-varying factors correlated with both exposure and the event can still confound the acute association.",
+            "The design directly identifies the effect of lifelong cumulative pollution exposure because each patient serves as their own control.",
+            "Matching control days within month and day of week makes exposure measurement error impossible."
+          ],
+          "correct": [1],
+          "concepts": ["Case-crossover design", "Time-stratified control days", "Transient exposure effects"],
+          "assistance": "<p>Identify what differs and what is held fixed when the same person supplies event and control observations. Traits such as genetics and long-run socioeconomic status do not vary across that comparison.</p><p>Next ask what can still change across days: weather, infections, behavior, measurement conditions, or other short-run causes. Matching calendar structure addresses selected time patterns, not every time-varying common cause.</p>",
+          "explanation": "<p><b>(B) is correct.</b> Self-matching removes confounding by characteristics that are constant within a person over the sampled period. Time-stratified control selection also helps control seasonality, long-term trends, and day-of-week patterns. It does not randomize exposure, remove all time-varying confounding, or eliminate measurement error. Because the contrast concerns exposure shortly before an acute event, it is not a design for the causal effect of lifelong cumulative exposure, ruling out (A), (C), and (D).</p>",
+          "refs": "Maclure (1991), American Journal of Epidemiology; Janes, Sheppard & Lumley (2005), Epidemiology."
+        },
+        {
+          "id": "q6",
+          "field": "Statistics & inference",
+          "kind": "tf",
+          "stem": "<p>A machine-learning pipeline chooses hyperparameters by minimizing cross-validated error and then reports that same minimum cross-validated error as its out-of-sample performance. True or false: this performance estimate can be optimistically biased, and an outer validation loop in nested cross-validation can estimate the performance of the entire tuning procedure more honestly.</p>",
+          "options": ["True", "False"],
+          "correct": [0],
+          "concepts": ["Nested cross-validation", "Hyperparameter selection bias", "Out-of-sample evaluation"],
+          "assistance": "<p>The selected hyperparameter is the winner among many noisy validation estimates. Ask whether taking the minimum preserves the original expectation of each estimate.</p><p>In nested cross-validation, the inner loop makes every tuning choice using only the outer training portion; the untouched outer fold then evaluates the resulting procedure.</p>",
+          "explanation": "<p><b>True.</b> Hyperparameter search selects a configuration partly because its validation error received a favorable random fluctuation. Reporting that winning value on the same folds reuses evaluation information and tends to understate future error. Nested cross-validation repeats tuning inside each outer training set and evaluates the selected pipeline on an outer fold that played no role in selection. The outer results therefore assess the full model-selection procedure, although they still have sampling variability and depend on representative, leakage-free splits.</p>",
+          "refs": "Stone (1974), Journal of the Royal Statistical Society: Series B; Cawley & Talbot (2010), Journal of Machine Learning Research."
+        },
+        {
+          "id": "q7",
+          "field": "Resource economics",
+          "kind": "single",
+          "stem": "<p>A fishery raises its minimum legal size so that more juveniles can grow before capture. Fish gain weight and market value with age, but some die naturally before reaching the new size. Which conclusion is most defensible?</p>",
+          "options": [
+            "A larger minimum size always raises harvest profit because every surviving fish becomes heavier.",
+            "The rule can reduce growth overfishing when gains from additional growth exceed losses from natural mortality and delayed harvest, but its profit and stock effects depend on biology, prices, and fishing costs.",
+            "The rule is equivalent to setting an economically optimal total allowable catch regardless of fishing effort.",
+            "If yield per recruit rises, total stock abundance and ecosystem welfare must also rise."
+          ],
+          "correct": [1],
+          "concepts": ["Growth overfishing", "Yield per recruit", "Size-selective regulation"],
+          "assistance": "<p>Compare two margins created by waiting: survivors are larger and potentially more valuable, but natural mortality removes some fish before harvest and delayed fishing may change costs.</p><p>Keep yield per recruit separate from total biomass, effort, profits, and ecosystem effects. A selectivity rule changes the age at capture but does not by itself set aggregate effort or catch.</p>",
+          "explanation": "<p><b>(B) is correct.</b> A minimum-size increase can raise yield per recruit when the biological and market value gained through growth outweighs natural mortality before capture. That is the logic of reducing growth overfishing. The result is not automatic: survival, growth, price by size, discounting, gear response, effort displacement, and enforcement determine economic returns. A size limit does not impose the same aggregate constraint as a total allowable catch, and higher yield per recruit does not guarantee higher total abundance or ecosystem welfare, so (A), (C), and (D) overreach.</p>",
+          "refs": "Beverton & Holt (1957), On the Dynamics of Exploited Fish Populations; Clark (1990), Mathematical Bioeconomics."
+        },
+        {
+          "id": "q8",
+          "field": "Empirical research design",
+          "kind": "multi",
+          "stem": "<p>A school district enrolls campuses in an improvement program only when their measured test scores are exceptionally low. It then compares each enrolled campus's score one year later with its own baseline, without a comparison group. Which statements are defensible?</p>",
+          "options": [
+            "Even without a program effect, campuses selected partly because of negative transitory shocks or measurement error may improve through regression to the mean.",
+            "Repeated pre-program measurements can help distinguish a persistent low level from an unusually low selection-year realization.",
+            "Because eligibility used an objective numerical rule, any average pre-post gain identifies the program's causal effect.",
+            "A credible comparison group subject to similar shocks, or a design exploiting the eligibility rule under appropriate assumptions, can strengthen causal interpretation."
+          ],
+          "correct": [0, 1, 3],
+          "concepts": ["Regression to the mean", "Extreme-baseline selection", "Pre-post design"],
+          "assistance": "<p>Write the baseline score as a persistent component plus a transitory component. Conditioning on an extreme observed baseline tends to select units with unusually negative transitory realizations.</p><p>Ask what happens to that transitory component at follow-up even if the intervention does nothing, and what additional observations or comparison structure would separate that mechanical movement from treatment response.</p>",
+          "explanation": "<p><b>(A), (B), and (D) are correct.</b> Selection on an exceptionally low measured score enriches the treated sample with campuses experiencing negative noise or temporary shocks. When those components are less extreme later, scores rise mechanically, so an uncontrolled pre-post gain is not a causal estimate. Multiple baselines reveal whether the selection-year value is anomalous. Comparable untreated campuses, interrupted comparative trends, or a valid threshold design can help identify the counterfactual. An objective assignment rule does not by itself solve regression to the mean, making (C) false.</p>",
+          "refs": "Campbell & Kenny (1999), A Primer on Regression Artifacts; Shadish, Cook & Campbell (2002), Experimental and Quasi-Experimental Designs."
+        }
+      ]
     }
   ]
 }
