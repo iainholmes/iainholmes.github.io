@@ -3890,6 +3890,68 @@
         "seed": 1708618191,
         "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Two Brunswick reactors pass through an aging review toward a longer operating horizon\"><title>Duke asks to operate Brunswick Nuclear Plant into the 2050s</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-03-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-03-05)\"><path d=\"M55 475Q95 320 135 475M165 475Q205 290 245 475\" fill=\"none\" stroke=\"#2c241d\" stroke-width=\"28\"/><path d=\"M95 390H205\" stroke=\"#1d5f47\" stroke-width=\"28\"/><path d=\"M245 320H360\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M360 100H530V540H360Z\" fill=\"#7a1f33\"/><path d=\"M400 170H490M400 250H490M400 330H490M400 410H490M400 490H465\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M530 320H620\" stroke=\"#c4452c\" stroke-width=\"30\"/><path d=\"M620 135H745V505H620Z\" fill=\"#1b4a6b\"/><path d=\"M655 205H710M655 285H710M655 365H710M655 445H690\" stroke=\"#f4ead7\" stroke-width=\"18\"/></g></svg>"
       }
+    },
+    "2026-12-04": {
+      "01": {
+        "version": 2,
+        "date": "2026-12-04",
+        "number": "01",
+        "category": "Technology · network security",
+        "topic": "infrastructure",
+        "title": "Telecom networks confront machine-speed attacks and slow recovery",
+        "composition": "network-incident-stack",
+        "signature": "plate:network-incident-stack",
+        "seed": 3572327581,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Telecom, cloud and identity layers feed a containment and recovery stack\"><title>Telecom networks confront machine-speed attacks and slow recovery</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-04-01\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-04-01)\"><path d=\"M55 110H285V225H55ZM55 265H285V380H55ZM55 420H285V535H55Z\" fill=\"#1b4a6b\"/><path d=\"M95 168H245M95 323H245M95 478H245\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M285 168L410 290M285 323H410M285 478L410 350\" fill=\"none\" stroke=\"#c98a12\" stroke-width=\"27\"/><path d=\"M410 105H535V535H410Z\" fill=\"#7a1f33\"/><path d=\"M450 175H495M450 255H495M450 335H495M450 415H495\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M535 320H625\" stroke=\"#c4452c\" stroke-width=\"30\"/><path d=\"M625 155H745V485H625Z\" fill=\"#2c241d\"/><path d=\"M660 225H710M660 305H710M660 385H710\" stroke=\"#f4ead7\" stroke-width=\"18\"/></g></svg>"
+      },
+      "02": {
+        "version": 2,
+        "date": "2026-12-04",
+        "number": "02",
+        "category": "U.S. policy · competition",
+        "topic": "government",
+        "title": "FTC and states sue to block the $5.5 billion Cintas-UniFirst deal",
+        "composition": "laundry-market-entry",
+        "signature": "plate:laundry-market-entry",
+        "seed": 432226537,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A national laundry network faces a narrow and costly market-entry gate\"><title>FTC and states sue to block the $5.5 billion Cintas-UniFirst deal</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-04-02\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-04-02)\"><path d=\"M55 115H345V525H55Z\" fill=\"#2c241d\"/><path d=\"M95 185H305M95 265H305M95 345H255M95 425H305\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M345 320H455\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M455 105H570V535H455Z\" fill=\"#7a1f33\"/><path d=\"M490 175H535M490 255H535M490 335H535M490 415H535\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M570 320H635\" stroke=\"#c4452c\" stroke-width=\"30\"/><path d=\"M635 185H745V455H635Z\" fill=\"#1b4a6b\"/><circle cx=\"690\" cy=\"320\" r=\"42\" fill=\"#f4ead7\"/><path d=\"M670 300L710 340M710 300L670 340\" stroke=\"#1d5f47\" stroke-width=\"14\"/></g></svg>"
+      },
+      "03": {
+        "version": 2,
+        "date": "2026-12-04",
+        "number": "03",
+        "category": "Environment · water quality",
+        "topic": "climate",
+        "title": "EPA sets updated human-health water criteria for Florida",
+        "composition": "fish-consumption-permit",
+        "signature": "plate:fish-consumption-permit",
+        "seed": 163795127,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A fish-consumption exposure pathway reaches an enforceable water permit\"><title>EPA sets updated human-health water criteria for Florida</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-04-03\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-04-03)\"><path d=\"M45 360Q145 275 245 360T445 360V535H45Z\" fill=\"#1b4a6b\"/><path d=\"M80 435Q160 370 240 435T400 435\" fill=\"none\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M115 330Q165 280 215 330Q165 380 115 330Z\" fill=\"#1d5f47\"/><circle cx=\"135\" cy=\"325\" r=\"7\" fill=\"#2c241d\"/><path d=\"M445 320H535\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M535 105H745V535H535Z\" fill=\"#2c241d\"/><path d=\"M575 175H705M575 255H705M575 335H665M575 415H705\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M615 470H705\" stroke=\"#c4452c\" stroke-width=\"25\"/></g></svg>"
+      },
+      "04": {
+        "version": 2,
+        "date": "2026-12-04",
+        "number": "04",
+        "category": "U.S. policy · housing and education",
+        "topic": "government",
+        "title": "HUD opens Fair Housing Act investigations at 28 universities",
+        "composition": "affinity-housing-access",
+        "signature": "plate:affinity-housing-access",
+        "seed": 1464081287,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"An open campus residence and an exclusion boundary are tested against fair-housing law\"><title>HUD opens Fair Housing Act investigations at 28 universities</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-04-04\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-04-04)\"><path d=\"M55 190L180 105L305 190V515H55Z\" fill=\"#1d5f47\"/><path d=\"M120 515V365H240V515\" fill=\"#f4ead7\"/><path d=\"M180 305V405\" stroke=\"#1b4a6b\" stroke-width=\"25\"/><path d=\"M305 320H410\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M410 100H535V540H410Z\" fill=\"#7a1f33\"/><path d=\"M450 170H495M450 250H495M450 330H495M450 410H495M450 490H495\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M535 320H625\" stroke=\"#c4452c\" stroke-width=\"30\"/><path d=\"M625 175H745V465H625Z\" fill=\"#2c241d\"/><path d=\"M660 245H710M660 325H710M660 405H690\" stroke=\"#f4ead7\" stroke-width=\"18\"/></g></svg>"
+      },
+      "05": {
+        "version": 2,
+        "date": "2026-12-04",
+        "number": "05",
+        "category": "North Carolina · manufacturing",
+        "topic": "infrastructure",
+        "title": "Lotus Bakeries plans a $302 million Mebane expansion",
+        "composition": "mebane-production-expansion",
+        "signature": "plate:mebane-production-expansion",
+        "seed": 3041530052,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A Mebane production line expands into warehousing and distribution capacity\"><title>Lotus Bakeries plans a $302 million Mebane expansion</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-04-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-04-05)\"><path d=\"M55 125H300V525H55Z\" fill=\"#7c5a3e\"/><path d=\"M95 195H260M95 275H260M95 355H260M95 435H220\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M300 320H420\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M420 95H565V545H420Z\" fill=\"#1b4a6b\"/><path d=\"M460 165H525M460 245H525M460 325H525M460 405H525M460 485H505\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M565 320H640\" stroke=\"#c4452c\" stroke-width=\"30\"/><path d=\"M640 210H745V430H640Z\" fill=\"#2c241d\"/><path d=\"M670 250H715M670 320H715M670 390H715\" stroke=\"#f4ead7\" stroke-width=\"17\"/></g></svg>"
+      }
     }
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.FieldBriefArtworkArchive=archive;})(typeof window==='object'?window:{});

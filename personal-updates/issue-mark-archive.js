@@ -3002,5 +3002,45 @@
       "recentWindow": 3
     },
     "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 066: Cybersecurity / pathways\"><title>Field Brief · 066 · Cybersecurity / pathways</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><path d=\"M75 125H205V255H75ZM75 350H205V480H75Z\" fill=\"#221a14\"/><path d=\"M205 190H315V302M205 415H315V302\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"20\"/><circle cx=\"315\" cy=\"302\" r=\"44\" fill=\"#8a2a36\"/><path d=\"M359 302H430\" stroke=\"#8a2a36\" stroke-width=\"24\"/><path d=\"M430 95H530V510H430Z\" fill=\"#221a14\"/><path d=\"M458 155H502M458 230H502M458 305H502M458 380H502M458 455H502\" stroke=\"#f1e6d0\" stroke-width=\"15\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 066 / 2026-12-03</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Cybersecurity / pathways</text></g></svg>"
+  },
+  "fb:2026-12-04": {
+    "key": "fb",
+    "date": "2026-12-04",
+    "no": "067",
+    "identity": "Field Brief",
+    "theme": "change",
+    "framing": "Telecom operators confront faster attacks and slow recovery, federal and state enforcers challenge a nationwide services merger, EPA updates Florida's human-health water criteria, HUD investigates campus affinity housing, and Lotus Bakeries plans a major Mebane expansion. Five separate tests of implementation These stories do not share one policy thesis. They concern attack recovery, merger law, water-quality enforcement, civil-rights investigations and a regional manufacturing investment. What links them operationally is the distance between announcement and outcome: telecom resilience must be measured in recovery, antitrust and housing claims require adjudication, water criteria need permits and monitoring, and Mebane's promised investment and jobs must be verified over time.",
+    "version": 6,
+    "subject": "infrastructure",
+    "composition": "spread-unequal-dialogue-power-junction-staffed-bench",
+    "signature": "issue:spread-unequal-dialogue-power-junction-staffed-bench",
+    "phrase": "Network security / productive capacity",
+    "seed": 2245905291,
+    "geometry": "<g transform=\"translate(65 115) scale(3.15)\"><path d=\"M45 3H57V98H45ZM5 34H97V46H5Z\" fill=\"$ink\"/><circle cx=\"51\" cy=\"40\" r=\"22\" fill=\"$accent\"/><path d=\"M51 56V84H93\" fill=\"none\" stroke=\"$support\" stroke-width=\"10\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M5 57H95V68H5ZM16 68V96M84 68V96\" fill=\"$ink\" stroke=\"$ink\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"22\" r=\"16\" fill=\"$accent\"/><path d=\"M31 54V44Q50 29 69 44V54Z\" fill=\"$support\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "01"
+        ],
+        "score": 23
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 14
+      },
+      {
+        "concept": "enforcement",
+        "storyNumbers": [],
+        "score": 14
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 66,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 067: Network security / productive capacity\"><title>Field Brief · 067 · Network security / productive capacity</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 115) scale(3.15)\"><path d=\"M45 3H57V98H45ZM5 34H97V46H5Z\" fill=\"#221a14\"/><circle cx=\"51\" cy=\"40\" r=\"22\" fill=\"#8a2a36\"/><path d=\"M51 56V84H93\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"10\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M5 57H95V68H5ZM16 68V96M84 68V96\" fill=\"#221a14\" stroke=\"#221a14\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"22\" r=\"16\" fill=\"#8a2a36\"/><path d=\"M31 54V44Q50 29 69 44V54Z\" fill=\"#c5ad88\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 067 / 2026-12-04</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Network security / productive capacity</text></g></svg>"
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.PeriodicalsMarkArchive=archive;})(typeof window==='object'?window:{});
