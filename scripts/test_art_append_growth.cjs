@@ -3,11 +3,24 @@
 const fs=require('node:fs'),path=require('node:path'),os=require('node:os'),cp=require('node:child_process'),assert=require('node:assert/strict'),fx=require('./fixtures/art-originality.cjs');
 const dir=fs.mkdtempSync(path.join(os.tmpdir(),'periodicals-growth-')),before=fx.currentHistory(fx.root),outputs=fx.snap(fx.root);
 try{
- fx.copySite(fx.root,dir);const growth=fx.append(dir);let checks=fx.assertHistory(growth.after,before);
- for(const kind of ['brief','workbook','journal']){assert.equal(Object.keys(growth.after[kind]).length,Object.keys(before[kind]).length+1);checks++;}
+ fx.copySite(fx.root,dir);const first=fx.append(dir);
+ // Rehearse another release across an annual-volume boundary as well.
+ let date=(Number(first.date.slice(0,4))+1)+'-01-01';while(new Date(date+'T12:00:00Z').getUTCDay()!==5)date=fx.addDays(date,1);
+ const growth=fx.append(dir,['fb','cp','sp'],{date});let checks=fx.assertHistory(growth.after,before);
+ checks+=fx.assertHistory(growth.after,first.after);
+ for(const kind of ['brief','workbook','journal']){assert.equal(Object.keys(growth.after[kind]).length,Object.keys(before[kind]).length+2);checks++;}
  // Run the actual permanent suites on the augmented files, not a mocked result.
- const env={...process.env,PERIODICALS_TEST_GIT_ROOT:process.env.PERIODICALS_TEST_GIT_ROOT||fx.root};delete env.SHELF_FIXTURE;
- for(const test of ['test_art_originality.cjs','test_workbook_marks.cjs'])process.stdout.write(cp.execFileSync(process.execPath,['scripts/'+test],{cwd:dir,env,encoding:'utf8',stdio:'pipe'}));
+ const gitRoot=process.env.PERIODICALS_TEST_GIT_ROOT||fx.root;
+ const env={...process.env,PERIODICALS_TEST_GIT_ROOT:gitRoot,GIT_DIR:cp.execFileSync('git',['rev-parse','--absolute-git-dir'],{cwd:gitRoot,encoding:'utf8'}).trim(),GIT_WORK_TREE:dir};delete env.SHELF_FIXTURE;
+ for(const test of ['test_art_originality.cjs','test_workbook_marks.cjs','test_ll_source_evidence.cjs','test_ll_editorial_recovery.cjs','test_methods_directory.cjs'])process.stdout.write(cp.execFileSync(process.execPath,['scripts/'+test],{cwd:dir,env,encoding:'utf8',stdio:'pipe'}));
+ // Missing or stale editorial evidence still fails before artifact writes.
+ const gateCases=[
+  ['weekly-economics-environment/index.html',s=>{const value=fx.data(s,'companion-data');delete value[growth.date];return fx.replaceData(s,'companion-data',value);},/explicit companion-data/],
+  ['weekly-economics-environment/editorial-decisions.json',s=>{const value=JSON.parse(s);delete value.heronReviews[growth.date];return JSON.stringify(value);},/complete the dated editorial decision/],
+  ['weekly-economics-environment/source-evidence.json',s=>{const value=JSON.parse(s),id=Object.keys(value.readings).find(id=>id.startsWith(growth.date));value.readings[id].components[0].sha256='0'.repeat(64);return JSON.stringify(value);},/content changed since source review/],
+  ['weekly-economics-environment/notebook/reviews.json',s=>{const value=JSON.parse(s);delete value.reviews[growth.date];return JSON.stringify(value);},/missing documented review/]
+ ];
+ for(const [file,mutate,error]of gateCases){const original=fx.read(dir,file);try{fx.write(dir,file,mutate(original));const snapshot=fx.snap(dir);assert.throws(()=>fx.prepare(dir),error);assert.deepEqual(fx.snap(dir),snapshot,'rejected editorial evidence writes no publication artifact');checks+=2;}finally{fx.write(dir,file,original);}}
  // The actual permanent test command must still fail on serialized mutations.
  const mutationCases=[
   ['personal-updates/issue-mark-archive.js',s=>{const pins=fx.load(s);pins['cp:2026-10-08'].frozen+='<!-- unauthorized test mutation -->';return 'module.exports='+JSON.stringify(pins);}],

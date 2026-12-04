@@ -95,8 +95,8 @@ function freshPin(key,date,no,h,cover){
  }
  throw Error('Test-only distribution fixtures exhausted; author another test diagram without changing validation thresholds.');
 }
-function append(dir,keys=['fb','cp','sp'],{automatic=false}={}){
- const before=currentHistory(dir),date=nextDate(before),pins=structuredClone(before.covers),out={date,before};
+function append(dir,keys=['fb','cp','sp'],{automatic=false,date:requestedDate}={}){
+ const before=currentHistory(dir),date=requestedDate||nextDate(before),pins=structuredClone(before.covers),out={date,before};
  if(keys.includes('fb')){
   const p='daily-watchlist-5/index.html',doc=read(dir,p),payload=data(doc,'briefing-data'),ed=require('./field-brief-edition.cjs').future(payload.editions.at(-1),date);ed.displayDate=new Date(date+'T12:00:00Z').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric',timeZone:'UTC'});ed.shortDate=new Date(date+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});ed.issueTitle='Unpublished measurement and distribution fixture';ed.deck='Evidence and measurement of observed distributions';payload.editions.push(ed);write(dir,p,replaceData(doc,'briefing-data',payload));
   if(!automatic){const plates=load(read(dir,'daily-watchlist-5/artwork-archive.js')),vectors=require('../../daily-watchlist-5/artwork.js');plates.issues[date]=vectors.edition(ed,plates.issues);writeRegistry(dir,'daily-watchlist-5/artwork-archive.js',plates);pins['fb:'+date]=freshPin('fb',date,payload.editions.length,before);}out.brief=ed;
@@ -113,7 +113,7 @@ function append(dir,keys=['fb','cp','sp'],{automatic=false}={}){
   if(!automatic)pins['sp:'+date]=freshPin('sp',date,no,before);const field=automatic?{...before.studies}:{...before.studies,[date]:freshPin('study',date,no,before,pins['sp:'+date])};let updated=doc.replace('</main>',ed+'\n</main>');updated=replaceData(updated,'field-studies',field);
   const register=data(doc,'field-register'),profiles=register.entries.filter(e=>e.issue===latest[0]).slice(0,3).map((e,i)=>({...e,no:register.entries.length+i+1,issue:date,related:e.related.replace(latest[0],date),fieldNote:true}));
   register.entries.push(...profiles);updated=replaceData(updated,'field-register',register);write(dir,p,updated);
-  const rp='weekly-economics-environment/notebook/reviews.json',reviews=JSON.parse(read(dir,rp));reviews.reviews[date]={reviewedOn:date,readings:[...ed.matchAll(/<article class="entry"[^>]*id="([^"]+)"/g)].map(m=>m[1]),synthesis:ed.match(/<section class="synthesis"[^>]*id="([^"]+)"/)[1],revisited:[],added:[],note:'Unpublished append-only pipeline fixture; not an editorial review or publication.'};write(dir,rp,JSON.stringify(reviews,null,2));out.journal=ed;
+  require('./ll-growth.cjs')({dir,previous:latest[0],date,journal:updated,edition:ed});out.journal=ed;
  }
  writeRegistry(dir,'personal-updates/issue-mark-archive.js',pins);prepare(dir);out.after=currentHistory(dir);assertHistory(out.after,before);const first=snap(dir);prepare(dir);assert.deepEqual(snap(dir),first,'append retry is byte-idempotent');return out;
 }

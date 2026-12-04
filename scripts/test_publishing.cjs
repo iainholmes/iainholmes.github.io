@@ -31,5 +31,15 @@ const folio=read('weekly-economics-environment/reading-folio.css');
 assert.match(read('weekly-economics-environment/refinement.css'),/--headline:'LM Roman Dunhill'/);
 assert.match(folio,/\.reading-title>h2\{[^}]*font-family:var\(--headline\)/,'reading folio preserves the journal headline font');
 // Preparation is reproducible; never silently changes pinned illustration bytes.
-const paths=['personal-updates/issue-mark-archive.js','personal-updates/index.html','weekly-economics-environment/index.html','daily-watchlist-5/artwork-archive.js','daily-watchlist-5/index.html'],snap=paths.map(read);try{cp.execFileSync(process.execPath,['scripts/prepare_periodicals.cjs'],{cwd:root});assert.deepEqual(paths.map(read),snap);}finally{paths.forEach((p,i)=>fs.writeFileSync(root+'/'+p,snap[i]));}
+const fixture=require('./fixtures/art-originality.cjs'),path=require('node:path'),os=require('node:os');
+const temp=fs.mkdtempSync(path.join(os.tmpdir(),'publishing-integrity-'));
+try{
+ fixture.copySite(root,temp);
+ // Include every preparation output. The real checkout must stay read-only,
+ // including generated L&L metadata, even when an assertion fails.
+ const paths=[...new Set([...fixture.outputPaths,'daily-econ-challenge/index.html','weekly-economics-environment/reading-feature-inventory.json','weekly-economics-environment/reading-field-guide/index.html'])];
+ const snapshot=()=>paths.map(p=>fs.readFileSync(path.join(temp,p),'utf8'));
+ const before=snapshot();fixture.prepare(temp);assert.deepEqual(snapshot(),before,'every prepared artifact is current and byte-idempotent');
+ fixture.prepare(temp);assert.deepEqual(snapshot(),before,'repeat preparation changes no artifact');
+}finally{fs.rmSync(temp,{recursive:true,force:true});}
 console.log('Publication integrity, eight question contracts, preserved archive bytes, seven-edition history, repeat penalty/override, diversity defaults, immutable marks, distinct repeated-subject layouts, original Field Study, sequential/deterministic new studies, title hierarchy and idempotent preparation passed.');

@@ -38,13 +38,15 @@ eq(JSON.stringify(archive),original,'selection never mutates published registry'
 const dir=fs.mkdtempSync(path.join(os.tmpdir(),'fb-editorial-exhaustion-'));
 try{
  for(const folder of ['scripts','personal-updates','daily-watchlist-5','daily-econ-challenge','weekly-economics-environment'])fs.cpSync(folder,path.join(dir,folder),{recursive:true});
- const copy=structuredClone(data);copy.editions.push(require('./fixtures/field-brief-edition.cjs').future(nov2,'9997-03-01'));
+ // The inspected November 18 example satisfies current story-art relevance;
+ // this test targets cover exhaustion after that independent gate passes.
+ const copy=structuredClone(data);copy.editions.push(require('./fixtures/field-brief-edition.cjs').future(data.editions.find(e=>e.date==='2026-11-18'),'9997-03-01'));
  fs.writeFileSync(path.join(dir,'daily-watchlist-5/index.html'),html.replace(/(id="briefing-data">)[\s\S]*?(<\/script>)/,(_,a,b)=>a+JSON.stringify(copy)+b));
  fs.appendFileSync(path.join(dir,'daily-watchlist-5/artwork.js'),'\nmodule.exports.issueModel=()=>{throw Error("No original content-supported Field Brief cover: simulated exhaustion");};\n');
  const outputs=['daily-watchlist-5/index.html','daily-watchlist-5/artwork-archive.js','personal-updates/issue-mark-archive.js','personal-updates/index.html','weekly-economics-environment/index.html','weekly-economics-environment/field-register-history.json'];
  const before=outputs.map(p=>fs.readFileSync(path.join(dir,p),'utf8'));
  const run=cp.spawnSync(process.execPath,['scripts/prepare_periodicals.cjs'],{cwd:dir,encoding:'utf8'});
- check(run.status!==0&&run.stderr.includes('simulated exhaustion'),'failure is explicit and diagnosable');
+ check(run.status!==0&&run.stderr.includes('simulated exhaustion'),'failure is explicit and diagnosable: '+run.stderr);
  eq(outputs.map(p=>fs.readFileSync(path.join(dir,p),'utf8')),before,'editorial draft and all pins/hub remain intact; no partial writes');
 }finally{fs.rmSync(dir,{recursive:true,force:true});}
 console.log(count+' Field Brief editorial-cover checks passed.');
