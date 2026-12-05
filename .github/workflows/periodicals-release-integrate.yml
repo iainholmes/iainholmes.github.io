@@ -1,0 +1,39 @@
+name: Periodicals — guarded release coordinator
+on:
+  workflow_run:
+    workflows: ['Periodicals publication candidate', 'Workbook release guard', 'Loblolly & Logit rendered layout']
+    types: [completed]
+  schedule:
+    - cron: '23 * * * *'
+  push:
+    branches: [master]
+    paths: ['scripts/periodicals-release-coordinator.cjs', '.github/workflows/periodicals-release-integrate.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+  pull-requests: read
+  pages: write
+concurrency:
+  group: periodicals-guarded-integration
+  cancel-in-progress: false
+jobs:
+  integrate:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test release authorization and archive guards
+        run: node scripts/test_periodicals_release_coordinator.cjs
+      - name: Integrate only explicitly authorized, exact-head green candidates
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/periodicals-release-coordinator.cjs

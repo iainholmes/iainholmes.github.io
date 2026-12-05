@@ -1,0 +1,53 @@
+name: Periodicals publication candidate
+on:
+  pull_request:
+    branches: [master]
+    types: [opened, synchronize, reopened, ready_for_review, edited]
+    paths:
+      - 'daily-watchlist-5/**'
+      - 'daily-econ-challenge/**'
+      - 'weekly-economics-environment/**'
+      - 'personal-updates/**'
+      - 'scripts/periodicals-release-coordinator.cjs'
+      - 'scripts/test_periodicals_release_coordinator.cjs'
+      - '.github/workflows/periodicals-release-*.yml'
+permissions:
+  contents: read
+jobs:
+  release-candidate:
+    if: github.event.pull_request.head.repo.full_name == github.repository && (!startsWith(github.head_ref, 'review/periodicals-') || !github.event.pull_request.draft)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test deterministic release guards
+        run: node scripts/test_periodicals_release_coordinator.cjs
+      - name: Verify exact-head candidate scope and history
+        if: startsWith(github.head_ref, 'review/periodicals-')
+        run: node scripts/periodicals-release-coordinator.cjs --candidate
+      - name: Verify all current publication and growth contracts
+        run: node scripts/check_periodicals_release.cjs all
+      - name: Install pinned WebKit browser for Field Brief and Workbook
+        if: "!startsWith(github.head_ref, 'review/periodicals-loblolly-')"
+        run: |
+          npm install --prefix "$RUNNER_TEMP/periodicals-browser" --no-save --ignore-scripts --package-lock=false playwright@1.57.0
+          "$RUNNER_TEMP/periodicals-browser/node_modules/.bin/playwright" install --with-deps webkit
+      - name: Field Brief and hub browser audit
+        if: "!startsWith(github.head_ref, 'review/periodicals-loblolly-') && !startsWith(github.head_ref, 'review/periodicals-workbook-')"
+        env:
+          CODEX_PRIMARY_RUNTIME_NODE_MODULES: ${{ runner.temp }}/periodicals-browser/node_modules
+          WB_QA_DIR: ${{ runner.temp }}/field-brief-qa
+        run: node scripts/test_daily_browser.cjs
+      - name: Workbook browser audit
+        if: "!startsWith(github.head_ref, 'review/periodicals-loblolly-') && !startsWith(github.head_ref, 'review/periodicals-field-brief-')"
+        env:
+          CODEX_PRIMARY_RUNTIME_NODE_MODULES: ${{ runner.temp }}/periodicals-browser/node_modules
+          WB_QA_DIR: ${{ runner.temp }}/workbook-qa
+        run: node scripts/test_workbook_browser.cjs
