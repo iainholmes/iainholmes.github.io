@@ -9601,7 +9601,7 @@
       "features": [
         {
           "type": "incidence-ledger",
-          "title": "Four margins of household adjustment",
+          "title": "Three channels of household adjustment",
           "status": "Matched difference-in-differences and IV evidence",
           "rows": [
             [
@@ -9609,16 +9609,12 @@
               "A doubling of price reduces use by 18.4% on average; high-income demand is more elastic."
             ],
             [
-              "Labor earnings",
-              "Average earnings rise 1.4%, with limited response among the lowest-income households."
+              "Income and liquidity",
+              "Average earnings rise 1.4%, but the lowest-income households show limited earnings response."
             ],
             [
-              "Financial distress",
-              "Default probability rises 0.4 percentage point on average."
-            ],
-            [
-              "Other consumption and saving",
-              "Residual consumption falls 4.5% on average, with larger burdens among constrained groups."
+              "Residual consumption and distress",
+              "Residual consumption falls 4.5% and default probability rises 0.4 percentage point on average, with larger burdens among constrained groups."
             ]
           ],
           "note": "Average effects conceal substantial heterogeneity in feasible responses.",
@@ -9626,7 +9622,7 @@
             "https://www.aeaweb.org/articles?id=10.1257/aeri.20250664",
             "https://ceepr.mit.edu/wp-content/uploads/2025/04/MIT-CEEPR-WP-2025-08.pdf"
           ],
-          "rationale": "Four margins of household adjustment",
+          "rationale": "Three channels distinguish demand response, earnings capacity and the residual burden on household balance sheets.",
           "assessment": {
             "analyticalRelevance": "Clarifies a source-specific analytical margin rather than repeating the headline.",
             "evidentiarySupport": "Matched difference-in-differences and IV evidence",
