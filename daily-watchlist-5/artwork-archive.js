@@ -3952,6 +3952,68 @@
         "seed": 3041530052,
         "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A Mebane production line expands into warehousing and distribution capacity\"><title>Lotus Bakeries plans a $302 million Mebane expansion</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-04-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-04-05)\"><path d=\"M55 125H300V525H55Z\" fill=\"#7c5a3e\"/><path d=\"M95 195H260M95 275H260M95 355H260M95 435H220\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M300 320H420\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M420 95H565V545H420Z\" fill=\"#1b4a6b\"/><path d=\"M460 165H525M460 245H525M460 325H525M460 405H525M460 485H505\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M565 320H640\" stroke=\"#c4452c\" stroke-width=\"30\"/><path d=\"M640 210H745V430H640Z\" fill=\"#2c241d\"/><path d=\"M670 250H715M670 320H715M670 390H715\" stroke=\"#f4ead7\" stroke-width=\"17\"/></g></svg>"
       }
+    },
+    "2026-12-05": {
+      "01": {
+        "version": 2,
+        "date": "2026-12-05",
+        "number": "01",
+        "category": "Technology · semiconductors",
+        "topic": "infrastructure",
+        "title": "TSMC starts construction on a fifth advanced-chip fab in Arizona",
+        "composition": "advanced-node-packaging",
+        "signature": "plate:advanced-node-packaging",
+        "seed": 1955724081,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Advanced-node wafers move from fabrication into on-site packaging\"><title>TSMC starts construction on a fifth advanced-chip fab in Arizona</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-05-01\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-05-01)\"><circle cx=\"205\" cy=\"285\" r=\"155\" fill=\"#1b4a6b\"/><path d=\"M95 210H315M65 285H345M95 360H315M130 165V405M205 135V435M280 165V405\" stroke=\"#f4ead7\" stroke-width=\"11\"/><path d=\"M360 285H470\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M470 105H735V465H470Z\" fill=\"#2c241d\"/><path d=\"M515 160H690M515 225H690M515 290H650M515 355H690M515 420H640\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M590 465V545H735\" fill=\"none\" stroke=\"#c4452c\" stroke-width=\"28\"/><path d=\"M665 510L735 545L665 580\" fill=\"#7a1f33\"/></g></svg>"
+      },
+      "02": {
+        "version": 2,
+        "date": "2026-12-05",
+        "number": "02",
+        "category": "Economy · labor",
+        "topic": "labor",
+        "title": "U.S. payrolls were essentially flat in November",
+        "composition": "payroll-revision-ledger",
+        "signature": "plate:payroll-revision-ledger",
+        "seed": 901529751,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A nearly flat payroll line is redrawn after two downward revisions\"><title>U.S. payrolls were essentially flat in November</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-05-02\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-05-02)\"><path d=\"M65 105H405V535H65Z\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"19\"/><path d=\"M105 175H365M105 245H365M105 315H325\" stroke=\"#1b4a6b\" stroke-width=\"18\"/><path d=\"M105 445L180 385L255 420L330 300\" fill=\"none\" stroke=\"#7c5a3e\" stroke-width=\"20\"/><path d=\"M105 470L180 455L255 460L330 450\" fill=\"none\" stroke=\"#7a1f33\" stroke-width=\"25\"/><circle cx=\"330\" cy=\"450\" r=\"29\" fill=\"#c98a12\"/><path d=\"M405 320H515\" stroke=\"#c4452c\" stroke-width=\"31\"/><path d=\"M515 125H735V515H515Z\" fill=\"#2c241d\"/><path d=\"M555 195H695M555 275H695M555 355H655\" stroke=\"#f4ead7\" stroke-width=\"19\"/><path d=\"M585 430H665\" stroke=\"#1d5f47\" stroke-width=\"26\"/></g></svg>"
+      },
+      "03": {
+        "version": 2,
+        "date": "2026-12-05",
+        "number": "03",
+        "category": "Environment · energy policy",
+        "topic": "energy",
+        "title": "Interior creates a Defense Production Act priority system for energy",
+        "composition": "interior-allocation-gate",
+        "signature": "plate:interior-allocation-gate",
+        "seed": 424410028,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A scarcity finding opens a priority gate for energy materials and services\"><title>Interior creates a Defense Production Act priority system for energy</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-05-03\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-05-03)\"><path d=\"M55 115H310V515H55Z\" fill=\"#7c5a3e\"/><path d=\"M95 185H270M95 265H270M95 345H230M95 425H270\" stroke=\"#f4ead7\" stroke-width=\"19\"/><path d=\"M310 315H420\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M420 85H555V545H420Z\" fill=\"#2c241d\"/><path d=\"M465 155H510M465 235H510M465 315H510M465 395H510M465 475H510\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M555 315H640\" stroke=\"#c4452c\" stroke-width=\"30\"/><path d=\"M640 180H745V450H640Z\" fill=\"#1b4a6b\"/><path d=\"M670 240H715M670 315H715M670 390H715\" stroke=\"#f4ead7\" stroke-width=\"18\"/><circle cx=\"365\" cy=\"315\" r=\"28\" fill=\"#1d5f47\"/></g></svg>"
+      },
+      "04": {
+        "version": 2,
+        "date": "2026-12-05",
+        "number": "04",
+        "category": "U.S. policy · financial regulation",
+        "topic": "finance",
+        "title": "Bank regulators revise the CAMELS supervisory rating system",
+        "composition": "bank-rating-materiality-gate",
+        "signature": "plate:bank-rating-materiality-gate",
+        "seed": 2358606629,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A bank-risk record passes through a forward-looking materiality gate\"><title>Bank regulators revise the CAMELS supervisory rating system</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-05-04\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-05-04)\"><path d=\"M55 100H330V540H55Z\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"20\"/><path d=\"M95 170H290M95 245H290M95 320H240M95 395H290\" stroke=\"#1b4a6b\" stroke-width=\"18\"/><path d=\"M130 480L175 430L220 465L285 380\" fill=\"none\" stroke=\"#7a1f33\" stroke-width=\"20\"/><path d=\"M330 320H445\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M445 85H570V555H445Z\" fill=\"#2c241d\"/><path d=\"M485 155H530M485 235H530M485 315H530M485 395H530M485 475H530\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M570 320H650\" stroke=\"#c4452c\" stroke-width=\"30\"/><path d=\"M650 175H745V465H650Z\" fill=\"#1d5f47\"/><path d=\"M678 240H720M678 320H720M678 400H720\" stroke=\"#f4ead7\" stroke-width=\"17\"/></g></svg>"
+      },
+      "05": {
+        "version": 2,
+        "date": "2026-12-05",
+        "number": "05",
+        "category": "North Carolina · public safety",
+        "topic": "government",
+        "title": "Durham launches a targeted gun-violence reduction initiative",
+        "composition": "durham-violence-team",
+        "signature": "plate:durham-violence-team",
+        "seed": 849080510,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Durham investigation, analysis and operations units converge on repeated violence\"><title>Durham launches a targeted gun-violence reduction initiative</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-05-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-05-05)\"><path d=\"M55 100H235V225H55ZM55 265H235V390H55ZM55 430H235V555H55Z\" fill=\"#1b4a6b\"/><path d=\"M90 160H200M90 325H200M90 490H200\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M235 160L395 285M235 325H395M235 490L395 355\" fill=\"none\" stroke=\"#c98a12\" stroke-width=\"27\"/><circle cx=\"445\" cy=\"320\" r=\"79\" fill=\"#7a1f33\"/><path d=\"M412 320L438 346L485 292\" fill=\"none\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M524 320H610\" stroke=\"#c4452c\" stroke-width=\"30\"/><path d=\"M610 135H745V505H610Z\" fill=\"#2c241d\"/><path d=\"M647 205H710M647 285H710M647 365H710M647 445H690\" stroke=\"#f4ead7\" stroke-width=\"18\"/></g></svg>"
+      }
     }
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.FieldBriefArtworkArchive=archive;})(typeof window==='object'?window:{});

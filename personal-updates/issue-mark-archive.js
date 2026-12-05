@@ -3077,5 +3077,53 @@
     "framing": "Editor's synthesis Institutions decide what counts as adjustment A carbon credit, a forward contract, an expiring electricity tariff, a tree canopy and a farming system all convert an underlying physical condition into an economic claim. The conversion rule matters. One credited offset may displace a capped ton or supplement a priced response. A fixed forward may hedge price while leaving quantity risk. A household may face the same tariff increase with very different room to conserve, earn or borrow. Biological capacity adds a slower register. Toronto’s ash-tree loss exposes a stock of urban services that property markets bundled before researchers separated cooling from other amenities. Across a much longer history, replenishing soil nitrogen governed how much surplus a landscape could sustain. In both cases, the measurable flow depends on the renewal and coordination of a stock. The common empirical discipline is to state the unit, the counterfactual and the institution that links them. Prices and credits are signals, not self-executing welfare measures. Their incidence depends on the contracts, constraints and ecological processes beneath them.",
     "geometry": "<path d=\"M80 250Q170 110 300 165Q430 110 520 250Q455 225 405 280Q350 225 300 275Q250 225 195 280Q145 225 80 250Z\" fill=\"$support\" stroke=\"$ink\" stroke-width=\"10\"/><path d=\"M272 255H328V430H272Z\" fill=\"$ink\"/><path d=\"M70 440Q180 400 300 438T530 420M70 472Q180 432 300 470T530 452M70 504Q180 464 300 502T530 484\" fill=\"none\" stroke=\"$ink\" stroke-width=\"7\" opacity=\".55\"/><path d=\"M300 430L180 500M300 430L420 500M300 350H155M300 350H445\" fill=\"none\" stroke=\"$accent\" stroke-width=\"14\"/><path d=\"M135 320H205V380H135ZM395 320H465V380H395Z\" fill=\"$paper\" stroke=\"$ink\" stroke-width=\"8\"/><circle cx=\"300\" cy=\"350\" r=\"24\" fill=\"$support\" stroke=\"$ink\" stroke-width=\"7\"/>",
     "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Loblolly &amp; Logit, issue 011: Contracts, canopies &amp; claims\"><title>Loblolly &amp; Logit · 011 · Contracts, canopies &amp; claims</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f3f0e6\"/><g><g fill=\"none\" stroke=\"#1f4a3b\" opacity=\".16\"><path d=\"M-20 460Q150 290 300 440T620 410M-20 480Q150 310 300 460T620 430M-20 500Q150 330 300 480T620 450M-20 520Q150 350 300 500T620 470\"/></g><path d=\"M80 250Q170 110 300 165Q430 110 520 250Q455 225 405 280Q350 225 300 275Q250 225 195 280Q145 225 80 250Z\" fill=\"#e3b456\" stroke=\"#1f4a3b\" stroke-width=\"10\"/><path d=\"M272 255H328V430H272Z\" fill=\"#1f4a3b\"/><path d=\"M70 440Q180 400 300 438T530 420M70 472Q180 432 300 470T530 452M70 504Q180 464 300 502T530 484\" fill=\"none\" stroke=\"#1f4a3b\" stroke-width=\"7\" opacity=\".55\"/><path d=\"M300 430L180 500M300 430L420 500M300 350H155M300 350H445\" fill=\"none\" stroke=\"#b4532e\" stroke-width=\"14\"/><path d=\"M135 320H205V380H135ZM395 320H465V380H395Z\" fill=\"#f3f0e6\" stroke=\"#1f4a3b\" stroke-width=\"8\"/><circle cx=\"300\" cy=\"350\" r=\"24\" fill=\"#e3b456\" stroke=\"#1f4a3b\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#1f4a3b\" stroke-width=\"2\"/><g fill=\"#1f4a3b\"><text x=\"42\" y=\"634\" font-family=\"Ectros,Georgia,serif\" font-size=\"43\">Loblolly &amp; Logit</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 011 / 2026-12-04</text><text x=\"42\" y=\"740\" font-family=\"Ectros,Georgia,serif\" font-size=\"26\">Contracts, canopies &amp; claims</text></g></svg>"
+  },
+  "fb:2026-12-05": {
+    "key": "fb",
+    "date": "2026-12-05",
+    "no": "068",
+    "identity": "Field Brief",
+    "theme": "change",
+    "framing": "TSMC starts a fifth Arizona fab, U.S. payroll growth stalls, Interior activates an energy-priority system, bank regulators revise CAMELS, and Durham begins a targeted gun-violence initiative. Five developments with separate tests of delivery These stories do not form a single policy narrative. They concern semiconductor capacity, labor-market momentum, emergency energy authority, bank supervision and a local violence-reduction program. Each has a distinct evidence test: Arizona needs qualified production, the jobs estimate needs subsequent data, priority orders need transparent findings, CAMELS needs consistent examination practice, and Durham needs published outcomes and safeguards.",
+    "version": 6,
+    "subject": "infrastructure",
+    "composition": "spread-facing-measures-fabrication-disc-hiring-cohorts",
+    "signature": "issue:spread-facing-measures-fabrication-disc-hiring-cohorts",
+    "phrase": "Semiconductors / contrasting scales",
+    "seed": 10882490,
+    "geometry": "<g transform=\"translate(60 175) scale(2.4)\"><circle cx=\"50\" cy=\"50\" r=\"44\" fill=\"$accent\"/><path d=\"M24 16V84M50 6V94M76 16V84M14 27H86M6 52H94M16 77H84\" stroke=\"$paper\" stroke-width=\"5\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M3 94V8H24V94M40 94V38H61V94M77 94V68H98V94\" fill=\"$accent\"/><path d=\"M2 98H99\" stroke=\"$ink\" stroke-width=\"6\"/></g><path d=\"M315 100V500\" stroke=\"$support\" stroke-width=\"5\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "01",
+          "03"
+        ],
+        "score": 26
+      },
+      {
+        "concept": "labor",
+        "storyNumbers": [
+          "02"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 67,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 068: Semiconductors / contrasting scales\"><title>Field Brief · 068 · Semiconductors / contrasting scales</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(60 175) scale(2.4)\"><circle cx=\"50\" cy=\"50\" r=\"44\" fill=\"#8a2a36\"/><path d=\"M24 16V84M50 6V94M76 16V84M14 27H86M6 52H94M16 77H84\" stroke=\"#f1e6d0\" stroke-width=\"5\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M3 94V8H24V94M40 94V38H61V94M77 94V68H98V94\" fill=\"#8a2a36\"/><path d=\"M2 98H99\" stroke=\"#221a14\" stroke-width=\"6\"/></g><path d=\"M315 100V500\" stroke=\"#c5ad88\" stroke-width=\"5\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 068 / 2026-12-05</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Semiconductors / contrasting scales</text></g></svg>"
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.PeriodicalsMarkArchive=archive;})(typeof window==='object'?window:{});
