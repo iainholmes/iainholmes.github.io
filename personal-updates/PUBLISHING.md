@@ -13,6 +13,8 @@ Canonical repository: `iainholmes/iainholmes.github.io`; branch: `master`. The G
 
 ## Read-only release preflight and recovery
 
+The existing publisher tasks retain the primary deadlines (Field Brief daily 8 AM, Workbook Friday 8 AM, L&L Friday 3 PM Eastern) and have exactly one bounded same-task recovery wake (respectively daily 10 AM, Friday noon, Friday 8 PM Eastern). A retry is never a second edition: first check whether the due release is already canonical and live or another authoring run remains active; exit without duplicate research, artwork or backup writes if so. Otherwise resume the verified checkpoint, subject to all existing release gates. The independent GitHub watchdog retains its 8:47 AM daily and 3:47 PM Friday checks and additionally rechecks at 10:47 AM daily, 12:47 PM Friday and 8:47 PM Friday. These post-retry checks reopen/close the same deduplicated incident as appropriate; they do not author, approve, merge or publish content. All times are America/New_York; primary deadlines, archive identities and publisher identities are unchanged. A retry cannot create capacity when the underlying service is unavailable.
+
 ### Interruption-resistant release checkpoints (all three publications)
 
 The completed editorial edition must survive termination of the authoring executor. Checkpoint early, before lengthy regression, hosted browser auditing, deployment polling, optional screenshots, chat formatting or backup synchronization. A checkpoint is not publication or permission to bypass a gate.
