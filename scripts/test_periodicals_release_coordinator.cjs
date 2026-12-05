@@ -18,4 +18,29 @@ const read=(side,p)=>p===c.file?html(side==='base'?['2026-11-27']:['2026-11-27',
 assert(x.scope(c,paths,read));assert.throws(()=>x.scope(c,[...paths,'rupert/index.html'],read),/Unauthorized|unauthorized/);
 assert.throws(()=>x.scope(c,paths,(side,p)=>side==='head'&&p===c.file?html(['2026-12-04']):read(side,p)),/historical record changed/);
 assert.throws(()=>x.scope(c,paths,(side,p)=>side==='head'&&p===paths[2]?artwork({...next,'cp:2026-11-27':{...old['cp:2026-11-27'],frozen:'changed'}}):read(side,p)),/historical record changed/);
-console.log('Guarded release coordinator: exact handoff, owner, schedule, head-specific CI, append-only archive and path-scope checks passed.');
+// Rehearse the real, already-published December 4 releases without moving refs.
+const cp=require('node:child_process');
+const cases=[
+ ['field-brief','4d3942896a0aaafb4f54c0d3b2b81b82251744d4','c9fa08b8d41763802cdd12969a3325c09f7d2552'],
+ ['workbook','c9fa08b8d41763802cdd12969a3325c09f7d2552','09674185664dcaf149485d3d71b9eff8a085aaa9'],
+ ['loblolly','297179274bf478ddc82e6c07246820c2af6ccb05','c4983060c5af7c3d193fa945d8f82c9743f158fa']
+];
+const git=(...args)=>cp.execFileSync('git',args,{encoding:'utf8',maxBuffer:32e6});
+for(const [publication,b,h] of cases){
+ const info=x.branchInfo('review/periodicals-'+publication+'-2026-12-04');
+ const paths=git('diff','--name-only',b,h).trim().split('\n');
+ assert(x.scope(info,paths,(side,p)=>git('show',(side==='base'?b:h)+':'+p)),publication+' real historical append');
+}
+(async()=>{
+ let calls=[],reads=0;
+ const call=async(method,resource)=>{calls.push(method+' '+resource);if(method==='POST')return {status:'queued'};return ++reads===1?{commit:base,status:'built'}:{commit:head,status:'built',url:'mock-build'};};
+ const result=await x.deploy(head,paths,{call,getMaster:async()=>head,verify:async()=>true,pause:async()=>{}});
+ assert.equal(result.state,'verified-live');assert.equal(calls.filter(v=>v==='POST /pages/builds').length,1);
+ calls=[];reads=0;
+ await assert.rejects(x.deploy(head,paths,{call,getMaster:async()=>base,verify:async()=>true,pause:async()=>{}}),/Master advanced/);
+ assert.equal(calls.filter(v=>v.startsWith('POST')).length,0);
+ let retried=0;const existing=async()=>({commit:head,status:'built',url:'mock-build'});
+ await assert.rejects(x.deploy(head,paths,{call:existing,getMaster:async()=>head,verify:async()=>{retried++;return false;},pause:async()=>{}}),/not verified/);
+ assert.equal(retried,12);
+ console.log('Guarded coordinator: exact handoff, owner, date/cadence, exact-head CI, append-only archives, all three real December 4 release rehearsals and Pages request/retry/fail-closed simulations passed.');
+})().catch(e=>{console.error(e);process.exitCode=1;});

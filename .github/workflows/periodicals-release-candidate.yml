@@ -10,6 +10,8 @@ on:
       - 'personal-updates/**'
       - 'scripts/periodicals-release-coordinator.cjs'
       - 'scripts/test_periodicals_release_coordinator.cjs'
+      - 'scripts/test_daily_browser.cjs'
+      - 'scripts/test_workbook_browser.cjs'
       - '.github/workflows/periodicals-release-*.yml'
 permissions:
   contents: read

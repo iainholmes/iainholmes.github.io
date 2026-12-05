@@ -3,7 +3,10 @@
 // permissions. An explicit exact-head editorial handoff and green hosted checks
 // are both mandatory; draft or stale candidates are never published.
 const fs=require('node:fs'),cp=require('node:child_process'),assert=require('node:assert/strict');
-const {eastern}=require('./periodicals-publication-watchdog.cjs');
+function eastern(now){
+ const x=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date(now)).filter(z=>z.type!=='literal').map(z=>[z.type,z.value]));
+ return {date:x.year+'-'+x.month+'-'+x.day,minute:+x.hour*60+(+x.minute)};
+}
 const repo='iainholmes/iainholmes.github.io',hub='personal-updates/index.html',marks='personal-updates/issue-mark-archive.js';
 const config={
  'field-brief':{key:'fb',file:'daily-watchlist-5/index.html',registry:'briefing-data',hour:8,files:['daily-watchlist-5/artwork.js','daily-watchlist-5/artwork-archive.js','personal-updates/issue-marks.js']},
@@ -104,27 +107,27 @@ async function publishedBytes(head,paths){
  for(const p of paths){
   const url='https://iainholmes.github.io/'+p+'?release_verify='+head;
   const res=await fetch(url,{headers:{'Cache-Control':'no-cache'},signal:AbortSignal.timeout(25000)});
-  if(!res.ok||await res.text()!==readAt(head,p))return false;
+  if(!res.ok||!Buffer.from(await res.arrayBuffer()).equals(cp.execFileSync('git',['show',head+':'+p],{maxBuffer:32e6})))return false;
  }
  return true;
 }
-async function deploy(head,paths,{request=true}={}){
+async function deploy(head,paths,{request=true,call=api,getMaster=master,verify=publishedBytes,pause=ms=>new Promise(resolve=>setTimeout(resolve,ms))}={}){
  // GITHUB_TOKEN ref updates do not trigger branch-based Pages automatically.
  // Explicitly request the build, then independently verify exact live bytes.
- let latest=await api('GET','/pages/builds/latest');
+ let latest=await call('GET','/pages/builds/latest');
  if(request&&(latest.commit!==head||latest.status==='errored')){
-  if(await master()!==head)throw Error('Master advanced before Pages build request; never deploy a stale revision');
-  await api('POST','/pages/builds');
+  if(await getMaster()!==head)throw Error('Master advanced before Pages build request; never deploy a stale revision');
+  await call('POST','/pages/builds');
  }
  for(let i=0;i<12;i++){
-  if(await master()!==head)throw Error('Master advanced during deployment; independent watchdog must verify current canonical release');
-  latest=await api('GET','/pages/builds/latest');
-  if(latest.commit===head&&latest.status==='built'&&await publishedBytes(head,paths)){
-   assert.equal(await master(),head,'Master advanced during public byte verification');
+  if(await getMaster()!==head)throw Error('Master advanced during deployment; independent watchdog must verify current canonical release');
+  latest=await call('GET','/pages/builds/latest');
+  if(latest.commit===head&&latest.status==='built'&&await verify(head,paths)){
+   assert.equal(await getMaster(),head,'Master advanced during public byte verification');
    return {state:'verified-live',head,paths,build:latest.url,backup:'separate publisher operation'};
   }
   if(latest.commit===head&&latest.status==='errored')throw Error('Pages build failed for '+head);
-  if(i<11)await new Promise(resolve=>setTimeout(resolve,15000));
+  if(i<11)await pause(15000);
  }
  throw Error('Pages deployment not verified; checkpoint is integrated, retry deployment only');
 }
@@ -154,11 +157,15 @@ async function coordinate(){
  const closed=await api('GET','/pulls?state=closed&base=master&sort=updated&direction=desc&per_page=30');
  const previous=closed.find(p=>p.merged_at&&p.head?.sha===current&&handoff({...p,state:'open'}));
  if(previous){
-  const c=handoff({...previous,state:'open'});const latest=await api('GET','/pages/builds/latest');
-  if(latest.commit!==current||latest.status!=='built'){
-   fetchHead('refs/heads/master');
-   console.log(JSON.stringify(await deploy(current,diff(c.base,c.head))));
-  }else console.log(JSON.stringify({state:'already-built',head:current}));
+  const c=handoff({...previous,state:'open'});
+  fetchHead('refs/heads/master');
+  console.log(JSON.stringify(await deploy(current,diff(c.base,c.head))));
+ }else if(process.env.GITHUB_EVENT_NAME==='push'){
+  // One infrastructure-installation smoke test: request a build of the already
+  // canonical site, never move a ref or generate an edition.
+  fetchHead('refs/heads/master');assert.equal(await master(),current,'Master advanced before smoke test');
+  await api('POST','/pages/builds');
+  console.log(JSON.stringify(await deploy(current,[config['field-brief'].file,config.workbook.file,config.loblolly.file,hub,marks,'daily-watchlist-5/artwork-archive.js','weekly-economics-environment/notebook/index.html'],{request:false})));
  }else console.log(JSON.stringify({state:'no-approved-current-base-candidate',master:current}));
 }
 if(require.main===module){
@@ -170,4 +177,4 @@ if(require.main===module){
   inspectGit(c);console.log('Exact-head append and scope verified',c.publication,c.date);
  }else coordinate().catch(e=>{console.error(e.message);process.exitCode=1});
 }
-module.exports={branchInfo,handoff,due,artwork,editions,scope,required,green,config};
+module.exports={branchInfo,handoff,due,artwork,editions,scope,required,green,config,deploy};

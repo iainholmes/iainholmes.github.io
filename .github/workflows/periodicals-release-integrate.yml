@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   integrate:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'pull_request' && startsWith(github.event.workflow_run.head_branch, 'review/periodicals-'))
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:

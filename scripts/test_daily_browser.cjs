@@ -45,7 +45,7 @@ async function selected(p,date){await navigate(p,'/weekly-economics-environment/
   await navigate(p,'/personal-updates/');check((await p.locator('.note-head').first().textContent()).includes('daily'),'hub daily label');await overflow(p,'hub');await shot(p,'hub-'+viewport.width);
   await selected(p,'2026-10-09');check(await p.locator('.edition:not([hidden]) .hero').isVisible(),'L&L hero');await overflow(p,'L&L');await shot(p,'ll-'+viewport.width);
   await p.locator('#glance-mode').click();check(await p.locator('body').evaluate(e=>e.classList.contains('glance')),'At a glance');await p.locator('#full-mode').click();
-  await p.locator('#open-archive').click();check(await p.locator('#archive-dialog').isVisible(),'L&L archive');await p.locator('#close-archive').click();
+  await p.locator('#open-archive').click();await p.locator('#ll-reading-index[open]').waitFor({state:'visible'});check(await p.locator('#ll-reading-index').evaluate(el=>el.open),'L&L Reading Index opens');await p.locator('.ll-index-close').click();check(!await p.locator('#ll-reading-index').evaluate(el=>el.open),'L&L Reading Index closes');
   await p.locator('.dn button[data-mode="night"]').click();await shot(p,'ll-night-'+viewport.width);await p.locator('.dn button[data-mode="day"]').click();
   await navigate(p,'/daily-econ-challenge/#2026-10-09/q1');equal(await p.locator('.q-num').textContent(),'Q1');await p.locator('[data-go="7"]').click();equal(await p.locator('.q-num').textContent(),'Q8');await overflow(p,'Workbook');await shot(p,'wb-'+viewport.width);
   await p.locator('.ledger-head').click();check(await p.locator('[data-act="start-fresh"]').isVisible(),'Ledger');await overflow(p,'Ledger');await shot(p,'ledger-'+viewport.width);
