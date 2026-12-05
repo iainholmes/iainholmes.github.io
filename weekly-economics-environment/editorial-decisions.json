@@ -1,6 +1,6 @@
 {
   "version": 9,
-  "reviewed": "2026-11-27",
+  "reviewed": "2026-12-04",
   "policy": "Aim for at least two substantive, nonredundant features; document exceptions; diversity is a tie-breaker after evidence and reader value.",
   "readings": {
     "electrification": {
@@ -7920,6 +7920,832 @@
         "reason": "First publication of this reading.",
         "selectionReview": "Two nonredundant source-specific features selected after source-and-analysis review."
       }
+    },
+    "2026-12-04-carbon-offsets": {
+      "title": "Carbon Offsets Behave Differently Under a Cap and a Tax",
+      "subjects": [
+        "Carbon markets",
+        "Information economics"
+      ],
+      "composition": "decision-led",
+      "argument": "Offset quality changes mitigation through the buyer’s substitution margin and the policy instrument",
+      "additionalFeatureJustification": "The mechanism map traces substitution and the decision panel compares crediting rules; the equation separately exposes the mitigation counterfactual, so the third feature adds a nonredundant formal object.",
+      "features": [
+        {
+          "type": "mechanism-map",
+          "title": "From credited ton to true mitigation",
+          "status": "Theoretical mechanism · NBER working paper",
+          "nodes": [
+            "Offset credit admitted",
+            "Buyer substitutes across mitigation sources",
+            "Expected additionality determines true tons",
+            "Policy instrument fixes the displaced margin"
+          ],
+          "edges": [
+            [
+              0,
+              1,
+              "compliance or voluntary demand"
+            ],
+            [
+              1,
+              2,
+              "market equilibrium"
+            ],
+            [
+              2,
+              3,
+              "cap versus price rule"
+            ]
+          ],
+          "note": "The map states the paper’s model logic; it is not an empirical estimate of registry performance.",
+          "provenance": [
+            "https://www.nber.org/system/files/working_papers/w36071/w36071.pdf"
+          ],
+          "rationale": "From credited ton to true mitigation",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific analytical margin rather than repeating the headline.",
+            "evidentiarySupport": "Theoretical mechanism · NBER working paper",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "The map states the paper’s model logic; it is not an empirical estimate of registry performance.",
+            "presentationSuitability": "mechanism-map",
+            "informationBurden": "A bounded feature using only reviewed quantities and qualified interpretation."
+          }
+        },
+        {
+          "type": "decision-margin",
+          "title": "How much mitigation may one offset claim?",
+          "status": "Editorial policy comparison grounded in Propositions 4 and 6",
+          "question": "Which crediting rule avoids replacing more mitigation than the offset provides?",
+          "options": [
+            [
+              "One-for-one credit",
+              "Simple accounting, but non-additional offsets can displace fully additional abatement under a binding cap."
+            ],
+            [
+              "Additionality discount",
+              "Credit no more than expected true mitigation, with the ratio adjusted for equilibrium response."
+            ]
+          ],
+          "rule": "Test the no-offset counterfactual, substitution into other mitigation and expected true tons per credited unit.",
+          "note": "The discount is a model result conditional on an equilibrium additionality bound, not a ready-made registry estimate.",
+          "provenance": [
+            "https://www.nber.org/system/files/working_papers/w36071/w36071.pdf"
+          ],
+          "rationale": "How much mitigation may one offset claim?",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific analytical margin rather than repeating the headline.",
+            "evidentiarySupport": "Editorial policy comparison grounded in Propositions 4 and 6",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "The discount is a model result conditional on an equilibrium additionality bound, not a ready-made registry estimate.",
+            "presentationSuitability": "decision-margin",
+            "informationBurden": "A bounded feature using only reviewed quantities and qualified interpretation."
+          }
+        },
+        {
+          "type": "estimation-desk",
+          "title": "Write the mitigation counterfactual explicitly",
+          "status": "Theoretically derived relationship · notation adapted from the complete working paper",
+          "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>M</mi><mo>=</mo><mi>A</mi><mi>Q</mi><mo>+</mo><mi>R</mi><mo>−</mo><mi>D</mi></mrow></math>",
+          "terms": [["A × Q", "Expected additionality times offset quantity"], ["R − D", "Other mitigation induced minus mitigation displaced by offset use"]],
+          "interpretation": "The accounting identity makes the relevant counterfactual visible: an offset changes total mitigation through both true project tons and the buyer’s substitution away from other mitigation.",
+          "assumption": "The formal paper supplies instrument-specific equilibrium conditions; this adapted notation is explanatory and is not an estimated registry equation.",
+          "rationale": "An explicit mitigation accounting relation distinguishes project additionality from the displacement margin that drives the cap-versus-tax result.",
+          "provenance": ["https://www.nber.org/system/files/working_papers/w36071/w36071.pdf"],
+          "assessment": {"analyticalRelevance": "An explicit mitigation accounting relation distinguishes project additionality from the displacement margin that drives the cap-versus-tax result.", "evidentiarySupport": "Theoretically derived relationship · notation adapted from the complete working paper", "distinctiveness": "Defines the identifying or equilibrium object that prose alone can obscure.", "readerValue": "The accounting identity makes the relevant counterfactual visible: an offset changes total mitigation through both true project tons and the buyer’s substitution away from other mitigation.", "presentationSuitability": "estimation-desk", "informationBurden": "A bounded equation with defined terms, explicit assumptions and source-qualified status."},
+          "readerGuide": {"title": "Additionality and displacement enter the same total", "text": "The paper’s policy comparison turns on total mitigation, not credited quantity alone. This adapted relation keeps true project tons and displaced mitigation in one inspectable counterfactual."}
+        }
+      ],
+      "rejected": [
+        [
+          "economic-figures",
+          "No additional chart selected where a textual analytical feature carries the evidence more faithfully."
+        ]
+      ],
+      "rankedSelection": [
+        {
+          "rank": 1,
+          "feature": "mechanism-map",
+          "reason": "From credited ton to true mitigation"
+        },
+        {
+          "rank": 2,
+          "feature": "decision-margin",
+          "reason": "How much mitigation may one offset claim?"
+        },
+        {
+          "rank": 3,
+          "feature": "estimation-desk",
+          "reason": "An explicit mitigation accounting relation distinguishes project additionality from the displacement margin that drives the cap-versus-tax result."
+        }
+      ],
+      "layout": {
+        "id": "offset-crediting-and-substitution",
+        "palette": "clay",
+        "colorBasis": "Offset quality changes mitigation through the buyer’s substitution margin and the policy instrument",
+        "rationale": "A source-specific native-flow arrangement keeps evidence, interpretation and limits distinct.",
+        "docking": {
+          "note": [
+            "notebook"
+          ],
+          "heron": [
+            "opening",
+            "notebook"
+          ]
+        },
+        "variants": {}
+      },
+      "figureAssessment": "Graphical opportunity assessed; reported quantities are labeled by evidentiary status.",
+      "modelAssessment": "Causal, descriptive, review, forecast and calibrated-model claims are kept distinct.",
+      "minimumTargetReview": {
+        "substantiveFeatures": 3,
+        "heronExcluded": true,
+        "exception": false
+      },
+      "reviewed": "2026-12-04",
+      "evidenceReview": {
+        "basis": "The exact cited full-text version was inspected across question, design, estimates or propositions, robustness or qualifications, limitations and interpretation.",
+        "access": "Lawful complete working paper or published record plus lawful full working-paper version; provenance recorded in source-evidence.json."
+      },
+      "changeRecord": {
+        "previous": [],
+        "reviewed": "2026-12-04",
+        "reason": "First publication of this reading.",
+        "selectionReview": "Two nonredundant source-specific features selected after source-and-analysis review."
+      }
+    },
+    "2026-12-04-power-contracts": {
+      "title": "A Better Hedge Can Make an Integrated Power Firm Compete Harder",
+      "subjects": [
+        "Electricity markets",
+        "Industrial organization"
+      ],
+      "composition": "model-led",
+      "argument": "Contract completeness changes a vertically integrated firm’s state-contingent spot exposure",
+      "additionalFeatureJustification": "The mechanism diagram traces the channel and the figure reports calibrated welfare; the equation separately defines state-contingent net exposure, making the third feature analytically distinct.",
+      "features": [
+        {
+          "type": "mechanism-map",
+          "title": "Why fixed forwards can soften competition",
+          "status": "Model mechanism supported by Alberta bids",
+          "nodes": [
+            "Retail load is uncertain",
+            "Fixed-quantity forward incompletely hedges high-demand states",
+            "Risk aversion induces a long forward position",
+            "The integrated generator benefits more from a high spot price"
+          ],
+          "edges": [
+            [
+              0,
+              1,
+              "quantity mismatch"
+            ],
+            [
+              1,
+              2,
+              "asymmetric loss exposure"
+            ],
+            [
+              2,
+              3,
+              "net spot position"
+            ]
+          ],
+          "note": "Load-following contracts index the hedge to realized demand and weaken this channel.",
+          "provenance": [
+            "https://www.nber.org/system/files/working_papers/w36073/w36073.pdf"
+          ],
+          "rationale": "Why fixed forwards can soften competition",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific analytical margin rather than repeating the headline.",
+            "evidentiarySupport": "Model mechanism supported by Alberta bids",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "Load-following contracts index the hedge to realized demand and weaken this channel.",
+            "presentationSuitability": "mechanism-map",
+            "informationBurden": "A bounded feature using only reviewed quantities and qualified interpretation."
+          }
+        },
+        {
+          "type": "economic-figures",
+          "title": "Contract design changes the welfare result",
+          "status": "Calibrated Alberta counterfactuals · C$ million per year",
+          "chart": {
+            "kind": "bars",
+            "unit": "C$ million per year",
+            "rows": [
+              [
+                "Welfare loss: integration + standard forwards",
+                38
+              ],
+              [
+                "Welfare gain: load-following contracts",
+                35
+              ]
+            ]
+          },
+          "note": "Reported model counterfactuals; not reduced-form treatment effects or confidence intervals.",
+          "provenance": [
+            "https://www.nber.org/system/files/working_papers/w36073/w36073.pdf"
+          ],
+          "rationale": "Contract design changes the welfare result",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific analytical margin rather than repeating the headline.",
+            "evidentiarySupport": "Calibrated Alberta counterfactuals · C$ million per year",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "Reported model counterfactuals; not reduced-form treatment effects or confidence intervals.",
+            "presentationSuitability": "economic-figures",
+            "informationBurden": "A bounded feature using only reviewed quantities and qualified interpretation."
+          }
+        },
+        {
+          "type": "estimation-desk",
+          "title": "State-contingent net exposure is the strategic object",
+          "status": "Theoretically derived relationship · notation adapted from the structural model",
+          "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>E</mi><mi>s</mi></msub><mo>=</mo><msub><mi>L</mi><mi>s</mi></msub><mo>−</mo><mi>F</mi></mrow></math>",
+          "terms": [
+            [
+              "Ls",
+              "Realized retail load in demand state s"
+            ],
+            [
+              "F",
+              "Fixed forward position; a load-following contract instead conditions quantity on Ls"
+            ]
+          ],
+          "interpretation": "When load rises but the fixed hedge does not, the integrated firm’s net spot position changes across states and so does its incentive to affect the spot price.",
+          "assumption": "This adapted relation isolates one mechanism from the paper’s richer calibrated model; it is not the complete GMM system.",
+          "rationale": "Writing exposure by state clarifies why a fixed forward can hedge price yet leave quantity risk and strategic incentives unresolved.",
+          "provenance": [
+            "https://www.nber.org/system/files/working_papers/w36073/w36073.pdf"
+          ],
+          "assessment": {
+            "analyticalRelevance": "Writing exposure by state clarifies why a fixed forward can hedge price yet leave quantity risk and strategic incentives unresolved.",
+            "evidentiarySupport": "Theoretically derived relationship · notation adapted from the structural model",
+            "distinctiveness": "Defines the identifying or equilibrium object that prose alone can obscure.",
+            "readerValue": "When load rises but the fixed hedge does not, the integrated firm’s net spot position changes across states and so does its incentive to affect the spot price.",
+            "presentationSuitability": "estimation-desk",
+            "informationBurden": "A bounded equation with defined terms, explicit assumptions and source-qualified status."
+          },
+          "readerGuide": {
+            "title": "Read the hedge by state, not by annual average",
+            "text": "The structural result depends on the firm’s realized net position in high-load hours. A state-indexed exposure makes the missing quantity insurance visible without reproducing the full model."
+          }
+        }
+      ],
+      "rejected": [
+        [
+          "economic-figures",
+          "No additional chart selected where a textual analytical feature carries the evidence more faithfully."
+        ]
+      ],
+      "rankedSelection": [
+        {
+          "rank": 1,
+          "feature": "mechanism-map",
+          "reason": "Why fixed forwards can soften competition"
+        },
+        {
+          "rank": 2,
+          "feature": "economic-figures",
+          "reason": "Contract design changes the welfare result"
+        },
+        {
+          "rank": 3,
+          "feature": "estimation-desk",
+          "reason": "Writing exposure by state clarifies why a fixed forward can hedge price yet leave quantity risk and strategic incentives unresolved."
+        }
+      ],
+      "layout": {
+        "id": "power-hedge-and-conduct",
+        "palette": "slate",
+        "colorBasis": "Contract completeness changes a vertically integrated firm’s state-contingent spot exposure",
+        "rationale": "A source-specific native-flow arrangement keeps evidence, interpretation and limits distinct.",
+        "docking": {
+          "note": [
+            "notebook"
+          ],
+          "heron": [
+            "opening",
+            "notebook"
+          ]
+        },
+        "variants": {}
+      },
+      "figureAssessment": "Graphical opportunity assessed; reported quantities are labeled by evidentiary status.",
+      "modelAssessment": "Causal, descriptive, review, forecast and calibrated-model claims are kept distinct.",
+      "minimumTargetReview": {
+        "substantiveFeatures": 3,
+        "heronExcluded": true,
+        "exception": false
+      },
+      "reviewed": "2026-12-04",
+      "evidenceReview": {
+        "basis": "The exact cited full-text version was inspected across question, design, estimates or propositions, robustness or qualifications, limitations and interpretation.",
+        "access": "Lawful complete working paper or published record plus lawful full working-paper version; provenance recorded in source-evidence.json."
+      },
+      "changeRecord": {
+        "previous": [],
+        "reviewed": "2026-12-04",
+        "reason": "First publication of this reading.",
+        "selectionReview": "Two nonredundant source-specific features selected after source-and-analysis review."
+      }
+    },
+    "2026-12-04-household-energy": {
+      "title": "Energy Price Shocks Expose Unequal Capacity to Adjust",
+      "subjects": [
+        "Household finance",
+        "Energy incidence"
+      ],
+      "composition": "comparison",
+      "argument": "A common price shock produces unequal welfare losses because adjustment margins differ by income",
+      "additionalFeatureJustification": "The ledger organizes incidence and the figure displays average effects; the equation separately identifies the contract-expiration design, so it adds a distinct inferential function.",
+      "features": [
+        {
+          "type": "incidence-ledger",
+          "title": "Four margins of household adjustment",
+          "status": "Matched difference-in-differences and IV evidence",
+          "rows": [
+            [
+              "Electricity use",
+              "A doubling of price reduces use by 18.4% on average; high-income demand is more elastic."
+            ],
+            [
+              "Labor earnings",
+              "Average earnings rise 1.4%, with limited response among the lowest-income households."
+            ],
+            [
+              "Financial distress",
+              "Default probability rises 0.4 percentage point on average."
+            ],
+            [
+              "Other consumption and saving",
+              "Residual consumption falls 4.5% on average, with larger burdens among constrained groups."
+            ]
+          ],
+          "note": "Average effects conceal substantial heterogeneity in feasible responses.",
+          "provenance": [
+            "https://www.aeaweb.org/articles?id=10.1257/aeri.20250664",
+            "https://ceepr.mit.edu/wp-content/uploads/2025/04/MIT-CEEPR-WP-2025-08.pdf"
+          ],
+          "rationale": "Four margins of household adjustment",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific analytical margin rather than repeating the headline.",
+            "evidentiarySupport": "Matched difference-in-differences and IV evidence",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "Average effects conceal substantial heterogeneity in feasible responses.",
+            "presentationSuitability": "incidence-ledger",
+            "informationBurden": "A bounded feature using only reviewed quantities and qualified interpretation."
+          }
+        },
+        {
+          "type": "economic-figures",
+          "title": "The average response to a doubling of price",
+          "status": "Reported full-sample estimates",
+          "chart": {
+            "kind": "bars",
+            "unit": "Percent or percentage points",
+            "rows": [
+              [
+                "Electricity use",
+                -18.4
+              ],
+              [
+                "Labor earnings",
+                1.4
+              ],
+              [
+                "Default probability (pp)",
+                0.4
+              ],
+              [
+                "Residual consumption",
+                -4.5
+              ]
+            ]
+          },
+          "note": "Units differ: defaults are percentage points; the other rows are percent changes.",
+          "provenance": [
+            "https://www.aeaweb.org/articles?id=10.1257/aeri.20250664",
+            "https://ceepr.mit.edu/wp-content/uploads/2025/04/MIT-CEEPR-WP-2025-08.pdf"
+          ],
+          "rationale": "The average response to a doubling of price",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific analytical margin rather than repeating the headline.",
+            "evidentiarySupport": "Reported full-sample estimates",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "Units differ: defaults are percentage points; the other rows are percent changes.",
+            "presentationSuitability": "economic-figures",
+            "informationBurden": "A bounded feature using only reviewed quantities and qualified interpretation."
+          }
+        },
+        {
+          "type": "estimation-desk",
+          "title": "Separate the contract-expiration first stage from household outcomes",
+          "status": "Reconstructed design schematic · not a full replication",
+          "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>Y</mi><mi>it</mi></msub><mo>=</mo><mi>β</mi><msub><mover><mi>P</mi><mo>^</mo></mover><mi>it</mi></msub><mo>+</mo><msub><mi>α</mi><mi>i</mi></msub><mo>+</mo><msub><mi>τ</mi><mi>t</mi></msub><mo>+</mo><msub><mi>ε</mi><mi>it</mi></msub></mrow></math>",
+          "terms": [
+            [
+              "P̂it",
+              "Electricity price predicted by predetermined fixed-contract expiration timing"
+            ],
+            [
+              "Yit",
+              "Electricity use, earnings, default, saving or residual consumption"
+            ]
+          ],
+          "interpretation": "The instrument converts staggered exposure to the common wholesale-price shock into household-level price variation after matched event-time comparisons.",
+          "assumption": "Contract expiration must not independently predict changing household outcomes after matching and fixed effects; anticipation and differential trends remain central diagnostics.",
+          "rationale": "The schematic separates exogenous exposure timing from the multiple adjustment outcomes and keeps the identifying comparison distinct from the incidence results.",
+          "provenance": [
+            "https://www.aeaweb.org/articles?id=10.1257/aeri.20250664",
+            "https://ceepr.mit.edu/wp-content/uploads/2025/04/MIT-CEEPR-WP-2025-08.pdf"
+          ],
+          "assessment": {
+            "analyticalRelevance": "The schematic separates exogenous exposure timing from the multiple adjustment outcomes and keeps the identifying comparison distinct from the incidence results.",
+            "evidentiarySupport": "Reconstructed design schematic · not a full replication",
+            "distinctiveness": "Defines the identifying or equilibrium object that prose alone can obscure.",
+            "readerValue": "The instrument converts staggered exposure to the common wholesale-price shock into household-level price variation after matched event-time comparisons.",
+            "presentationSuitability": "estimation-desk",
+            "informationBurden": "A bounded equation with defined terms, explicit assumptions and source-qualified status."
+          },
+          "readerGuide": {
+            "title": "Expiration timing supplies price exposure, not capacity",
+            "text": "The instrument addresses when households meet the common wholesale shock. It does not randomize income or flexibility, so heterogeneous responses still require an incidence interpretation."
+          }
+        }
+      ],
+      "rejected": [
+        [
+          "economic-figures",
+          "No additional chart selected where a textual analytical feature carries the evidence more faithfully."
+        ]
+      ],
+      "rankedSelection": [
+        {
+          "rank": 1,
+          "feature": "incidence-ledger",
+          "reason": "Four margins of household adjustment"
+        },
+        {
+          "rank": 2,
+          "feature": "economic-figures",
+          "reason": "The average response to a doubling of price"
+        },
+        {
+          "rank": 3,
+          "feature": "estimation-desk",
+          "reason": "The schematic separates exogenous exposure timing from the multiple adjustment outcomes and keeps the identifying comparison distinct from the incidence results."
+        }
+      ],
+      "layout": {
+        "id": "household-adjustment-capacity",
+        "palette": "oxblood",
+        "colorBasis": "A common price shock produces unequal welfare losses because adjustment margins differ by income",
+        "rationale": "A source-specific native-flow arrangement keeps evidence, interpretation and limits distinct.",
+        "docking": {
+          "note": [
+            "notebook"
+          ],
+          "heron": [
+            "opening",
+            "notebook"
+          ]
+        },
+        "variants": {}
+      },
+      "figureAssessment": "Graphical opportunity assessed; reported quantities are labeled by evidentiary status.",
+      "modelAssessment": "Causal, descriptive, review, forecast and calibrated-model claims are kept distinct.",
+      "minimumTargetReview": {
+        "substantiveFeatures": 3,
+        "heronExcluded": true,
+        "exception": false
+      },
+      "reviewed": "2026-12-04",
+      "evidenceReview": {
+        "basis": "The exact cited full-text version was inspected across question, design, estimates or propositions, robustness or qualifications, limitations and interpretation.",
+        "access": "Lawful complete working paper or published record plus lawful full working-paper version; provenance recorded in source-evidence.json."
+      },
+      "changeRecord": {
+        "previous": [],
+        "reviewed": "2026-12-04",
+        "reason": "First publication of this reading.",
+        "selectionReview": "Two nonredundant source-specific features selected after source-and-analysis review."
+      }
+    },
+    "2026-12-04-urban-trees": {
+      "title": "Urban Trees Are Capitalized Before Their Cooling Is Counted",
+      "subjects": [
+        "Urban economics",
+        "Climate adaptation"
+      ],
+      "composition": "figure-led",
+      "argument": "Tree-canopy loss reveals a bundled amenity value larger than the separately measured cooling service",
+      "additionalFeatureJustification": "The figure inventories magnitudes and the assumption test probes exclusion; the equation separately lays out the two-stage IV mapping, warranting a third feature.",
+      "features": [
+        {
+          "type": "economic-figures",
+          "title": "Canopy loss, capitalization and cooling",
+          "status": "Instrumental-variable and reported mechanism estimates",
+          "chart": {
+            "kind": "bars",
+            "unit": "Reported magnitude",
+            "rows": [
+              [
+                "Property price per additional tree (%)",
+                0.45
+              ],
+              [
+                "Canopy loss in heavily exposed areas (pp)",
+                -7
+              ],
+              [
+                "Property-price loss in those areas (%)",
+                -7
+              ],
+              [
+                "Energy use per +1 pp canopy (%)",
+                -2.5
+              ]
+            ]
+          },
+          "note": "The rows use different units and estimands; they are displayed together as a source inventory, not a common scale.",
+          "provenance": [
+            "https://www.aeaweb.org/articles?id=10.1257/aeri.20240021",
+            "https://www.nber.org/system/files/working_papers/w32063/w32063.pdf"
+          ],
+          "rationale": "Canopy loss, capitalization and cooling",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific analytical margin rather than repeating the headline.",
+            "evidentiarySupport": "Instrumental-variable and reported mechanism estimates",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "The rows use different units and estimands; they are displayed together as a source inventory, not a common scale.",
+            "presentationSuitability": "economic-figures",
+            "informationBurden": "A bounded feature using only reviewed quantities and qualified interpretation."
+          }
+        },
+        {
+          "type": "assumption-test",
+          "title": "Does ash exposure isolate canopy loss?",
+          "status": "Identification diagnostic for the instrumental-variable design",
+          "premise": "Conditional on baseline land cover, total tree density and ward effects, initial public ash density affects later outcomes through infestation-driven canopy loss.",
+          "threat": "Ash placement could proxy for neighborhood traits with different price, development or energy trajectories.",
+          "check": "Inspect baseline balance, pre-2007 price trends, species-specific canopy changes and alternative vegetation measures.",
+          "consequence": "If differential neighborhood trends remain, the IV estimate cannot be read as the causal value of canopy.",
+          "note": "The authors provide supportive checks; the exclusion restriction is not directly testable.",
+          "provenance": [
+            "https://www.aeaweb.org/articles?id=10.1257/aeri.20240021",
+            "https://www.nber.org/system/files/working_papers/w32063/w32063.pdf"
+          ],
+          "rationale": "Does ash exposure isolate canopy loss?",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific analytical margin rather than repeating the headline.",
+            "evidentiarySupport": "Identification diagnostic for the instrumental-variable design",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "The authors provide supportive checks; the exclusion restriction is not directly testable.",
+            "presentationSuitability": "assumption-test",
+            "informationBurden": "A bounded feature using only reviewed quantities and qualified interpretation."
+          }
+        },
+        {
+          "type": "estimation-desk",
+          "title": "The ash instrument maps canopy loss into capitalization",
+          "status": "Reconstructed two-stage IV schematic · not a full replication",
+          "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>C</mi><mi>j</mi></msub><mo>=</mo><mi>π</mi><msub><mi>A</mi><mi>j</mi></msub><mo>+</mo><msub><mi>X</mi><mi>j</mi></msub><mi>Γ</mi><mo>+</mo><msub><mi>v</mi><mi>j</mi></msub><mtext> ; </mtext><msub><mi>V</mi><mi>j</mi></msub><mo>=</mo><mi>β</mi><msub><mover><mi>C</mi><mo>^</mo></mover><mi>j</mi></msub><mo>+</mo><msub><mi>X</mi><mi>j</mi></msub><mi>Δ</mi><mo>+</mo><msub><mi>u</mi><mi>j</mi></msub></mrow></math>",
+          "terms": [
+            [
+              "Aj; Cj",
+              "Initial public ash-tree exposure; later canopy"
+            ],
+            [
+              "Vj",
+              "Property value, land-surface temperature or household energy use"
+            ]
+          ],
+          "interpretation": "The first stage uses infestation-driven canopy loss; the second stage reads the predicted canopy component into economic and cooling outcomes.",
+          "assumption": "Conditional ash exposure must affect outcomes through canopy rather than correlated neighborhood trajectories or other ash-specific changes.",
+          "rationale": "The two-stage schematic makes the exclusion restriction and the distinction between canopy treatment and bundled outcomes explicit.",
+          "provenance": [
+            "https://www.aeaweb.org/articles?id=10.1257/aeri.20240021",
+            "https://www.nber.org/system/files/working_papers/w32063/w32063.pdf"
+          ],
+          "assessment": {
+            "analyticalRelevance": "The two-stage schematic makes the exclusion restriction and the distinction between canopy treatment and bundled outcomes explicit.",
+            "evidentiarySupport": "Reconstructed two-stage IV schematic · not a full replication",
+            "distinctiveness": "Defines the identifying or equilibrium object that prose alone can obscure.",
+            "readerValue": "The first stage uses infestation-driven canopy loss; the second stage reads the predicted canopy component into economic and cooling outcomes.",
+            "presentationSuitability": "estimation-desk",
+            "informationBurden": "A bounded equation with defined terms, explicit assumptions and source-qualified status."
+          },
+          "readerGuide": {
+            "title": "The first stage is biological; the exclusion restriction is economic",
+            "text": "Infestation supplies a sharp canopy shock, but the causal interpretation still requires initial ash placement not to proxy for different neighborhood trends or concurrent changes."
+          }
+        }
+      ],
+      "rejected": [
+        [
+          "economic-figures",
+          "No additional chart selected where a textual analytical feature carries the evidence more faithfully."
+        ]
+      ],
+      "rankedSelection": [
+        {
+          "rank": 1,
+          "feature": "economic-figures",
+          "reason": "Canopy loss, capitalization and cooling"
+        },
+        {
+          "rank": 2,
+          "feature": "assumption-test",
+          "reason": "Does ash exposure isolate canopy loss?"
+        },
+        {
+          "rank": 3,
+          "feature": "estimation-desk",
+          "reason": "The two-stage schematic makes the exclusion restriction and the distinction between canopy treatment and bundled outcomes explicit."
+        }
+      ],
+      "layout": {
+        "id": "canopy-value-and-cooling",
+        "palette": "tidal",
+        "colorBasis": "Tree-canopy loss reveals a bundled amenity value larger than the separately measured cooling service",
+        "rationale": "A source-specific native-flow arrangement keeps evidence, interpretation and limits distinct.",
+        "docking": {
+          "note": [
+            "notebook"
+          ],
+          "heron": [
+            "opening",
+            "notebook"
+          ]
+        },
+        "variants": {}
+      },
+      "figureAssessment": "Graphical opportunity assessed; reported quantities are labeled by evidentiary status.",
+      "modelAssessment": "Causal, descriptive, review, forecast and calibrated-model claims are kept distinct.",
+      "minimumTargetReview": {
+        "substantiveFeatures": 3,
+        "heronExcluded": true,
+        "exception": false
+      },
+      "reviewed": "2026-12-04",
+      "evidenceReview": {
+        "basis": "The exact cited full-text version was inspected across question, design, estimates or propositions, robustness or qualifications, limitations and interpretation.",
+        "access": "Lawful complete working paper or published record plus lawful full working-paper version; provenance recorded in source-evidence.json."
+      },
+      "changeRecord": {
+        "previous": [],
+        "reviewed": "2026-12-04",
+        "reason": "First publication of this reading.",
+        "selectionReview": "Two nonredundant source-specific features selected after source-and-analysis review."
+      }
+    },
+    "2026-12-04-nitrogen-surplus": {
+      "title": "Nitrogen Replenishment Shaped the Geography of Surplus",
+      "subjects": [
+        "Resource economics",
+        "Economic history"
+      ],
+      "composition": "horizon-led",
+      "argument": "The renewal technology for soil fertility governed spatial surplus before industrial inputs changed the constraint",
+      "features": [
+        {
+          "type": "long-view",
+          "title": "From nutrient cycle to global food system",
+          "status": "Historical synthesis and accounting",
+          "stages": [
+            [
+              "Fallow and extensive systems",
+              "Land rests to restore fertility; surplus per square kilometer remains low.",
+              "Preindustrial renewal"
+            ],
+            [
+              "Manure, legumes, flood and paddy",
+              "More intensive nitrogen cycling supports denser settlement.",
+              "Historical intensification"
+            ],
+            [
+              "Industrial nitrogen after 1913",
+              "Synthetic fertilizer relaxes a biological constraint while adding energy and pollution costs.",
+              "Technological transition"
+            ],
+            [
+              "Mechanization and trade",
+              "A small land-abundant farm workforce supplies food to distant urban populations.",
+              "Modern spatial specialization"
+            ]
+          ],
+          "note": "The stages summarize the paper’s historical framework; they are not a causal event study.",
+          "provenance": [
+            "https://www.nber.org/system/files/working_papers/w36062/w36062.pdf"
+          ],
+          "rationale": "From nutrient cycle to global food system",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific analytical margin rather than repeating the headline.",
+            "evidentiarySupport": "Historical synthesis and accounting",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "The stages summarize the paper’s historical framework; they are not a causal event study.",
+            "presentationSuitability": "long-view",
+            "informationBurden": "A bounded feature using only reviewed quantities and qualified interpretation."
+          }
+        },
+        {
+          "type": "economic-figures",
+          "title": "Where intensive systems and large populations coincided",
+          "status": "Reported historical accounting",
+          "chart": {
+            "kind": "bars",
+            "unit": "Percent or count share",
+            "rows": [
+              [
+                "Large cities on intensive/mixed systems (low bound, %)",
+                88
+              ],
+              [
+                "Large cities on intensive/mixed systems (high bound, %)",
+                96
+              ],
+              [
+                "Large polities on intensive/mixed systems (49/52, %)",
+                94.23
+              ],
+              [
+                "Humanity on densest 2% of land (low bound, %)",
+                38
+              ],
+              [
+                "Humanity on densest 2% of land (high bound, %)",
+                45
+              ]
+            ]
+          },
+          "note": "Descriptive historical alignment; it does not identify a causal effect of farming system on state formation.",
+          "provenance": [
+            "https://www.nber.org/system/files/working_papers/w36062/w36062.pdf"
+          ],
+          "rationale": "Where intensive systems and large populations coincided",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific analytical margin rather than repeating the headline.",
+            "evidentiarySupport": "Reported historical accounting",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "Descriptive historical alignment; it does not identify a causal effect of farming system on state formation.",
+            "presentationSuitability": "economic-figures",
+            "informationBurden": "A bounded feature using only reviewed quantities and qualified interpretation."
+          }
+        }
+      ],
+      "rejected": [
+        [
+          "economic-figures",
+          "No additional chart selected where a textual analytical feature carries the evidence more faithfully."
+        ]
+      ],
+      "rankedSelection": [
+        {
+          "rank": 1,
+          "feature": "long-view",
+          "reason": "From nutrient cycle to global food system"
+        },
+        {
+          "rank": 2,
+          "feature": "economic-figures",
+          "reason": "Where intensive systems and large populations coincided"
+        }
+      ],
+      "layout": {
+        "id": "nitrogen-cycle-and-surplus",
+        "palette": "sage",
+        "colorBasis": "The renewal technology for soil fertility governed spatial surplus before industrial inputs changed the constraint",
+        "rationale": "A source-specific native-flow arrangement keeps evidence, interpretation and limits distinct.",
+        "docking": {
+          "note": [
+            "notebook"
+          ],
+          "heron": [
+            "opening",
+            "notebook"
+          ]
+        },
+        "variants": {}
+      },
+      "figureAssessment": "Graphical opportunity assessed; reported quantities are labeled by evidentiary status.",
+      "modelAssessment": "Causal, descriptive, review, forecast and calibrated-model claims are kept distinct.",
+      "minimumTargetReview": {
+        "substantiveFeatures": 2,
+        "heronExcluded": true,
+        "exception": false
+      },
+      "reviewed": "2026-12-04",
+      "evidenceReview": {
+        "basis": "The exact cited full-text version was inspected across question, design, estimates or propositions, robustness or qualifications, limitations and interpretation.",
+        "access": "Lawful complete working paper or published record plus lawful full working-paper version; provenance recorded in source-evidence.json."
+      },
+      "changeRecord": {
+        "previous": [],
+        "reviewed": "2026-12-04",
+        "reason": "First publication of this reading.",
+        "selectionReview": "Two nonredundant source-specific features selected after source-and-analysis review."
+      }
     }
   },
   "coverageTarget": "Aim for broadly balanced presence of all eight families after research-based selection. Retained source figures and selective Heron appearances are counted explicitly; evidence and analytical value take precedence over exact quotas.",
@@ -8013,6 +8839,50 @@
           "decision": "Omit a further companion note because the distinction is already adjacent to the quantities.",
           "addedValue": "A new note would duplicate rather than sharpen the published evidence boundary.",
           "evidenceUrl": "https://openknowledge.worldbank.org/server/api/core/bitstreams/3ee57097-4228-4ef8-a464-34211e4dfd0b/content"
+        }
+      }
+    },
+    "2026-12-04": {
+      "reviewer": "Loblolly & Logit editorial review",
+      "reviewedOn": "2026-12-04",
+      "completed": true,
+      "readings": {
+        "2026-12-04-carbon-offsets": {
+          "method": "The environmental effect depends on whether offsets displace capped mitigation or supplement a price response.",
+          "existingCoverage": "The mechanism and decision feature distinguish the instruments but do not state the intuition in one sentence.",
+          "decision": "Select a short note on the displaced mitigation margin.",
+          "addedValue": "Prevents readers from treating additionality as a project-only attribute.",
+          "evidenceUrl": "https://www.nber.org/system/files/working_papers/w36071/w36071.pdf",
+          "noteId": "h-2026-12-04-substitution"
+        },
+        "2026-12-04-power-contracts": {
+          "method": "Structural welfare comparisons depend on risk preferences, cost estimates and the forward-position model.",
+          "existingCoverage": "The reading and economic figure already label the quantities as calibrated counterfactuals.",
+          "decision": "Omit a note because it would repeat the model-status qualification.",
+          "addedValue": "No distinct companion intervention beyond the explicit evidence boundary.",
+          "evidenceUrl": "https://www.nber.org/system/files/working_papers/w36073/w36073.pdf"
+        },
+        "2026-12-04-household-energy": {
+          "method": "Static expenditure exposure and endogenous adjustment capacity are different incidence objects.",
+          "existingCoverage": "The ledger reports four margins, but a concise note can isolate why budget shares understate constrained burden.",
+          "decision": "Select the adjustment-set clarification.",
+          "addedValue": "Connects identification to distribution without repeating the estimates.",
+          "evidenceUrl": "https://ceepr.mit.edu/wp-content/uploads/2025/04/MIT-CEEPR-WP-2025-08.pdf",
+          "noteId": "h-2026-12-04-adjustment"
+        },
+        "2026-12-04-urban-trees": {
+          "method": "The IV identifies a bundled capitalization effect, while the energy channel is separately estimated.",
+          "existingCoverage": "The finding, feature and note already distinguish capitalization from decomposition.",
+          "decision": "Omit because another intervention would duplicate the main limitation.",
+          "addedValue": "No distinct source-specific clarification remains.",
+          "evidenceUrl": "https://www.nber.org/system/files/working_papers/w32063/w32063.pdf"
+        },
+        "2026-12-04-nitrogen-surplus": {
+          "method": "Historical spatial alignment is not a causal estimate of state formation.",
+          "existingCoverage": "The limitation and figure caption state this boundary directly.",
+          "decision": "Omit a note to avoid repeating the descriptive-versus-causal distinction.",
+          "addedValue": "No additional intervention warranted.",
+          "evidenceUrl": "https://www.nber.org/system/files/working_papers/w36062/w36062.pdf"
         }
       }
     }

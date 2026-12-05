@@ -48,5 +48,10 @@ module.exports=({row,field,inset,flo,gap,join})=>({...module.exports.authored,
  '2026-11-27-opec-welfare':({E,O,Q,N,A,X})=>E+row('opec-figure-design',A,O,'1.3fr','1fr')+inset('opec-diagnostic',X(),'84%','left')+row('opec-close',Q,N,'1.35fr','1fr'),
  '2026-11-27-efficiency-crisis':({E,O,Q,N,T,L,D})=>row('efficiency-opening',O,E,'1fr','1.3fr')+flo('efficiency-path',T(),L(),'right','55%')+row('efficiency-policy',D(),Q,'1.25fr','1fr')+inset('efficiency-notebook',N,'78%'),
  '2026-11-27-el-nino-food':({E,O,Q,N,G,A})=>E+field('elnino-flow',G()+O,'folio')+row('elnino-evidence',A,Q,'1.35fr','1fr')+inset('elnino-notebook',N,'78%','left'),
+ '2026-12-04-carbon-offsets':({E,O,Q,N,G,D,M})=>E+field('offset-crediting',G()+row('offset-rule',D(),O,'1.35fr','1fr'),'open')+inset('offset-accounting',M(),'88%','left')+row('offset-boundary',Q,N,'1.3fr','1fr'),
+ '2026-12-04-power-contracts':({E,O,Q,N,G,A,M})=>row('power-contract-opening',E,O,'1.35fr','1fr')+flo('power-contract-mechanism',A,G(),'right','56%')+inset('power-contract-exposure',M(),'86%')+row('power-contract-close',Q,N,'1.3fr','1fr'),
+ '2026-12-04-household-energy':({E,O,Q,N,L,A,M})=>E+row('household-energy-incidence',L(),O,'1.45fr','1fr')+field('household-energy-response',A+M()+inset('household-energy-note',N,'76%','left'),'folio')+Q,
+ '2026-12-04-urban-trees':({E,O,Q,N,A,X,M})=>flo('urban-tree-value',A,E+O,'left','58%')+row('urban-tree-identification',X(),M(),'1.2fr','1fr')+row('urban-tree-boundary',Q,N,'1.35fr','1fr'),
+ '2026-12-04-nitrogen-surplus':({E,O,Q,N,T,A})=>row('nitrogen-opening',E,O,'1.35fr','1fr')+field('nitrogen-history',T()+A,'gatefold')+row('nitrogen-boundary',N,Q,'1fr','1.35fr'),
 });
 module.exports.authored={};

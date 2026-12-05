@@ -1184,6 +1184,278 @@
           }
         }
       }
+    },
+    "nber-36071": {
+      "url": "https://www.nber.org/system/files/working_papers/w36071/w36071.pdf",
+      "title": "Who Wants Carbon Offsets? And Why It Matters",
+      "version": "NBER Working Paper 36071, 30 November 2026 PDF",
+      "publicationStatus": "preliminary working paper",
+      "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4",
+      "passages": {
+        "framework": {
+          "locator": "Sections 2–6, pp. 5–25",
+          "support": "Demand, additionality, substitution and compliance-instrument model",
+          "facts": {
+            "cap": {
+              "kind": "modeled",
+              "performed": true
+            },
+            "tax": {
+              "kind": "modeled",
+              "performed": true
+            }
+          }
+        },
+        "policy": {
+          "locator": "Sections 7–8, pp. 26–35",
+          "support": "Additionality discount propositions and limits",
+          "facts": {
+            "discount": {
+              "kind": "proposed",
+              "performed": false
+            }
+          }
+        }
+      },
+      "access": {
+        "httpStatus": 200,
+        "downloadedAt": "2026-12-04",
+        "fullTextReviewed": true,
+        "reviewedAt": "2026-12-04",
+        "scope": "Complete PDF inspected"
+      }
+    },
+    "nber-36073": {
+      "url": "https://www.nber.org/system/files/working_papers/w36073/w36073.pdf",
+      "title": "Competitive Effects of Vertical Integration Under Uncertainty and Incomplete Insurance",
+      "version": "NBER Working Paper 36073, November 2026 PDF",
+      "publicationStatus": "preliminary working paper",
+      "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe",
+      "passages": {
+        "design": {
+          "locator": "Sections 2–4, pp. 6–30",
+          "support": "Alberta institutions, model and GMM identification",
+          "facts": {
+            "contract": {
+              "kind": "modeled",
+              "performed": true
+            }
+          }
+        },
+        "results": {
+          "locator": "Section 5 and Conclusion, pp. 31–37",
+          "support": "Price and welfare counterfactuals with qualifications",
+          "facts": {
+            "price": {
+              "kind": "modeled",
+              "value": 6,
+              "unit": "percent",
+              "denominator": "wholesale price",
+              "performed": true
+            },
+            "loss": {
+              "kind": "modeled",
+              "value": 38,
+              "unit": "C$ million per year",
+              "denominator": "annual welfare",
+              "performed": true
+            },
+            "gain": {
+              "kind": "modeled",
+              "value": 35,
+              "unit": "C$ million per year",
+              "denominator": "annual welfare",
+              "performed": true
+            }
+          }
+        }
+      },
+      "access": {
+        "httpStatus": 200,
+        "downloadedAt": "2026-12-04",
+        "fullTextReviewed": true,
+        "reviewedAt": "2026-12-04",
+        "scope": "Complete PDF inspected"
+      }
+    },
+    "ceepr-household-2025-08": {
+      "url": "https://ceepr.mit.edu/wp-content/uploads/2025/04/MIT-CEEPR-WP-2025-08.pdf",
+      "aliases": [
+        "https://www.aeaweb.org/articles?id=10.1257/aeri.20250664"
+      ],
+      "title": "Household-Level Responses to the European Energy Crisis",
+      "version": "MIT CEEPR Working Paper 2025-08, April 2025 PDF; corresponding AER: Insights article December 2026",
+      "publicationStatus": "peer-reviewed article; analysis from complete working-paper version",
+      "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0",
+      "passages": {
+        "design": {
+          "locator": "Sections 2–3, pp. 5–18",
+          "support": "Matched stacked difference-in-differences, contract-expiration instrument and anticipation design",
+          "facts": {
+            "did": {
+              "kind": "causal",
+              "performed": true
+            }
+          }
+        },
+        "results": {
+          "locator": "Introduction, Table 1 and Sections 3–4, pp. 2–24",
+          "support": "Average and heterogeneous household response estimates",
+          "facts": {
+            "use": {
+              "kind": "causal",
+              "value": -18.4,
+              "unit": "percent",
+              "denominator": "doubling of electricity price",
+              "performed": true
+            },
+            "earnings": {
+              "kind": "causal",
+              "value": 1.4,
+              "unit": "percent",
+              "denominator": "doubling of electricity price",
+              "performed": true
+            },
+            "defaults": {
+              "kind": "causal",
+              "value": 0.4,
+              "unit": "percentage point",
+              "denominator": "doubling of electricity price",
+              "performed": true
+            },
+            "residual": {
+              "kind": "causal",
+              "value": -4.5,
+              "unit": "percent",
+              "denominator": "doubling of electricity price",
+              "performed": true
+            }
+          }
+        }
+      },
+      "access": {
+        "httpStatus": 200,
+        "downloadedAt": "2026-12-04",
+        "fullTextReviewed": true,
+        "reviewedAt": "2026-12-04",
+        "scope": "Complete PDF inspected"
+      }
+    },
+    "nber-32063": {
+      "url": "https://www.nber.org/system/files/working_papers/w32063/w32063.pdf",
+      "aliases": [
+        "https://www.aeaweb.org/articles?id=10.1257/aeri.20240021"
+      ],
+      "title": "Cool Cities: The Value of Urban Trees",
+      "version": "NBER Working Paper 32063, revised April 2024 PDF; corresponding AER: Insights article December 2026",
+      "publicationStatus": "peer-reviewed article; analysis from complete working-paper version",
+      "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790",
+      "passages": {
+        "design": {
+          "locator": "Introduction and Sections 1–3, pp. 2–31",
+          "support": "Emerald ash borer instrument, balance, pretrends and canopy measures",
+          "facts": {
+            "iv": {
+              "kind": "causal",
+              "performed": true
+            }
+          }
+        },
+        "results": {
+          "locator": "Introduction and Sections 2–4, pp. 3–40",
+          "support": "Property, temperature and energy-use estimates",
+          "facts": {
+            "tree": {
+              "kind": "causal",
+              "value": 0.45,
+              "unit": "percent",
+              "denominator": "property price per additional postal-code tree",
+              "performed": true
+            },
+            "canopy": {
+              "kind": "descriptive",
+              "value": -7,
+              "unit": "percentage points",
+              "denominator": "heavily exposed neighborhood canopy",
+              "performed": true
+            },
+            "price": {
+              "kind": "causal",
+              "value": -7,
+              "unit": "percent",
+              "denominator": "property price in heavily exposed neighborhoods",
+              "performed": true
+            },
+            "energy": {
+              "kind": "causal",
+              "value": -2.5,
+              "unit": "percent",
+              "denominator": "energy use per additional canopy percentage point",
+              "performed": true
+            }
+          }
+        }
+      },
+      "access": {
+        "httpStatus": 200,
+        "downloadedAt": "2026-12-04",
+        "fullTextReviewed": true,
+        "reviewedAt": "2026-12-04",
+        "scope": "Complete PDF inspected"
+      }
+    },
+    "nber-36062": {
+      "url": "https://www.nber.org/system/files/working_papers/w36062/w36062.pdf",
+      "title": "Food Systems and the Wealth of Nations",
+      "version": "NBER Working Paper 36062, 30 November 2026 PDF",
+      "publicationStatus": "preliminary working paper and quantitative historical synthesis",
+      "sha256": "776538902017d2254aa40332035982ccfcfd0b3d0f72b247af23e724a99defc8",
+      "passages": {
+        "framework": {
+          "locator": "Sections 1–4, pp. 1–42",
+          "support": "Nitrogen-replenishment classification and historical mapping",
+          "facts": {
+            "systems": {
+              "kind": "descriptive",
+              "performed": true
+            }
+          }
+        },
+        "results": {
+          "locator": "Abstract, Sections 4–7 and Tables 14–24",
+          "support": "Spatial surplus, cities, polities, labor and trade accounting",
+          "facts": {
+            "surplus": {
+              "kind": "descriptive",
+              "value": "35–120",
+              "unit": "multiple",
+              "denominator": "surplus per square kilometer versus long fallow",
+              "performed": true
+            },
+            "cities": {
+              "kind": "descriptive",
+              "value": "88–96",
+              "unit": "percent",
+              "denominator": "cities above 100,000 on intensive or mixed systems",
+              "performed": true
+            },
+            "polities": {
+              "kind": "descriptive",
+              "value": "49/52",
+              "unit": "count",
+              "denominator": "polities above five million",
+              "performed": true
+            }
+          }
+        }
+      },
+      "access": {
+        "httpStatus": 200,
+        "downloadedAt": "2026-12-04",
+        "fullTextReviewed": true,
+        "reviewedAt": "2026-12-04",
+        "scope": "Complete PDF inspected"
+      }
     }
   },
   "readings": {
@@ -10980,7 +11252,1778 @@
       "edition": "2026-11-27",
       "historical": false,
       "title": "El Niño Exposure Is Concentrated Before Prices Move"
+    },
+    "2026-12-04-carbon-offsets": {
+      "edition": "2026-12-04",
+      "historical": false,
+      "title": "Carbon Offsets Behave Differently Under a Cap and a Tax",
+      "components": [
+        {
+          "id": "entry-head",
+          "sha256": "e03b2a8527843d4961d99c3e439afc517351b3bd555e7d9e770229cdb64bb7fb",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36071",
+              "passage": "framework",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            },
+            {
+              "document": "nber-36071",
+              "passage": "policy",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Theory, not an empirical registry estimate"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete paper and traced the cap, tax, substitution and discount results to the formal propositions."
+          }
+        },
+        {
+          "id": "reading-deck",
+          "sha256": "88711e4e3bda92981007b23d3ab7f3044e34e2d5000cd865c7a0fa9af598782b",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36071",
+              "passage": "framework",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            },
+            {
+              "document": "nber-36071",
+              "passage": "policy",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Theory, not an empirical registry estimate"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete paper and traced the cap, tax, substitution and discount results to the formal propositions."
+          }
+        },
+        {
+          "id": "finding",
+          "sha256": "88711e4e3bda92981007b23d3ab7f3044e34e2d5000cd865c7a0fa9af598782b",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36071",
+              "passage": "framework",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            },
+            {
+              "document": "nber-36071",
+              "passage": "policy",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Theory, not an empirical registry estimate"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete paper and traced the cap, tax, substitution and discount results to the formal propositions."
+          }
+        },
+        {
+          "id": "analysis-01",
+          "sha256": "064b8d5855d695758af7b150d50be82772fe2c535a67b0be09559e10c9fab578",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36071",
+              "passage": "framework",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            },
+            {
+              "document": "nber-36071",
+              "passage": "policy",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Theory, not an empirical registry estimate"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete paper and traced the cap, tax, substitution and discount results to the formal propositions."
+          }
+        },
+        {
+          "id": "ll-argument",
+          "sha256": "36f8ed7ad943cbeb040482b14740507e708a441e6a6e0ab3bee909283a4c7210",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36071",
+              "passage": "framework",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            },
+            {
+              "document": "nber-36071",
+              "passage": "policy",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Theory, not an empirical registry estimate"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete paper and traced the cap, tax, substitution and discount results to the formal propositions."
+          }
+        },
+        {
+          "id": "mechanism-map",
+          "sha256": "8d76f433437d7c8f5dccbe1c411b98bd657f65900cbd64b9fe4850e9ad210635",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36071",
+              "passage": "framework",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            },
+            {
+              "document": "nber-36071",
+              "passage": "policy",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Theory, not an empirical registry estimate"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete paper and traced the cap, tax, substitution and discount results to the formal propositions."
+          }
+        },
+        {
+          "id": "decision-margin",
+          "sha256": "3a11e2869590e7567b03ef6a25850dd4cbd12ae5e52b837f4f12b97ff01107a3",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36071",
+              "passage": "framework",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            },
+            {
+              "document": "nber-36071",
+              "passage": "policy",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Theory, not an empirical registry estimate"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete paper and traced the cap, tax, substitution and discount results to the formal propositions."
+          }
+        },
+        {
+          "id": "analysis-02",
+          "sha256": "8519d4c40f99f8e3701d13b539c81c1e52e7859277c5dc3b5a90fe75b3e2f677",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36071",
+              "passage": "framework",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            },
+            {
+              "document": "nber-36071",
+              "passage": "policy",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Theory, not an empirical registry estimate"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete paper and traced the cap, tax, substitution and discount results to the formal propositions."
+          }
+        },
+        {
+          "id": "estimation-desk",
+          "sha256": "4608c6af3591500ec808bc1b1689f8d43c96c49754e298ec94d190f1f1186559",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-reconstruction",
+          "evidence": [
+            {
+              "document": "nber-36071",
+              "passage": "framework",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            },
+            {
+              "document": "nber-36071",
+              "passage": "policy",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            }
+          ],
+          "mapping": "The equation, terms, interpretation and assumption were checked against the cited complete-text model or empirical design; adapted notation is labeled and no estimate is invented.",
+          "claims": [],
+          "qualifications": [
+            "Theory, not an empirical registry estimate"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "The complete formal model and policy propositions were reviewed; the adapted identity separates true project mitigation from displacement and is explicitly labeled as explanatory notation."
+          },
+          "mathematics": {
+            "derivation": "The complete formal model and policy propositions were reviewed; the adapted identity separates true project mitigation from displacement and is explicitly labeled as explanatory notation.",
+            "omissions": [
+              "The displayed relation isolates one source-supported mechanism rather than reproducing the paper’s complete model or estimating system.",
+              "Fixed effects, controls, equilibrium conditions and sampling details remain in the cited full text and accompanying prose."
+            ],
+            "notation": [
+              {
+                "symbol": "Displayed symbols",
+                "meaning": "Editorial shorthand defined directly below the equation",
+                "sourceMeaning": "Adapted notation; no claim of source-symbol equivalence"
+              }
+            ]
+          }
+        },
+        {
+          "id": "analysis-03",
+          "sha256": "b682a515840ae205dbe335daafc0bfcb6d4964cb66fed56d6c1267d796af0fa7",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36071",
+              "passage": "framework",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            },
+            {
+              "document": "nber-36071",
+              "passage": "policy",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Theory, not an empirical registry estimate"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete paper and traced the cap, tax, substitution and discount results to the formal propositions."
+          }
+        },
+        {
+          "id": "research-note",
+          "sha256": "6e62b6982f22c1caf8e7bf23c3e6e5beb8f88794009de3798a1c4d89c43f2874",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36071",
+              "passage": "framework",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            },
+            {
+              "document": "nber-36071",
+              "passage": "policy",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Theory, not an empirical registry estimate"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete paper and traced the cap, tax, substitution and discount results to the formal propositions."
+          }
+        },
+        {
+          "id": "heron-h-2026-12-04-substitution",
+          "sha256": "a5dc56c390ebf8625e1de3490a97a033698c1f2a0cb5ce523687cef392f29b13",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36071",
+              "passage": "framework",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            },
+            {
+              "document": "nber-36071",
+              "passage": "policy",
+              "sha256": "947429af4be8fbbd21b7ddaeaf3558dda5a49cc9515118f7b6c126239ea467f4"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Theory, not an empirical registry estimate"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete paper and traced the cap, tax, substitution and discount results to the formal propositions."
+          }
+        }
+      ]
+    },
+    "2026-12-04-power-contracts": {
+      "edition": "2026-12-04",
+      "historical": false,
+      "title": "A Better Hedge Can Make an Integrated Power Firm Compete Harder",
+      "components": [
+        {
+          "id": "entry-head",
+          "sha256": "a5d3b357bf5aa638aa549f2664dabbf4d2baab79ca5db17a7969e39baccd7766",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36073",
+              "passage": "design",
+              "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe"
+            },
+            {
+              "document": "nber-36073",
+              "passage": "results",
+              "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural counterfactuals, not reduced-form treatment effects"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete paper, model, GMM design, counterfactual tables and robustness discussion; checked C$ units and annual denominators."
+          }
+        },
+        {
+          "id": "reading-deck",
+          "sha256": "a85f735a5aa032f4e59eb71b4a659afad89bc28d6639dfa0f2f75cb83ac38fa2",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36073",
+              "passage": "design",
+              "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe"
+            },
+            {
+              "document": "nber-36073",
+              "passage": "results",
+              "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural counterfactuals, not reduced-form treatment effects"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete paper, model, GMM design, counterfactual tables and robustness discussion; checked C$ units and annual denominators."
+          }
+        },
+        {
+          "id": "finding",
+          "sha256": "a85f735a5aa032f4e59eb71b4a659afad89bc28d6639dfa0f2f75cb83ac38fa2",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36073",
+              "passage": "design",
+              "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe"
+            },
+            {
+              "document": "nber-36073",
+              "passage": "results",
+              "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural counterfactuals, not reduced-form treatment effects"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete paper, model, GMM design, counterfactual tables and robustness discussion; checked C$ units and annual denominators."
+          }
+        },
+        {
+          "id": "analysis-01",
+          "sha256": "5ad0df7405e8d47ed700a980a6a93905de2c746c331988e3d8cbe61794233b50",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36073",
+              "passage": "design",
+              "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe"
+            },
+            {
+              "document": "nber-36073",
+              "passage": "results",
+              "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural counterfactuals, not reduced-form treatment effects"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete paper, model, GMM design, counterfactual tables and robustness discussion; checked C$ units and annual denominators."
+          }
+        },
+        {
+          "id": "ll-argument",
+          "sha256": "5993f777259d7e1bcb17efa9db602af12ddb6639f07a5b7a8160ec6ceca56039",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36073",
+              "passage": "design",
+              "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe"
+            },
+            {
+              "document": "nber-36073",
+              "passage": "results",
+              "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural counterfactuals, not reduced-form treatment effects"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete paper, model, GMM design, counterfactual tables and robustness discussion; checked C$ units and annual denominators."
+          }
+        },
+        {
+          "id": "analysis-02",
+          "sha256": "b6eb5192b0c8a4ac9321d4b2f96ce4287ef63f48c202d03ac7e0ad9962932570",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36073",
+              "passage": "design",
+              "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe"
+            },
+            {
+              "document": "nber-36073",
+              "passage": "results",
+              "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural counterfactuals, not reduced-form treatment effects"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete paper, model, GMM design, counterfactual tables and robustness discussion; checked C$ units and annual denominators."
+          }
+        },
+        {
+          "id": "economic-figures",
+          "sha256": "c9a3d5dca2eebe755d7bb298e11bdaa04717d91f6fa3c9d1fd3ded077c52c064",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36073",
+              "passage": "design",
+              "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe"
+            },
+            {
+              "document": "nber-36073",
+              "passage": "results",
+              "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural counterfactuals, not reduced-form treatment effects"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete paper, model, GMM design, counterfactual tables and robustness discussion; checked C$ units and annual denominators."
+          }
+        },
+        {
+          "id": "mechanism-map",
+          "sha256": "8e6c28d123ddfca89cd82f56cd379240d3a4bc3d61cf6ed20162ba1cdae75117",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36073",
+              "passage": "design",
+              "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe"
+            },
+            {
+              "document": "nber-36073",
+              "passage": "results",
+              "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural counterfactuals, not reduced-form treatment effects"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete paper, model, GMM design, counterfactual tables and robustness discussion; checked C$ units and annual denominators."
+          }
+        },
+        {
+          "id": "estimation-desk",
+          "sha256": "5c22f2082176f4e81150417e98a2ddf9469592cea48537fecb4b2698d1367e81",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-reconstruction",
+          "evidence": [
+            {
+              "document": "nber-36073",
+              "passage": "design",
+              "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe"
+            },
+            {
+              "document": "nber-36073",
+              "passage": "results",
+              "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe"
+            }
+          ],
+          "mapping": "The equation, terms, interpretation and assumption were checked against the cited complete-text model or empirical design; adapted notation is labeled and no estimate is invented.",
+          "claims": [],
+          "qualifications": [
+            "Structural counterfactuals, not reduced-form treatment effects"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "The full model, Alberta design, GMM system and counterfactuals were reviewed; the adapted exposure equation isolates state-contingent load minus fixed forward quantity."
+          },
+          "mathematics": {
+            "derivation": "The full model, Alberta design, GMM system and counterfactuals were reviewed; the adapted exposure equation isolates state-contingent load minus fixed forward quantity.",
+            "omissions": [
+              "The displayed relation isolates one source-supported mechanism rather than reproducing the paper’s complete model or estimating system.",
+              "Fixed effects, controls, equilibrium conditions and sampling details remain in the cited full text and accompanying prose."
+            ],
+            "notation": [
+              {
+                "symbol": "Displayed symbols",
+                "meaning": "Editorial shorthand defined directly below the equation",
+                "sourceMeaning": "Adapted notation; no claim of source-symbol equivalence"
+              }
+            ]
+          }
+        },
+        {
+          "id": "analysis-03",
+          "sha256": "badc2b490481237adb6aea5726a7d2cbc64f9e36ef832b2a3f29072542f9f0e2",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36073",
+              "passage": "design",
+              "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe"
+            },
+            {
+              "document": "nber-36073",
+              "passage": "results",
+              "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural counterfactuals, not reduced-form treatment effects"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete paper, model, GMM design, counterfactual tables and robustness discussion; checked C$ units and annual denominators."
+          }
+        },
+        {
+          "id": "research-note",
+          "sha256": "70d093c4eeb02b197adac96c1bdba651708b091a7e4aff2ea9ef2c6d1ee21010",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36073",
+              "passage": "design",
+              "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe"
+            },
+            {
+              "document": "nber-36073",
+              "passage": "results",
+              "sha256": "cd5475dcbf6eeb73e17b450af0af0fe68e57273e8fd66be98a63a10eae98dffe"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural counterfactuals, not reduced-form treatment effects"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete paper, model, GMM design, counterfactual tables and robustness discussion; checked C$ units and annual denominators."
+          }
+        }
+      ]
+    },
+    "2026-12-04-household-energy": {
+      "edition": "2026-12-04",
+      "historical": false,
+      "title": "Energy Price Shocks Expose Unequal Capacity to Adjust",
+      "components": [
+        {
+          "id": "entry-head",
+          "sha256": "68da116a2761a0221d6a69c6132e225a274d873cb913e615d53fa9f021501211",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "design",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            },
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "results",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Finnish crisis setting and matched parallel-trends assumptions retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete working paper, event-study design, full result tables, heterogeneity and bankruptcy placebo; preserved published-versus-working-paper provenance."
+          }
+        },
+        {
+          "id": "reading-deck",
+          "sha256": "858d052d31a513abbbab58d14866cd3cfe6a2edff81a6169e39a2f9dd82effe6",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "design",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            },
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "results",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Finnish crisis setting and matched parallel-trends assumptions retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete working paper, event-study design, full result tables, heterogeneity and bankruptcy placebo; preserved published-versus-working-paper provenance."
+          }
+        },
+        {
+          "id": "finding",
+          "sha256": "858d052d31a513abbbab58d14866cd3cfe6a2edff81a6169e39a2f9dd82effe6",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "design",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            },
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "results",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Finnish crisis setting and matched parallel-trends assumptions retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete working paper, event-study design, full result tables, heterogeneity and bankruptcy placebo; preserved published-versus-working-paper provenance."
+          }
+        },
+        {
+          "id": "analysis-01",
+          "sha256": "7aaf324aafd5586671a2ec8c36f9219b2374fcb285555107f381f20bbdf242b1",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "design",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            },
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "results",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Finnish crisis setting and matched parallel-trends assumptions retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete working paper, event-study design, full result tables, heterogeneity and bankruptcy placebo; preserved published-versus-working-paper provenance."
+          }
+        },
+        {
+          "id": "ll-argument",
+          "sha256": "2336dbdf8e21ddcceff2afa9cbb91c835c558cef1c36da081473b84d9d54a93b",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "design",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            },
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "results",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Finnish crisis setting and matched parallel-trends assumptions retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete working paper, event-study design, full result tables, heterogeneity and bankruptcy placebo; preserved published-versus-working-paper provenance."
+          }
+        },
+        {
+          "id": "incidence-ledger",
+          "sha256": "c6ea3716f4ac8c2cdd89a6c5cda448614ad7ddb7b3bab727232287f9732d015c",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "design",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            },
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "results",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Finnish crisis setting and matched parallel-trends assumptions retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete working paper, event-study design, full result tables, heterogeneity and bankruptcy placebo; preserved published-versus-working-paper provenance."
+          }
+        },
+        {
+          "id": "analysis-02",
+          "sha256": "0ebeddf80e2a650da01d9b817dc84d8e507c23b5668e3f9f8ed041de1c5e4c72",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "design",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            },
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "results",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Finnish crisis setting and matched parallel-trends assumptions retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete working paper, event-study design, full result tables, heterogeneity and bankruptcy placebo; preserved published-versus-working-paper provenance."
+          }
+        },
+        {
+          "id": "economic-figures",
+          "sha256": "0682cf758fca88da178f1663bc45ae3f88b79c5fc4a6d54b74bd34a14746cb4a",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "design",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            },
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "results",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Finnish crisis setting and matched parallel-trends assumptions retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete working paper, event-study design, full result tables, heterogeneity and bankruptcy placebo; preserved published-versus-working-paper provenance."
+          }
+        },
+        {
+          "id": "estimation-desk",
+          "sha256": "c69819a97f1b483d6b02faebff2e804d373e316ce7e24552fc5494cc9bf988df",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-reconstruction",
+          "evidence": [
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "design",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            },
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "results",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            }
+          ],
+          "mapping": "The equation, terms, interpretation and assumption were checked against the cited complete-text model or empirical design; adapted notation is labeled and no estimate is invented.",
+          "claims": [],
+          "qualifications": [
+            "Finnish crisis setting and matched parallel-trends assumptions retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "The complete matched event-study and IV design was reviewed; the schematic identifies contract-expiration-predicted price separately from heterogeneous household outcomes."
+          },
+          "mathematics": {
+            "derivation": "The complete matched event-study and IV design was reviewed; the schematic identifies contract-expiration-predicted price separately from heterogeneous household outcomes.",
+            "omissions": [
+              "The displayed relation isolates one source-supported mechanism rather than reproducing the paper’s complete model or estimating system.",
+              "Fixed effects, controls, equilibrium conditions and sampling details remain in the cited full text and accompanying prose."
+            ],
+            "notation": [
+              {
+                "symbol": "Displayed symbols",
+                "meaning": "Editorial shorthand defined directly below the equation",
+                "sourceMeaning": "Adapted notation; no claim of source-symbol equivalence"
+              }
+            ]
+          }
+        },
+        {
+          "id": "research-note",
+          "sha256": "67f119dcc9ac9fff2d060f8e5cf455eb3e5a95047a67180d12091c4bed5cd3e0",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "design",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            },
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "results",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Finnish crisis setting and matched parallel-trends assumptions retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete working paper, event-study design, full result tables, heterogeneity and bankruptcy placebo; preserved published-versus-working-paper provenance."
+          }
+        },
+        {
+          "id": "analysis-03",
+          "sha256": "8f119c85556d3ec4f0c914e7dc6be35cdd448511d705379cdafedfb0dc10ace3",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "design",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            },
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "results",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Finnish crisis setting and matched parallel-trends assumptions retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete working paper, event-study design, full result tables, heterogeneity and bankruptcy placebo; preserved published-versus-working-paper provenance."
+          }
+        },
+        {
+          "id": "heron-h-2026-12-04-adjustment",
+          "sha256": "bb6a5052e5a2e1b52a0b4d0d911304f000791f3fe29b21b0773c8349eba25afe",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "design",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            },
+            {
+              "document": "ceepr-household-2025-08",
+              "passage": "results",
+              "sha256": "c2da9766b2a7d20c00c48279a8f1bd2aa07b03a6964e1d49898593d2633584c0"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Finnish crisis setting and matched parallel-trends assumptions retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete working paper, event-study design, full result tables, heterogeneity and bankruptcy placebo; preserved published-versus-working-paper provenance."
+          }
+        }
+      ]
+    },
+    "2026-12-04-urban-trees": {
+      "edition": "2026-12-04",
+      "historical": false,
+      "title": "Urban Trees Are Capitalized Before Their Cooling Is Counted",
+      "components": [
+        {
+          "id": "entry-head",
+          "sha256": "e2d8863a18992bdb5b7a416d0d183c9ec47a3c1a326f44cb02328a5d1c30dc24",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-32063",
+              "passage": "design",
+              "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790"
+            },
+            {
+              "document": "nber-32063",
+              "passage": "results",
+              "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Instrument exclusion restriction and local external validity retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete revised working paper, IV design, balance and pretrend checks, property and energy estimates; preserved bundled-value limits."
+          }
+        },
+        {
+          "id": "reading-deck",
+          "sha256": "58c149075f01ed2c335c028a8f3f130cbb4ee6329a0aeccdf2acb57d5ff7cee3",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-32063",
+              "passage": "design",
+              "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790"
+            },
+            {
+              "document": "nber-32063",
+              "passage": "results",
+              "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Instrument exclusion restriction and local external validity retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete revised working paper, IV design, balance and pretrend checks, property and energy estimates; preserved bundled-value limits."
+          }
+        },
+        {
+          "id": "finding",
+          "sha256": "58c149075f01ed2c335c028a8f3f130cbb4ee6329a0aeccdf2acb57d5ff7cee3",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-32063",
+              "passage": "design",
+              "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790"
+            },
+            {
+              "document": "nber-32063",
+              "passage": "results",
+              "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Instrument exclusion restriction and local external validity retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete revised working paper, IV design, balance and pretrend checks, property and energy estimates; preserved bundled-value limits."
+          }
+        },
+        {
+          "id": "economic-figures",
+          "sha256": "c4e4726c77aed99bf906fbf84c4bfff67d476433b49e8d8a405eac7c48bc74da",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-32063",
+              "passage": "design",
+              "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790"
+            },
+            {
+              "document": "nber-32063",
+              "passage": "results",
+              "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Instrument exclusion restriction and local external validity retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete revised working paper, IV design, balance and pretrend checks, property and energy estimates; preserved bundled-value limits."
+          }
+        },
+        {
+          "id": "analysis-01",
+          "sha256": "07e748ddfc3e510d99ac26b1bd1001acb3459e7ef6f1dde98dcff118dad40e42",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-32063",
+              "passage": "design",
+              "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790"
+            },
+            {
+              "document": "nber-32063",
+              "passage": "results",
+              "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Instrument exclusion restriction and local external validity retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete revised working paper, IV design, balance and pretrend checks, property and energy estimates; preserved bundled-value limits."
+          }
+        },
+        {
+          "id": "ll-argument",
+          "sha256": "e250207dc5aa897ee268c90ff0408672e6d4272f595fa31b708f8e56ca8628f2",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-32063",
+              "passage": "design",
+              "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790"
+            },
+            {
+              "document": "nber-32063",
+              "passage": "results",
+              "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Instrument exclusion restriction and local external validity retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete revised working paper, IV design, balance and pretrend checks, property and energy estimates; preserved bundled-value limits."
+          }
+        },
+        {
+          "id": "analysis-02",
+          "sha256": "dc3b920c90862739f3a62830fdac310d5f55e523935349acec8a198004bf7559",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-32063",
+              "passage": "design",
+              "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790"
+            },
+            {
+              "document": "nber-32063",
+              "passage": "results",
+              "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Instrument exclusion restriction and local external validity retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete revised working paper, IV design, balance and pretrend checks, property and energy estimates; preserved bundled-value limits."
+          }
+        },
+        {
+          "id": "assumption-test",
+          "sha256": "ef87d3d1215b96b55cb43990707eb2fefa4591d23b06bb71cb16dce22233806c",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-32063",
+              "passage": "design",
+              "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790"
+            },
+            {
+              "document": "nber-32063",
+              "passage": "results",
+              "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Instrument exclusion restriction and local external validity retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete revised working paper, IV design, balance and pretrend checks, property and energy estimates; preserved bundled-value limits."
+          }
+        },
+        {
+          "id": "estimation-desk",
+          "sha256": "2cde01c38d3a74c2043e00809b3eafd232755511a824690a937f67df55a58c4a",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-reconstruction",
+          "evidence": [
+            {
+              "document": "nber-32063",
+              "passage": "design",
+              "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790"
+            },
+            {
+              "document": "nber-32063",
+              "passage": "results",
+              "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790"
+            }
+          ],
+          "mapping": "The equation, terms, interpretation and assumption were checked against the cited complete-text model or empirical design; adapted notation is labeled and no estimate is invented.",
+          "claims": [],
+          "qualifications": [
+            "Instrument exclusion restriction and local external validity retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "The complete revised working paper, first stage, balance, pretrends and outcome models were reviewed; the schematic preserves the ash-exposure exclusion restriction."
+          },
+          "mathematics": {
+            "derivation": "The complete revised working paper, first stage, balance, pretrends and outcome models were reviewed; the schematic preserves the ash-exposure exclusion restriction.",
+            "omissions": [
+              "The displayed relation isolates one source-supported mechanism rather than reproducing the paper’s complete model or estimating system.",
+              "Fixed effects, controls, equilibrium conditions and sampling details remain in the cited full text and accompanying prose."
+            ],
+            "notation": [
+              {
+                "symbol": "Displayed symbols",
+                "meaning": "Editorial shorthand defined directly below the equation",
+                "sourceMeaning": "Adapted notation; no claim of source-symbol equivalence"
+              }
+            ]
+          }
+        },
+        {
+          "id": "analysis-03",
+          "sha256": "4c5ae2fa150c6a840bd99bf7cfb8ece3123410b869fb9c344e523e9121d1ba2b",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-32063",
+              "passage": "design",
+              "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790"
+            },
+            {
+              "document": "nber-32063",
+              "passage": "results",
+              "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Instrument exclusion restriction and local external validity retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete revised working paper, IV design, balance and pretrend checks, property and energy estimates; preserved bundled-value limits."
+          }
+        },
+        {
+          "id": "research-note",
+          "sha256": "487fa19fe87eeb41f09184d9367cb6d3b29c411917d89e1bfc67f53b91cc3b89",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-32063",
+              "passage": "design",
+              "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790"
+            },
+            {
+              "document": "nber-32063",
+              "passage": "results",
+              "sha256": "b5bb3e7ec1189225e9a7265287ea2227a7bca9e943faed06dccb9e07f644e790"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Instrument exclusion restriction and local external validity retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete revised working paper, IV design, balance and pretrend checks, property and energy estimates; preserved bundled-value limits."
+          }
+        }
+      ]
+    },
+    "2026-12-04-nitrogen-surplus": {
+      "edition": "2026-12-04",
+      "historical": false,
+      "title": "Nitrogen Replenishment Shaped the Geography of Surplus",
+      "components": [
+        {
+          "id": "entry-head",
+          "sha256": "f88eb26265c2cf0b7b3cdb35382a882a4250292d3f25198cd63e838b31ed5f2e",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36062",
+              "passage": "framework",
+              "sha256": "776538902017d2254aa40332035982ccfcfd0b3d0f72b247af23e724a99defc8"
+            },
+            {
+              "document": "nber-36062",
+              "passage": "results",
+              "sha256": "776538902017d2254aa40332035982ccfcfd0b3d0f72b247af23e724a99defc8"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Historical accounting and classification uncertainty retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete 76-page historical synthesis, classifications, tables and conclusion; treated mappings as descriptive historical accounting rather than causal estimates."
+          }
+        },
+        {
+          "id": "reading-deck",
+          "sha256": "c3523f2a5c3442e5d98bd57c0a4842b9cab733182188f8bf03b754646e55971a",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36062",
+              "passage": "framework",
+              "sha256": "776538902017d2254aa40332035982ccfcfd0b3d0f72b247af23e724a99defc8"
+            },
+            {
+              "document": "nber-36062",
+              "passage": "results",
+              "sha256": "776538902017d2254aa40332035982ccfcfd0b3d0f72b247af23e724a99defc8"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Historical accounting and classification uncertainty retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete 76-page historical synthesis, classifications, tables and conclusion; treated mappings as descriptive historical accounting rather than causal estimates."
+          }
+        },
+        {
+          "id": "finding",
+          "sha256": "c3523f2a5c3442e5d98bd57c0a4842b9cab733182188f8bf03b754646e55971a",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36062",
+              "passage": "framework",
+              "sha256": "776538902017d2254aa40332035982ccfcfd0b3d0f72b247af23e724a99defc8"
+            },
+            {
+              "document": "nber-36062",
+              "passage": "results",
+              "sha256": "776538902017d2254aa40332035982ccfcfd0b3d0f72b247af23e724a99defc8"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Historical accounting and classification uncertainty retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete 76-page historical synthesis, classifications, tables and conclusion; treated mappings as descriptive historical accounting rather than causal estimates."
+          }
+        },
+        {
+          "id": "analysis-01",
+          "sha256": "f2ea0f08b9f7e73a341e160390bb2ce98b63176d3bdd1c70a838ba5fb681ff0a",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36062",
+              "passage": "framework",
+              "sha256": "776538902017d2254aa40332035982ccfcfd0b3d0f72b247af23e724a99defc8"
+            },
+            {
+              "document": "nber-36062",
+              "passage": "results",
+              "sha256": "776538902017d2254aa40332035982ccfcfd0b3d0f72b247af23e724a99defc8"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Historical accounting and classification uncertainty retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete 76-page historical synthesis, classifications, tables and conclusion; treated mappings as descriptive historical accounting rather than causal estimates."
+          }
+        },
+        {
+          "id": "ll-argument",
+          "sha256": "17e59d842f8d1df3ee753d06c394f8027fa90a6dfecc4bac566520c646670069",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36062",
+              "passage": "framework",
+              "sha256": "776538902017d2254aa40332035982ccfcfd0b3d0f72b247af23e724a99defc8"
+            },
+            {
+              "document": "nber-36062",
+              "passage": "results",
+              "sha256": "776538902017d2254aa40332035982ccfcfd0b3d0f72b247af23e724a99defc8"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Historical accounting and classification uncertainty retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete 76-page historical synthesis, classifications, tables and conclusion; treated mappings as descriptive historical accounting rather than causal estimates."
+          }
+        },
+        {
+          "id": "analysis-02",
+          "sha256": "6b9e9e6e771eb8008f6796483d791dec0932d1b58687fd4950f06a9337274b70",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36062",
+              "passage": "framework",
+              "sha256": "776538902017d2254aa40332035982ccfcfd0b3d0f72b247af23e724a99defc8"
+            },
+            {
+              "document": "nber-36062",
+              "passage": "results",
+              "sha256": "776538902017d2254aa40332035982ccfcfd0b3d0f72b247af23e724a99defc8"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Historical accounting and classification uncertainty retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete 76-page historical synthesis, classifications, tables and conclusion; treated mappings as descriptive historical accounting rather than causal estimates."
+          }
+        },
+        {
+          "id": "long-view",
+          "sha256": "c424f7f6931b02c670e27b149a36537b2733a724647ca3d6be66543d22bbdfe8",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36062",
+              "passage": "framework",
+              "sha256": "776538902017d2254aa40332035982ccfcfd0b3d0f72b247af23e724a99defc8"
+            },
+            {
+              "document": "nber-36062",
+              "passage": "results",
+              "sha256": "776538902017d2254aa40332035982ccfcfd0b3d0f72b247af23e724a99defc8"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Historical accounting and classification uncertainty retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete 76-page historical synthesis, classifications, tables and conclusion; treated mappings as descriptive historical accounting rather than causal estimates."
+          }
+        },
+        {
+          "id": "economic-figures",
+          "sha256": "4322220bebf43f1e31cd8c8aa3670d619f18b5732404ef273aeaff40e89ba2bb",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36062",
+              "passage": "framework",
+              "sha256": "776538902017d2254aa40332035982ccfcfd0b3d0f72b247af23e724a99defc8"
+            },
+            {
+              "document": "nber-36062",
+              "passage": "results",
+              "sha256": "776538902017d2254aa40332035982ccfcfd0b3d0f72b247af23e724a99defc8"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Historical accounting and classification uncertainty retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete 76-page historical synthesis, classifications, tables and conclusion; treated mappings as descriptive historical accounting rather than causal estimates."
+          }
+        },
+        {
+          "id": "research-note",
+          "sha256": "f6d3ed8e649560b3111982af3d5154ad217bbbe5a8595a9f78bbc48ea524bdbd",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36062",
+              "passage": "framework",
+              "sha256": "776538902017d2254aa40332035982ccfcfd0b3d0f72b247af23e724a99defc8"
+            },
+            {
+              "document": "nber-36062",
+              "passage": "results",
+              "sha256": "776538902017d2254aa40332035982ccfcfd0b3d0f72b247af23e724a99defc8"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Historical accounting and classification uncertainty retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete 76-page historical synthesis, classifications, tables and conclusion; treated mappings as descriptive historical accounting rather than causal estimates."
+          }
+        },
+        {
+          "id": "analysis-03",
+          "sha256": "3bf08a10cd0a46aeb88015a03aeeb0e975b9ac4153466e20234d26584e6f60f2",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36062",
+              "passage": "framework",
+              "sha256": "776538902017d2254aa40332035982ccfcfd0b3d0f72b247af23e724a99defc8"
+            },
+            {
+              "document": "nber-36062",
+              "passage": "results",
+              "sha256": "776538902017d2254aa40332035982ccfcfd0b3d0f72b247af23e724a99defc8"
+            }
+          ],
+          "mapping": "The component was checked against the cited full-text passages; source-reported results, model implications and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Historical accounting and classification uncertainty retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-04",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete 76-page historical synthesis, classifications, tables and conclusion; treated mappings as descriptive historical accounting rather than causal estimates."
+          }
+        }
+      ]
     }
   },
-  "reviewed": "2026-11-27"
+  "reviewed": "2026-12-04"
 }

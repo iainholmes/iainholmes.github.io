@@ -309,6 +309,51 @@
           "sourceUrl": "https://openknowledge.worldbank.org/server/api/core/bitstreams/3ee57097-4228-4ef8-a464-34211e4dfd0b/content"
         }
       ]
+    },
+    "2026-12-04": {
+      "reviewedOn": "2026-12-04",
+      "readings": [
+        "2026-12-04-carbon-offsets",
+        "2026-12-04-power-contracts",
+        "2026-12-04-household-energy",
+        "2026-12-04-urban-trees",
+        "2026-12-04-nitrogen-surplus"
+      ],
+      "synthesis": "2026-12-04-connections",
+      "revisited": [
+        "incidence",
+        "identification",
+        "hedonic-prices",
+        "counterfactual-reasoning",
+        "private-returns-social-value"
+      ],
+      "added": [
+        "contract-incompleteness"
+      ],
+      "candidates": [
+        {
+          "concept": "contract incompleteness",
+          "reading": "2026-12-04-power-contracts",
+        "reason": "The paper supplies a distinct reusable mechanism: a hedge can span price but not quantity and thereby alter market power.",
+        "decision": "add",
+        "sourceUrl": "https://www.nber.org/system/files/working_papers/w36073/w36073.pdf"
+        },
+        {
+          "concept": "dynamic incidence",
+          "reading": "2026-12-04-household-energy",
+        "reason": "Existing incidence already accommodates behavioral adjustment and unequal burdens; the reading substantively revisits it.",
+        "decision": "covered",
+        "sourceUrl": "https://ceepr.mit.edu/wp-content/uploads/2025/04/MIT-CEEPR-WP-2025-08.pdf"
+        },
+        {
+          "concept": "ecosystem-service capitalization",
+          "reading": "2026-12-04-urban-trees",
+        "reason": "Existing hedonic prices and private returns versus social value cover bundled capitalization and omitted benefits.",
+        "decision": "covered",
+        "sourceUrl": "https://www.nber.org/system/files/working_papers/w32063/w32063.pdf"
+        }
+      ],
+      "note": "Reviewed all five readings and the synthesis. Added contract incompleteness as a distinct reusable concept; existing entries cover dynamic incidence, identification, hedonic capitalization, counterfactual substitution and private versus social value."
     }
   }
 }
