@@ -9327,7 +9327,7 @@
       ],
       "layout": {
         "id": "offset-crediting-and-substitution",
-        "palette": "clay",
+        "palette": "pollen",
         "colorBasis": "Offset quality changes mitigation through the buyer’s substitution margin and the policy instrument",
         "rationale": "A source-specific native-flow arrangement keeps evidence, interpretation and limits distinct.",
         "docking": {
@@ -9742,7 +9742,7 @@
       ],
       "layout": {
         "id": "household-adjustment-capacity",
-        "palette": "oxblood",
+        "palette": "copper",
         "colorBasis": "A common price shock produces unequal welfare losses because adjustment margins differ by income",
         "rationale": "A source-specific native-flow arrangement keeps evidence, interpretation and limits distinct.",
         "docking": {
