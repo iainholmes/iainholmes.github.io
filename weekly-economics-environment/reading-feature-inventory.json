@@ -9905,6 +9905,11 @@
           "readerGuide": {
             "title": "The first stage is biological; the exclusion restriction is economic",
             "text": "Infestation supplies a sharp canopy shock, but the causal interpretation still requires initial ash placement not to proxy for different neighborhood trends or concurrent changes."
+          },
+          "mathLayout": {
+            "compact": [
+              10
+            ]
           }
         }
       ],
