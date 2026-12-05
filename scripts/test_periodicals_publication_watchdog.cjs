@@ -15,6 +15,18 @@ equal(wd.due('2026-11-09T13:45:00Z').map(x=>x.key),['fb']);
 equal(wd.due('2026-07-10T12:45:00Z').map(x=>x.key),['fb','cp']);
 equal(wd.due('2026-07-10T19:45:00Z').map(x=>x.key),['fb','cp','sp']);
 equal(wd.due('2026-11-06T13:46:00Z').map(x=>x.date),['2026-11-06','2026-11-06']);
+// Post-retry watchdog checks remain due for the original date, in EST and EDT.
+for(const [winter,summer,keys] of [
+ ['2026-11-06T15:47:00Z','2026-07-10T14:47:00Z',['fb','cp']],
+ ['2026-11-06T17:47:00Z','2026-07-10T16:47:00Z',['fb','cp']],
+ ['2026-11-07T01:47:00Z','2026-07-11T00:47:00Z',['fb','cp','sp']]
+]){
+ equal(wd.due(winter).map(x=>x.key),keys);
+ equal(wd.due(summer).map(x=>x.key),keys);
+ equal(wd.due(winter).every(x=>x.date==='2026-11-06'),true);
+ equal(wd.due(summer).every(x=>x.date==='2026-07-10'),true);
+}
+equal(wd.due('2026-11-07T15:47:00Z').map(x=>x.key),['fb']);
 equal(wd.editionHTML('<main><section class="edition" data-edition="2026-11-06"><article class="entry"></article></main>','2026-11-06').includes('article class="entry"'),true);
 equal(wd.editionHTML('<main><section class="edition" data-edition="2026-10-30"></section></main>','2026-11-06'),null);
 equal(wd.parseJSON('<script type="application/json" id="briefing-data">{"editions":[]}</script>','briefing-data').editions.length,0);
