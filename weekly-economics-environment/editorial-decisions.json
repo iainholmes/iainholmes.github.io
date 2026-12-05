@@ -8007,13 +8007,39 @@
           "title": "Write the mitigation counterfactual explicitly",
           "status": "Theoretically derived relationship · notation adapted from the complete working paper",
           "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>M</mi><mo>=</mo><mi>A</mi><mi>Q</mi><mo>+</mo><mi>R</mi><mo>−</mo><mi>D</mi></mrow></math>",
-          "terms": [["A × Q", "Expected additionality times offset quantity"], ["R − D", "Other mitigation induced minus mitigation displaced by offset use"]],
+          "terms": [
+            [
+              "A × Q",
+              "Expected additionality times offset quantity"
+            ],
+            [
+              "R − D",
+              "Other mitigation induced minus mitigation displaced by offset use"
+            ]
+          ],
           "interpretation": "The accounting identity makes the relevant counterfactual visible: an offset changes total mitigation through both true project tons and the buyer’s substitution away from other mitigation.",
           "assumption": "The formal paper supplies instrument-specific equilibrium conditions; this adapted notation is explanatory and is not an estimated registry equation.",
           "rationale": "An explicit mitigation accounting relation distinguishes project additionality from the displacement margin that drives the cap-versus-tax result.",
-          "provenance": ["https://www.nber.org/system/files/working_papers/w36071/w36071.pdf"],
-          "assessment": {"analyticalRelevance": "An explicit mitigation accounting relation distinguishes project additionality from the displacement margin that drives the cap-versus-tax result.", "evidentiarySupport": "Theoretically derived relationship · notation adapted from the complete working paper", "distinctiveness": "Defines the identifying or equilibrium object that prose alone can obscure.", "readerValue": "The accounting identity makes the relevant counterfactual visible: an offset changes total mitigation through both true project tons and the buyer’s substitution away from other mitigation.", "presentationSuitability": "estimation-desk", "informationBurden": "A bounded equation with defined terms, explicit assumptions and source-qualified status."},
-          "readerGuide": {"title": "Additionality and displacement enter the same total", "text": "The paper’s policy comparison turns on total mitigation, not credited quantity alone. This adapted relation keeps true project tons and displaced mitigation in one inspectable counterfactual."}
+          "provenance": [
+            "https://www.nber.org/system/files/working_papers/w36071/w36071.pdf"
+          ],
+          "assessment": {
+            "analyticalRelevance": "An explicit mitigation accounting relation distinguishes project additionality from the displacement margin that drives the cap-versus-tax result.",
+            "evidentiarySupport": "Theoretically derived relationship · notation adapted from the complete working paper",
+            "distinctiveness": "Defines the identifying or equilibrium object that prose alone can obscure.",
+            "readerValue": "The accounting identity makes the relevant counterfactual visible: an offset changes total mitigation through both true project tons and the buyer’s substitution away from other mitigation.",
+            "presentationSuitability": "estimation-desk",
+            "informationBurden": "A bounded equation with defined terms, explicit assumptions and source-qualified status."
+          },
+          "readerGuide": {
+            "title": "Additionality and displacement enter the same total",
+            "text": "The paper’s policy comparison turns on total mitigation, not credited quantity alone. This adapted relation keeps true project tons and displaced mitigation in one inspectable counterfactual."
+          },
+          "mathLayout": {
+            "compact": [
+              4
+            ]
+          }
         }
       ],
       "rejected": [
@@ -8189,6 +8215,11 @@
           "readerGuide": {
             "title": "Read the hedge by state, not by annual average",
             "text": "The structural result depends on the firm’s realized net position in high-load hours. A state-indexed exposure makes the missing quantity insurance visible without reproducing the full model."
+          },
+          "mathLayout": {
+            "compact": [
+              3
+            ]
           }
         }
       ],
@@ -8367,6 +8398,12 @@
           "readerGuide": {
             "title": "Expiration timing supplies price exposure, not capacity",
             "text": "The instrument addresses when households meet the common wholesale shock. It does not randomize income or flexibility, so heterogeneous responses still require an incidence interpretation."
+          },
+          "mathLayout": {
+            "compact": [
+              4,
+              8
+            ]
           }
         }
       ],
@@ -8541,7 +8578,9 @@
               10
             ],
             "compact": [
-              10
+              4,
+              10,
+              14
             ]
           }
         }

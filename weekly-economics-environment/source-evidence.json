@@ -11500,7 +11500,7 @@
         },
         {
           "id": "estimation-desk",
-          "sha256": "4608c6af3591500ec808bc1b1689f8d43c96c49754e298ec94d190f1f1186559",
+          "sha256": "aed3d77c218739336755a4c0d0eb37786e93541341922b7c90b6dce448640eb1",
           "status": "verified",
           "scope": "whole-component",
           "basis": "editorial-reconstruction",
@@ -11881,7 +11881,7 @@
         },
         {
           "id": "estimation-desk",
-          "sha256": "5c22f2082176f4e81150417e98a2ddf9469592cea48537fecb4b2698d1367e81",
+          "sha256": "d5723135af141075f023b5824543d8758e7b28ea88a87223792917281b8ad156",
           "status": "verified",
           "scope": "whole-component",
           "basis": "editorial-reconstruction",
@@ -12232,7 +12232,7 @@
         },
         {
           "id": "estimation-desk",
-          "sha256": "c69819a97f1b483d6b02faebff2e804d373e316ce7e24552fc5494cc9bf988df",
+          "sha256": "f6323379aad20c2ce4383cbafbce16211671a8fc797c6f5d2633bbad1e5f95ec",
           "status": "verified",
           "scope": "whole-component",
           "basis": "editorial-reconstruction",
@@ -12613,7 +12613,7 @@
         },
         {
           "id": "estimation-desk",
-          "sha256": "8845b39b6bad015b7a6bf0e0c13e531dcdb47085c1a85251d2828ceae9b1fb6e",
+          "sha256": "d0b4864856e94d10a9ca4299e50f854c394b82c13c61da85605b3820901976c3",
           "status": "verified",
           "scope": "whole-component",
           "basis": "editorial-reconstruction",
