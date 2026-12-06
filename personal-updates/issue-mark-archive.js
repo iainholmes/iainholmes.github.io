@@ -1549,4 +1549,1621 @@
       "recentWindow": 3
     },
     "correction": {
-      "kind": "explicit editorial artwork replaceme
+      "kind": "explicit editorial artwork replacement",
+      "authorizedOn": "2026-11-02",
+      "originalDate": "2026-11-02",
+      "originalPin": "docs/field-brief-cover-20261102/original-published-pin.json",
+      "proposal": "docs/field-brief-cover-20261102/proposal.svg",
+      "originalRelease": "2926414b6233f738795180b40a1475444b609467"
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 037: Robotics / adaptable capability\"><title>Field Brief · 037 · Robotics / adaptable capability</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><path d=\"M70 480H305V435H70Z\" fill=\"#221a14\"/><path d=\"M145 435V336L285 242L374 318\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"32\"/><circle cx=\"145\" cy=\"336\" r=\"35\" fill=\"#8a2a36\"/><circle cx=\"285\" cy=\"242\" r=\"31\" fill=\"#c5ad88\"/><path d=\"M353 300L374 318L357 354M374 318L407 305\" fill=\"none\" stroke=\"#8a2a36\" stroke-width=\"15\"/><path d=\"M362 480H540\" stroke=\"#221a14\" stroke-width=\"8\"/><path d=\"M380 450L408 393L436 450Z\" fill=\"#c5ad88\"/><circle cx=\"484\" cy=\"423\" r=\"28\" fill=\"#8a2a36\"/><path d=\"M90 172H450V255M430 234L450 255L470 234\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"7\"/><path d=\"M98 135V205M123 149V191M148 160V180\" stroke=\"#8a2a36\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 037 / 2026-11-02</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Robotics / adaptable capability</text></g></svg>"
+  },
+  "fb:2026-11-03": {
+    "key": "fb",
+    "date": "2026-11-03",
+    "no": "038",
+    "identity": "Field Brief",
+    "theme": "complements",
+    "framing": "U.S. intelligence coordination slows across agencies and Congress. Marvell makes a $115 billion optical-connectivity bet, while Europe measures climate risk across infrastructure systems. Voters decide more than 140 state and territorial measures, and an existing Raleigh data-center expansion exposes the limits of a temporary pause. Different decisions, common limits These five developments do not form one policy story. They do show different limits on formal authority: intelligence structures depend on cooperation, mergers on execution and approval, resilience plans on investment, ballot mandates on implementation, and moratoriums on their legal scope. The next evidence is specific in each case: joint intelligence production, merger review and integration, infrastructure stress tests, certified ballot results, and Raleigh's pending-application record and final ordinance.",
+    "version": 6,
+    "subject": "capacity",
+    "composition": "spread-long-section-control-loop-coupled-grid",
+    "signature": "issue:spread-long-section-control-loop-coupled-grid",
+    "phrase": "Intelligence / commitments & use",
+    "seed": 3553333032,
+    "geometry": "<g transform=\"translate(70 110) scale(1.75)\"><path d=\"M15 70V22H78V70H50\" fill=\"none\" stroke=\"$ink\" stroke-width=\"9\"/><circle cx=\"50\" cy=\"70\" r=\"19\" fill=\"$accent\"/><path d=\"M50 45V12M34 28L50 12L66 28\" fill=\"none\" stroke=\"$support\" stroke-width=\"6\"/></g><g transform=\"translate(265 270) scale(2.75)\"><path d=\"M5 10H40V90H5ZM60 10H95V90H60Z\" fill=\"$ink\"/><path d=\"M40 32H60M40 68H60\" stroke=\"$accent\" stroke-width=\"10\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "capacity",
+        "storyNumbers": [
+          "01"
+        ],
+        "score": 25
+      },
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "02",
+          "03"
+        ],
+        "score": 16
+      },
+      {
+        "concept": "risk",
+        "storyNumbers": [
+          "03"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [
+          "05"
+        ],
+        "score": 3
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 37,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 038: Intelligence / commitments &amp; use\"><title>Field Brief · 038 · Intelligence / commitments &amp; use</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(70 110) scale(1.75)\"><path d=\"M15 70V22H78V70H50\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><circle cx=\"50\" cy=\"70\" r=\"19\" fill=\"#8a2a36\"/><path d=\"M50 45V12M34 28L50 12L66 28\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"6\"/></g><g transform=\"translate(265 270) scale(2.75)\"><path d=\"M5 10H40V90H5ZM60 10H95V90H60Z\" fill=\"#221a14\"/><path d=\"M40 32H60M40 68H60\" stroke=\"#8a2a36\" stroke-width=\"10\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 038 / 2026-11-03</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Intelligence / commitments &amp; use</text></g></svg>"
+  },
+  "fb:2026-11-04": {
+    "key": "fb",
+    "date": "2026-11-04",
+    "no": "039",
+    "identity": "Field Brief",
+    "theme": "change",
+    "framing": "Democrats win both chambers of Congress, while North Carolina’s state House also changes hands in unofficial returns. Tencent tests training-data limits for an open model, California adopts long-horizon insurer supervision, and new labor data show more vacancies with fewer layoffs. Five outcomes, different implementation tests These developments do not form one policy trend. The election results change formal authority; Tencent’s safeguards remain company-tested claims; California’s rule creates a supervisory process; and JOLTS measures labor-market flows rather than future hiring. The next evidence is correspondingly different: certified margins and chamber organization, independent model evaluations, insurer filings and supervisory action, and the October payroll and turnover releases.",
+    "version": 6,
+    "subject": "risk",
+    "composition": "spread-unequal-dialogue-exposure-gradient-staffed-bench",
+    "signature": "issue:spread-unequal-dialogue-exposure-gradient-staffed-bench",
+    "phrase": "Congressional / productive capacity",
+    "seed": 3400494669,
+    "geometry": "<g transform=\"translate(65 115) scale(3.15)\"><path d=\"M8 90L50 8L92 90Z\" fill=\"$ink\"/><path d=\"M25 72H75M35 53H65\" stroke=\"$paper\" stroke-width=\"6\"/><circle cx=\"80\" cy=\"20\" r=\"11\" fill=\"$accent\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M5 57H95V68H5ZM16 68V96M84 68V96\" fill=\"$ink\" stroke=\"$ink\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"22\" r=\"16\" fill=\"$accent\"/><path d=\"M31 54V44Q50 29 69 44V54Z\" fill=\"$support\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "risk",
+        "storyNumbers": [
+          "03"
+        ],
+        "score": 13
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 12
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [
+          "02"
+        ],
+        "score": 3
+      },
+      {
+        "concept": "labor",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 38,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 039: Congressional / productive capacity\"><title>Field Brief · 039 · Congressional / productive capacity</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 115) scale(3.15)\"><path d=\"M8 90L50 8L92 90Z\" fill=\"#221a14\"/><path d=\"M25 72H75M35 53H65\" stroke=\"#f1e6d0\" stroke-width=\"6\"/><circle cx=\"80\" cy=\"20\" r=\"11\" fill=\"#8a2a36\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M5 57H95V68H5ZM16 68V96M84 68V96\" fill=\"#221a14\" stroke=\"#221a14\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"22\" r=\"16\" fill=\"#8a2a36\"/><path d=\"M31 54V44Q50 29 69 44V54Z\" fill=\"#c5ad88\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 039 / 2026-11-04</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Congressional / productive capacity</text></g></svg>"
+  },
+  "fb:2026-11-05": {
+    "key": "fb",
+    "date": "2026-11-05",
+    "no": "040",
+    "identity": "Field Brief",
+    "theme": "change",
+    "framing": "SpaceX commits to terrestrial 5G equipment, CVS plans to divide its pharmacy and health-services businesses, and Turkey's renewable buildout still leaves coal dominant. Wake and Raleigh voters authorize more than $1 billion in capital bonds, while new productivity data clarify the U.S. cost picture. Implementation is the common test, not a common policy direction These stories do not describe one trend. SpaceX and CVS are proposed corporate strategies; Turkey's power mix is an observed transition constraint; the Wake and Raleigh votes authorize public borrowing; and the productivity release measures economy-wide efficiency and labor costs. The evidence to watch is correspondingly different: deployed cell sites and service terms, separation filings and contracts, fossil generation displaced rather than renewable capacity added, bond issuance and completed projects, and revised productivity and unit-cost data.",
+    "version": 6,
+    "subject": "infrastructure",
+    "composition": "spread-facing-measures-trunk-branches-control-loop",
+    "signature": "issue:spread-facing-measures-trunk-branches-control-loop",
+    "phrase": "Technology / feedback",
+    "seed": 1778751195,
+    "geometry": "<g transform=\"translate(60 175) scale(2.4)\"><path d=\"M15 90V15H90M15 50H70V90M50 15V35\" fill=\"none\" stroke=\"$ink\" stroke-width=\"10\"/><circle cx=\"70\" cy=\"90\" r=\"9\" fill=\"$accent\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M15 70V22H78V70H50\" fill=\"none\" stroke=\"$ink\" stroke-width=\"9\"/><circle cx=\"50\" cy=\"70\" r=\"19\" fill=\"$accent\"/><path d=\"M50 45V12M34 28L50 12L66 28\" fill=\"none\" stroke=\"$support\" stroke-width=\"6\"/></g><path d=\"M315 100V500\" stroke=\"$support\" stroke-width=\"5\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "01"
+        ],
+        "score": 25
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [
+          "04"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "labor",
+        "storyNumbers": [
+          "05"
+        ],
+        "score": 3
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "risk",
+        "storyNumbers": [
+          "02"
+        ],
+        "score": 1
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 39,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 040: Technology / feedback\"><title>Field Brief · 040 · Technology / feedback</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(60 175) scale(2.4)\"><path d=\"M15 90V15H90M15 50H70V90M50 15V35\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"10\"/><circle cx=\"70\" cy=\"90\" r=\"9\" fill=\"#8a2a36\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M15 70V22H78V70H50\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><circle cx=\"50\" cy=\"70\" r=\"19\" fill=\"#8a2a36\"/><path d=\"M50 45V12M34 28L50 12L66 28\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"6\"/></g><path d=\"M315 100V500\" stroke=\"#c5ad88\" stroke-width=\"5\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 040 / 2026-11-05</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Technology / feedback</text></g></svg>"
+  },
+  "cp:2026-11-06": {
+    "version": 4,
+    "key": "cp",
+    "date": "2026-11-06",
+    "no": "015",
+    "identity": "The Workbook",
+    "theme": "change",
+    "subject": "identification",
+    "composition": "paired-comparison",
+    "signature": "workbook:paired-comparison",
+    "phrase": "Comparisons & evidence",
+    "seed": 4234942621,
+    "framing": "Econometrics A researcher estimates a simple linear model of earnings on schooling. In one dataset, earnings are measured with classical mean-zero error independent of true schooling and the structural disturbance. In another, schooling is measured with classical additive error independent of true schooling and earnings. Assume the standard simple-regression conditions. Which statements are defensible? Errors-in-variables Attenuation bias Outcome measurement versus regressor measurement (A), (C), and (D) are correct. With independently mismeasured earnings, the extra outcome noise enters the composite disturbance but remains orthogonal to true schooling, so the slope remains consistent under the maintained assumptions, usually with lower precision. With observed schooling X * = X + u , the simple-regression probability limit is β Var( X )/[Var( X ) + Var( u )], producing attenuation for a positive β. Thus (B) confuses dependent-variable error with regressor error. A larger sample shrinks sampling uncertainty around the biased probability limit; it does not change that limit. Microeconomics A risk-neutral employee chooses high or low effort. A project succeeds with probability 0.7 under high effort and 0.2 under low effort. High effort costs the employee $12; low effort costs nothing. The contract pays a bonus b only on success, and the employee otherwise receives the same fixed wage. What is the smallest success bonus that weakly induces high effort? Moral hazard Incentive compatibility Success-contingent contracts (C) is correct. The employee's incentive constraint is 0.7 b − 12 ≥ 0.2 b , equivalently 0.5 b ≥ 12. The smallest weakly incentive-compatible bonus is therefore $24. The comparison concerns the incremental chance of a bonus. If the employer requires strictly preferred high effort rather than weak indifference, the bonus must be slightly greater than $24; participation and employer-profit constraints would have to be checked separately. Macroeconomics Consider an economy in which the price of imported consumer goods rises 20%, while the prices of domestically produced final goods and services remain fixed. Assume the import price change affects the household consumption basket but does not immediately change domestic output prices. Which statements are correct? CPI versus GDP deflator Imported inflation Consumer purchasing power (A) and (C) are correct. An imported good can raise the CPI because the CPI includes consumer purchases of imports; its contribution depends on expenditure weights and substitution/index conventions. The GDP deflator reflects prices of domestically produced output and does not directly include imported final goods. A higher imported-consumption price can therefore reduce what households can purchase with given nominal income even if domestic output prices are unchanged. (B) incorrectly treats imports as domestic production, and (D) ignores the rest of the consumer basket. Environmental economics Two irrigators withdraw water from a common groundwater aquifer. At the current margin, an extra unit withdrawn by one irrigator imposes $15 of higher pumping costs on the other irrigator today and $25 of additional present-value future depletion damages on other users. These damages are not privately internalized; there are no other marginal external effects. What per-unit extraction charge would align the private marginal decision with social marginal cost at this margin? Common-pool groundwater Dynamic extraction externality Marginal external cost (C) is correct. The marginal external cost of the extra withdrawal is $15 in contemporaneous costs imposed on the other irrigator plus $25 in present-value future depletion damages: $40 per unit. A charge at that margin adds the omitted social costs to the private marginal extraction cost. Whether a constant $40 charge is optimal at other quantities depends on how the marginal external damages evolve with extraction and the aquifer stock. This exercise is illustrative, not an empirical estimate for a specific aquifer. Causal inference A school intervention is evaluated with two-stage randomization: schools are assigned different invitation saturations, and students are randomized to invitations within schools. An invited student's behavior may affect classmates. Which statements are defensible under a specified within-school exposure mapping and no cross-school interference? Partial interference Two-stage randomization Direct and spillover effects (A), (B), and (D) are correct. Peer effects violate individual-level no-interference. Under partial interference, valid exposure mapping, known assignment probabilities and the maintained design, untreated students under different saturation assignments can identify an indirect or spillover contrast. A naive pooled treated–control comparison may mix own-treatment and peer-exposure contrasts, so (C) is false. Because saturation is randomized by school, uncertainty for saturation effects must account for the appropriate assignment level and dependence structure. Statistics & inference An equivalence study prespecifies a clinically meaningful equivalence interval from −2 to +2 units. Its 90% confidence interval for the mean treatment difference is [−1.1, 1.5]. Under the usual two one-sided tests (TOST) procedure at a 5% significance level, the data establish equivalence within the prespecified margin. True or false? Equivalence testing TOST Interval hypotheses True. Under the standard TOST–confidence-interval correspondence, equivalence at α = 0.05 is established if the entire two-sided 90% confidence interval lies strictly within (−2, 2). Here −1.1 is greater than −2, and 1.5 is less than 2, so both one-sided tests reject their relevant non-equivalence nulls. This is evidence of equivalence under the chosen margin and assumptions, not proof that the treatment effect is exactly zero. Resource economics A travel-cost recreation model with linear marginal utility of income α = 0.002 per dollar and multinomial logit choice reports inclusive-value terms Σ exp( V j ) of 2.0 before an access improvement and 2.4 afterward, with the same choice set definition (including any outside option). Holding the income coefficient fixed, what is the approximate per-person compensating-variation gain? Random utility welfare Log-sum compensating variation Recreation access valuation (B) is correct. The log-sum change is ln(2.4) − ln(2.0) = ln(1.2) ≈ 0.182322 utility units. Dividing by α = 0.002 utility units per dollar gives about $91.16 per person. The formula assumes a consistent choice set, the standard extreme-value logit setup and linear marginal utility of income. Raw exponential-sum differences in (A) and (C) are not the log-sum welfare change; (D) has no valid welfare derivation. Empirical research design An observational study estimates whether a drinking-water treatment investment changes a later health outcome. Wealthier water systems may both invest earlier and serve populations with different baseline health risks. Investigators propose a negative-control outcome that the investment cannot plausibly affect. Which statements are sound? Negative-control outcomes Residual confounding Falsification diagnostics (A) and (D) are correct. A negative-control outcome cannot be caused by the treatment under the maintained exclusion, yet should share mechanisms that might generate bias in the substantive outcome model. An unexpected association can therefore reveal possible confounding, selection or measurement problems. It does not establish that the treatment effect on the real outcome is zero, so (B) is false. Failure to detect such an association can reflect insufficient power or confounders not shared by the control; it cannot prove absence of bias, so (C) is false.",
+    "questionPositions": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"The Workbook, set 015: Comparisons &amp; evidence\"><title>The Workbook · 015 · Comparisons &amp; evidence</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f7f7f3\"/><g><path d=\"M60 60H540M60 120H540M60 180H540M60 240H540M60 300H540M60 360H540M60 420H540M60 480H540M60 60V500M120 60V500M180 60V500M240 60V500M300 60V500M360 60V500M420 60V500M480 60V500M540 60V500\" fill=\"none\" stroke=\"#1c2f4a\" opacity=\".12\"/><path d=\"M90 170H230V450H90Z\" fill=\"#0e5360\"/><path d=\"M370 170H510V450H370Z\" fill=\"#b5ced1\"/><path d=\"M260 270H340M260 340H340\" stroke=\"#1c2f4a\" stroke-width=\"8\"/><path d=\"M75 480H525\" stroke=\"#1c2f4a\" stroke-width=\"4\"/></g><path d=\"M42 570H558\" stroke=\"#1c2f4a\" stroke-width=\"2\"/><g fill=\"#1c2f4a\"><text x=\"42\" y=\"634\" font-family=\"STIX Two Text,Georgia,serif\" font-size=\"48\">The Workbook</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">SET 015 / 2026-11-06</text><text x=\"42\" y=\"740\" font-family=\"STIX Two Text,Georgia,serif\" font-size=\"26\">Comparisons &amp; evidence</text></g></svg>"
+  },
+  "fb:2026-11-06": {
+    "key": "fb",
+    "date": "2026-11-06",
+    "no": "041",
+    "identity": "Field Brief",
+    "theme": "change",
+    "framing": "October payroll growth strengthens while underemployment persists; new trade figures show rising exports and imports; Google's Wyoming data-center plan raises electricity cost-allocation questions. Natural-gas inventories and North Carolina's Opportunity Zone certifications provide two additional tests of resilience and investment incentives. Investment announcements and statistical releases require different tests Payrolls, trade, and gas storage provide observed but revised or lagged measurements. The Wyoming data center is an announced project, while North Carolina's Opportunity Zones are certified eligibility rules, not yet realized economic outcomes. The economic questions differ: labor utilization and inflation, nominal versus real trade, private versus ratepayer infrastructure costs, seasonal gas-stock risk, and the additionality and distribution of tax-favored regional investment.",
+    "version": 6,
+    "subject": "infrastructure",
+    "composition": "study-upper-and-lower-service-rack-aperture-frame-task-handoff",
+    "signature": "issue:study-upper-and-lower-service-rack-aperture-frame-task-handoff",
+    "phrase": "Jobs / inputs & outcomes",
+    "seed": 2640564677,
+    "geometry": "<g transform=\"translate(65 100) scale(1.65)\"><path d=\"M12 3H88V97H12Z\" fill=\"$ink\"/><path d=\"M25 24H75M25 49H75M25 74H75\" stroke=\"$paper\" stroke-width=\"10\"/><path d=\"M90 27H99V81H90Z\" fill=\"$accent\"/></g><g transform=\"translate(360 100) scale(1.7)\"><path d=\"M5 7H95V93H5ZM27 29V72H73V29Z\" fill=\"$ink\" fill-rule=\"evenodd\"/><path d=\"M40 15V85M60 15V85\" stroke=\"$accent\" stroke-width=\"7\"/></g><g transform=\"translate(207 335) scale(1.9)\"><path d=\"M5 60H35V90H5ZM65 10H95V40H65Z\" fill=\"$ink\"/><path d=\"M35 75H50V25H65\" fill=\"none\" stroke=\"$accent\" stroke-width=\"8\"/></g><path d=\"M65 298H535\" stroke=\"$support\" stroke-width=\"8\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "03"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 14
+      },
+      {
+        "concept": "labor",
+        "storyNumbers": [
+          "01"
+        ],
+        "score": 13
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [
+          "03"
+        ],
+        "score": 3
+      },
+      {
+        "concept": "risk",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 40,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 041: Jobs / inputs &amp; outcomes\"><title>Field Brief · 041 · Jobs / inputs &amp; outcomes</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 100) scale(1.65)\"><path d=\"M12 3H88V97H12Z\" fill=\"#221a14\"/><path d=\"M25 24H75M25 49H75M25 74H75\" stroke=\"#f1e6d0\" stroke-width=\"10\"/><path d=\"M90 27H99V81H90Z\" fill=\"#8a2a36\"/></g><g transform=\"translate(360 100) scale(1.7)\"><path d=\"M5 7H95V93H5ZM27 29V72H73V29Z\" fill=\"#221a14\" fill-rule=\"evenodd\"/><path d=\"M40 15V85M60 15V85\" stroke=\"#8a2a36\" stroke-width=\"7\"/></g><g transform=\"translate(207 335) scale(1.9)\"><path d=\"M5 60H35V90H5ZM65 10H95V40H65Z\" fill=\"#221a14\"/><path d=\"M35 75H50V25H65\" fill=\"none\" stroke=\"#8a2a36\" stroke-width=\"8\"/></g><path d=\"M65 298H535\" stroke=\"#c5ad88\" stroke-width=\"8\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 041 / 2026-11-06</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Jobs / inputs &amp; outcomes</text></g></svg>"
+  },
+  "fb:2026-11-07": {
+    "key": "fb",
+    "date": "2026-11-07",
+    "no": "042",
+    "identity": "Field Brief",
+    "theme": "change",
+    "framing": "Election outcomes reshape investment expectations; satellite readings expose difficult-to-capture methane; a reported AI financing round tests private valuations. Refinery feedstock data and North Carolina's worsening drought illustrate how physical constraints shape economic decisions. Distinguish new information from realized economic outcomes The week's market repricing and the OpenAI financing report concern expectations and negotiated valuations; neither demonstrates implemented legislation or operating profitability. Satellite methane releases are measured episodically, not continuously. Physical energy imports and reservoir levels are measured stocks or flows. Their economic importance depends on technology, institutional constraints and changes in behavior—not on assuming every new number is a causal estimate.",
+    "version": 6,
+    "subject": "risk",
+    "composition": "authored-signal-and-reserve-20261107",
+    "signature": "issue:authored-signal-and-reserve-20261107",
+    "phrase": "Signals and scarcity",
+    "seed": 3875109076,
+    "geometry": "<circle cx=\"300\" cy=\"297\" r=\"185\" fill=\"none\" stroke=\"$ink\" stroke-width=\"19\"/><path d=\"M142 297C185 287 225 342 274 319S377 285 456 297\" fill=\"none\" stroke=\"$support\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M155 385C205 359 260 413 311 385S412 359 445 385\" fill=\"none\" stroke=\"$support\" stroke-width=\"17\" stroke-linecap=\"round\"/><path d=\"M171 439C214 424 255 448 301 439S385 420 429 439\" fill=\"none\" stroke=\"$support\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M161 269L238 190L304 237L405 145\" fill=\"none\" stroke=\"$accent\" stroke-width=\"23\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"161\" cy=\"269\" r=\"13\" fill=\"$ink\"/><circle cx=\"238\" cy=\"190\" r=\"14\" fill=\"$ink\"/><circle cx=\"304\" cy=\"237\" r=\"14\" fill=\"$ink\"/><circle cx=\"405\" cy=\"145\" r=\"18\" fill=\"$accent\"/><path d=\"M113 495H487\" fill=\"none\" stroke=\"$ink\" stroke-width=\"6\" stroke-linecap=\"round\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "market repricing",
+        "storyNumbers": [
+          "01",
+          "03"
+        ],
+        "score": 2
+      },
+      {
+        "concept": "physical scarcity",
+        "storyNumbers": [
+          "04",
+          "05"
+        ],
+        "score": 2
+      },
+      {
+        "concept": "measurement uncertainty",
+        "storyNumbers": [
+          "02",
+          "05"
+        ],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 41,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 042: Signals and scarcity\"><title>Field Brief · 042 · Signals and scarcity</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><circle cx=\"300\" cy=\"297\" r=\"185\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"19\"/><path d=\"M142 297C185 287 225 342 274 319S377 285 456 297\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M155 385C205 359 260 413 311 385S412 359 445 385\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"17\" stroke-linecap=\"round\"/><path d=\"M171 439C214 424 255 448 301 439S385 420 429 439\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M161 269L238 190L304 237L405 145\" fill=\"none\" stroke=\"#8a2a36\" stroke-width=\"23\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"161\" cy=\"269\" r=\"13\" fill=\"#221a14\"/><circle cx=\"238\" cy=\"190\" r=\"14\" fill=\"#221a14\"/><circle cx=\"304\" cy=\"237\" r=\"14\" fill=\"#221a14\"/><circle cx=\"405\" cy=\"145\" r=\"18\" fill=\"#8a2a36\"/><path d=\"M113 495H487\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 042 / 2026-11-07</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Signals and scarcity</text></g></svg>"
+  },
+  "fb:2026-11-08": {
+    "key": "fb",
+    "date": "2026-11-08",
+    "no": "043",
+    "identity": "Field Brief",
+    "theme": "institutions",
+    "framing": "A post-election affordability agenda faces difficult budget choices, while energy proposals must reckon with the full cost of the grid. COP31's finance negotiations, a new U.S. forecasting system, and sharply different North Carolina drought protocols show why implementation and local conditions matter. A policy proposal is not a measured outcome Political agendas, international finance promises and new forecasting capabilities describe future decision opportunities rather than demonstrated welfare gains. Their economic value depends on implementation, participation and counterfactual costs. The North Carolina contrast is instructive: a conservation response appropriate for one watershed cannot be inferred for another from a statewide headline. Credible analysis requires disaggregated exposure and institutional context.",
+    "version": 6,
+    "subject": "infrastructure",
+    "composition": "spread-unequal-dialogue-coupled-grid-idle-stock",
+    "signature": "issue:spread-unequal-dialogue-coupled-grid-idle-stock",
+    "phrase": "Affordability / idle capital",
+    "seed": 787429139,
+    "geometry": "<g transform=\"translate(65 115) scale(3.15)\"><path d=\"M5 10H40V90H5ZM60 10H95V90H60Z\" fill=\"$ink\"/><path d=\"M40 32H60M40 68H60\" stroke=\"$accent\" stroke-width=\"10\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M8 30H92V90H8Z\" fill=\"$ink\"/><path d=\"M20 42H80M20 56H80M20 70H80\" stroke=\"$paper\" stroke-width=\"5\"/><path d=\"M40 5H60V25H40Z\" fill=\"$accent\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "02"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "risk",
+        "storyNumbers": [
+          "03"
+        ],
+        "score": 1
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 42,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 043: Affordability / idle capital\"><title>Field Brief · 043 · Affordability / idle capital</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 115) scale(3.15)\"><path d=\"M5 10H40V90H5ZM60 10H95V90H60Z\" fill=\"#221a14\"/><path d=\"M40 32H60M40 68H60\" stroke=\"#8a2a36\" stroke-width=\"10\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M8 30H92V90H8Z\" fill=\"#221a14\"/><path d=\"M20 42H80M20 56H80M20 70H80\" stroke=\"#f1e6d0\" stroke-width=\"5\"/><path d=\"M40 5H60V25H40Z\" fill=\"#8a2a36\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 043 / 2026-11-08</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Affordability / idle capital</text></g></svg>"
+  },
+  "sp:2026-11-06": {
+    "version": 6,
+    "key": "sp",
+    "date": "2026-11-06",
+    "no": "007",
+    "identity": "Loblolly & Logit",
+    "theme": "identification",
+    "subject": "evidence",
+    "composition": "observation-lattice",
+    "signature": "loblolly:observation-lattice",
+    "phrase": "Observation & inference",
+    "seed": 1241447127,
+    "framing": "Editor's synthesisWhat changes when risk becomes measurable?Across agricultural robotics, wildfire exposure, groundwater depletion, pollution information, and coastal carbon sinks, a common economic problem recurs: the object observed is not the object society ultimately values. Robot costs combine with farmer constraints; expected damaged structures are not a monetary welfare estimate; aquifer fill is not the shadow value of stored water; analyst attention is not factory emissions; and sediment burial is not automatically additional climate mitigation.New instruments, data, and structural models help isolate decisions that were previously obscured. They also introduce their own boundaries: crop-system engineering assumptions, a fixed wildfire vulnerability index, representative-agent dynamic calibration, the timing of information access, and spatially uneven carbon samples. None should be read as a universal causal effect or a single exchangeable policy benefit.The practical discipline is to specify the decision and denominator first. Ask which margin changes behavior, which population or asset bears the cost, which future state is compared with the baseline, and how uncertain source measurements propagate into any price or policy recommendation.The question to carry forward: does the new measurement change a choice after its counterfactual, distribution and source limitations are made explicit?",
+    "geometry": "<path d=\"M100 140H500V470H100Z\" fill=\"none\" stroke=\"$ink\" stroke-width=\"10\"/><path d=\"M100 250H500M100 360H500M230 140V470M370 140V470\" stroke=\"$support\" stroke-width=\"7\"/><circle cx=\"165\" cy=\"195\" r=\"35\" fill=\"$accent\"/><circle cx=\"300\" cy=\"415\" r=\"35\" fill=\"$accent\"/><path d=\"M405 275L465 335M465 275L405 335\" stroke=\"$ink\" stroke-width=\"10\"/>",
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Loblolly &amp; Logit, issue 007: Observation &amp; inference\"><title>Loblolly &amp; Logit · 007 · Observation &amp; inference</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f3f0e6\"/><g><g fill=\"none\" stroke=\"#1f4a3b\" opacity=\".16\"><path d=\"M-20 460Q150 290 300 440T620 410M-20 480Q150 310 300 460T620 430M-20 500Q150 330 300 480T620 450M-20 520Q150 350 300 500T620 470\"/></g><path d=\"M100 140H500V470H100Z\" fill=\"none\" stroke=\"#1f4a3b\" stroke-width=\"10\"/><path d=\"M100 250H500M100 360H500M230 140V470M370 140V470\" stroke=\"#e3b456\" stroke-width=\"7\"/><circle cx=\"165\" cy=\"195\" r=\"35\" fill=\"#b4532e\"/><circle cx=\"300\" cy=\"415\" r=\"35\" fill=\"#b4532e\"/><path d=\"M405 275L465 335M465 275L405 335\" stroke=\"#1f4a3b\" stroke-width=\"10\"/></g><path d=\"M42 570H558\" stroke=\"#1f4a3b\" stroke-width=\"2\"/><g fill=\"#1f4a3b\"><text x=\"42\" y=\"634\" font-family=\"Ectros,Georgia,serif\" font-size=\"43\">Loblolly &amp; Logit</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 007 / 2026-11-06</text><text x=\"42\" y=\"740\" font-family=\"Ectros,Georgia,serif\" font-size=\"26\">Observation &amp; inference</text></g></svg>"
+  },
+  "fb:2026-11-11": {
+    "key": "fb",
+    "date": "2026-11-11",
+    "no": "044",
+    "identity": "Field Brief",
+    "theme": "change",
+    "framing": "October inflation data update the household affordability picture as the Senate advances a bipartisan permitting bill. A new global carbon budget separates a temporary emissions dip from structural decarbonization, NIST proposes a common language for attacks on agentic AI systems, and North Carolina demands a broader PFAS cleanup plan from Chemours. Different records, different tests Today's evidence spans a measured price release, a procedural Senate vote, a provisional global estimate, a draft technical taxonomy and a state enforcement directive. None should be treated as a completed outcome of the same kind. The next tests are correspondingly distinct: inflation and real-wage persistence, final legislative text and passage, a durable emissions decline, validated security benchmarks, and enforceable PFAS remediation milestones.",
+    "version": 6,
+    "subject": "evidence",
+    "composition": "spread-long-section-sampling-window-appeal-route",
+    "signature": "issue:spread-long-section-sampling-window-appeal-route",
+    "phrase": "Inflation / commitments & use",
+    "seed": 2462376243,
+    "geometry": "<g transform=\"translate(70 110) scale(1.75)\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"none\" stroke=\"$ink\" stroke-width=\"9\"/><path d=\"M12 50H50V12\" fill=\"none\" stroke=\"$accent\" stroke-width=\"8\"/><circle cx=\"66\" cy=\"66\" r=\"9\" fill=\"$support\"/></g><g transform=\"translate(265 270) scale(2.75)\"><path d=\"M10 85H45V20H88M72 4L88 20L72 36\" fill=\"none\" stroke=\"$ink\" stroke-width=\"8\"/><circle cx=\"15\" cy=\"30\" r=\"14\" fill=\"$accent\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "evidence",
+        "storyNumbers": [
+          "01"
+        ],
+        "score": 25
+      },
+      {
+        "concept": "enforcement",
+        "storyNumbers": [],
+        "score": 14
+      },
+      {
+        "concept": "labor",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 43,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 044: Inflation / commitments &amp; use\"><title>Field Brief · 044 · Inflation / commitments &amp; use</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(70 110) scale(1.75)\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><path d=\"M12 50H50V12\" fill=\"none\" stroke=\"#8a2a36\" stroke-width=\"8\"/><circle cx=\"66\" cy=\"66\" r=\"9\" fill=\"#c5ad88\"/></g><g transform=\"translate(265 270) scale(2.75)\"><path d=\"M10 85H45V20H88M72 4L88 20L72 36\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"8\"/><circle cx=\"15\" cy=\"30\" r=\"14\" fill=\"#8a2a36\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 044 / 2026-11-11</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Inflation / commitments &amp; use</text></g></svg>"
+  },
+  "fb:2026-11-12": {
+    "key": "fb",
+    "date": "2026-11-12",
+    "no": "045",
+    "identity": "Field Brief",
+    "theme": "complements",
+    "framing": "A new HUD rule changes eligibility verification and the treatment of mixed-status families in assisted housing. Microsoft patches an actively exploited Outlook flaw, states receive a second $10 billion rural-health award round, WMO reports record ocean heat and sea level, and North Carolina prepares a narrower return for its Healthy Opportunities Pilot. Implementation is the next record Today's developments are different kinds of evidence: a final housing rule, an actively exploited software flaw, a public-funding allocation, preliminary climate observations and a state program relaunch. They do not form a single policy story. Each now requires an implementation record: housing-agency outcomes, patch adoption and incidents, rural-health access measures, regional preparedness, and a fresh evaluation of North Carolina's narrower food intervention.",
+    "version": 6,
+    "subject": "risk",
+    "composition": "spread-facing-measures-buffer-wall-control-loop",
+    "signature": "issue:spread-facing-measures-buffer-wall-control-loop",
+    "phrase": "Housing eligibility / feedback",
+    "seed": 1576167993,
+    "geometry": "<g transform=\"translate(60 175) scale(2.4)\"><path d=\"M8 95L40 5L62 95Z\" fill=\"$ink\"/><path d=\"M70 20H96V95H70Z\" fill=\"$accent\"/><path d=\"M2 66Q18 51 35 66M2 83Q18 68 35 83\" fill=\"none\" stroke=\"$support\" stroke-width=\"7\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M15 70V22H78V70H50\" fill=\"none\" stroke=\"$ink\" stroke-width=\"9\"/><circle cx=\"50\" cy=\"70\" r=\"19\" fill=\"$accent\"/><path d=\"M50 45V12M34 28L50 12L66 28\" fill=\"none\" stroke=\"$support\" stroke-width=\"6\"/></g><path d=\"M315 100V500\" stroke=\"$support\" stroke-width=\"5\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "risk",
+        "storyNumbers": [
+          "04"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 12
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 44,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 045: Housing eligibility / feedback\"><title>Field Brief · 045 · Housing eligibility / feedback</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(60 175) scale(2.4)\"><path d=\"M8 95L40 5L62 95Z\" fill=\"#221a14\"/><path d=\"M70 20H96V95H70Z\" fill=\"#8a2a36\"/><path d=\"M2 66Q18 51 35 66M2 83Q18 68 35 83\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M15 70V22H78V70H50\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><circle cx=\"50\" cy=\"70\" r=\"19\" fill=\"#8a2a36\"/><path d=\"M50 45V12M34 28L50 12L66 28\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"6\"/></g><path d=\"M315 100V500\" stroke=\"#c5ad88\" stroke-width=\"5\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 045 / 2026-11-12</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Housing eligibility / feedback</text></g></svg>"
+  },
+  "fb:2026-11-13": {
+    "key": "fb",
+    "date": "2026-11-13",
+    "no": "046",
+    "identity": "Field Brief",
+    "theme": "complements",
+    "framing": "A federal-state settlement puts pricing controls and consumer redress at the center of discount retail. Infineon demonstrates functional power devices on 300-millimeter silicon-carbide wafers, Federal Reserve researchers find that AI investment has not yet produced broad productivity gains, COP31 mobilizes new methane finance, and Wake County freezes most hiring as it prepares for a large budget gap. Five separate tests of execution These developments do not share one policy direction: a consumer settlement, a manufacturing milestone, a macroeconomic measurement, a climate-finance commitment and a county workforce constraint operate on different institutions and timescales. Their useful common discipline is verification. The next evidence should be checkout accuracy and redress, wafer yield and commercial ramp, measured productivity, methane reductions, and Wake County service and budget outcomes.",
+    "version": 6,
+    "subject": "capacity",
+    "composition": "study-central-boundary-staffed-bench-trunk-branches-licensed-opening",
+    "signature": "issue:study-central-boundary-staffed-bench-trunk-branches-licensed-opening",
+    "phrase": "Pricing enforcement / limits & scope",
+    "seed": 2315478108,
+    "geometry": "<g transform=\"translate(65 175) scale(1.8)\"><path d=\"M5 57H95V68H5ZM16 68V96M84 68V96\" fill=\"$ink\" stroke=\"$ink\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"22\" r=\"16\" fill=\"$accent\"/><path d=\"M31 54V44Q50 29 69 44V54Z\" fill=\"$support\"/></g><g transform=\"translate(353 105) scale(1.75)\"><path d=\"M15 90V15H90M15 50H70V90M50 15V35\" fill=\"none\" stroke=\"$ink\" stroke-width=\"10\"/><circle cx=\"70\" cy=\"90\" r=\"9\" fill=\"$accent\"/></g><g transform=\"translate(395 365) scale(1.15)\"><path d=\"M5 96V14H95V96H75V35H25V96Z\" fill=\"$ink\"/><path d=\"M38 45H62V89H38Z\" fill=\"$accent\"/><path d=\"M2 97H98\" stroke=\"$support\" stroke-width=\"6\"/></g><path d=\"M290 90V505M275 90H305M275 505H305\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "capacity",
+        "storyNumbers": [
+          "03"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "02"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "enforcement",
+        "storyNumbers": [],
+        "score": 12
+      },
+      {
+        "concept": "labor",
+        "storyNumbers": [
+          "05"
+        ],
+        "score": 3
+      },
+      {
+        "concept": "risk",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 45,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 046: Pricing enforcement / limits &amp; scope\"><title>Field Brief · 046 · Pricing enforcement / limits &amp; scope</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 175) scale(1.8)\"><path d=\"M5 57H95V68H5ZM16 68V96M84 68V96\" fill=\"#221a14\" stroke=\"#221a14\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"22\" r=\"16\" fill=\"#8a2a36\"/><path d=\"M31 54V44Q50 29 69 44V54Z\" fill=\"#c5ad88\"/></g><g transform=\"translate(353 105) scale(1.75)\"><path d=\"M15 90V15H90M15 50H70V90M50 15V35\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"10\"/><circle cx=\"70\" cy=\"90\" r=\"9\" fill=\"#8a2a36\"/></g><g transform=\"translate(395 365) scale(1.15)\"><path d=\"M5 96V14H95V96H75V35H25V96Z\" fill=\"#221a14\"/><path d=\"M38 45H62V89H38Z\" fill=\"#8a2a36\"/><path d=\"M2 97H98\" stroke=\"#c5ad88\" stroke-width=\"6\"/></g><path d=\"M290 90V505M275 90H305M275 505H305\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 046 / 2026-11-13</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Pricing enforcement / limits &amp; scope</text></g></svg>"
+  },
+  "cp:2026-11-13": {
+    "version": 4,
+    "key": "cp",
+    "date": "2026-11-13",
+    "no": "016",
+    "identity": "The Workbook",
+    "theme": "allocation",
+    "subject": "public-goods",
+    "composition": "public-sum",
+    "signature": "workbook:public-sum",
+    "phrase": "Shared goods & value",
+    "seed": 2837828107,
+    "framing": "Econometrics A researcher estimates a time-series regression by OLS. The regressors are strictly exogenous, but the disturbance is serially correlated and heteroskedastic. The sample has many time periods and dependence weakens sufficiently with temporal distance. Which statements are defensible? Serial correlation HAC inference Feasible generalized least squares (A), (C), and (D) are correct. With strict exogeneity and regularity conditions, serial correlation and heteroskedasticity do not by themselves make the OLS coefficient inconsistent, but they change its asymptotic variance. The conventional homoskedastic formula ignores both features, so (B) is false. HAC estimators consistently estimate the long-run covariance under suitable weak-dependence and bandwidth conditions. Feasible GLS can be more efficient when its covariance model is well specified; a poor model can remove that gain and can make its conventional inference unreliable. Microeconomics Two households consume the same quantity G of a pure public good. Their marginal benefits are MB A = 40 − G and MB B = 30 − G . The marginal cost is constant at 30. At an interior efficient allocation, what quantity and personalized Lindahl prices implement the allocation? Lindahl prices Public-good implementation Personalized marginal benefits (B) is correct. Efficiency requires (40 − G ) + (30 − G ) = 30, so 70 − 2 G = 30 and G = 20. At that quantity, A's marginal benefit is 20 and B's is 10. Those personalized prices sum to the marginal cost of 30, and each household equates its own marginal benefit to its assigned price. The other options either fail the vertical-summation condition or assign prices that do not support the stated common quantity. Macroeconomics In a small open economy, productivity rises persistently in the tradable sector but not in the nontradable sector. Tradable-goods prices are pinned down internationally, labor is mobile across domestic sectors, and markups are unchanged. Which implications of this productivity differential are consistent with the setup? Productivity-differential hypothesis Tradable productivity Real exchange-rate appreciation (A), (C), and (D) are correct. Greater tradable productivity raises labor demand and wages; domestic labor mobility transmits the wage increase to nontradables. Because nontradable productivity has not risen, their unit labor costs and prices increase. Tradable prices remain tied to world prices, so the relative price of nontradables rises and the economy experiences a real appreciation. Thus (B) incorrectly extends tradable-goods price equalization to nontradables. The adjustment can occur through domestic prices even with a fixed nominal exchange rate. Environmental economics A stated-choice model for wetland restoration has indirect utility V = 0.8 A − 0.004 F + other terms, where A measures units of restored habitat and F is a one-time fee in dollars. Holding other attributes fixed and treating coefficients as fixed, what marginal willingness to pay does the model imply for one more unit of habitat? Choice experiments Marginal willingness to pay Utility coefficient ratios (C) is correct. Holding utility constant gives 0.8Δ A − 0.004Δ F = 0. For Δ A = 1, the fee increase that exactly offsets the habitat gain is Δ F = 0.8/0.004 = $200. Equivalently, marginal willingness to pay is −β A /β F = −0.8/(−0.004). The other options invert, multiply, or directly relabel coefficients without the compensating-variation calculation. Interpretation still depends on credible survey design and model specification. Causal inference A large randomized trial is used to discover treatment-effect heterogeneity. Researchers grow a recursive partitioning tree that selects subgroups using observed outcomes. They want interpretable subgroup estimates and uncertainty statements. Which practices or claims are defensible? Honest causal trees Treatment-effect heterogeneity Out-of-sample policy evaluation (A), (B), and (D) are correct. Outcome-driven split selection favors partitions with unusually large in-sample differences, so ordinary intervals that ignore the search can undercover. Honest causal trees separate partition construction from within-leaf estimation; related cross-fitting strategies rotate discovery and estimation roles. Randomization identifies treatment effects for prespecified comparisons, but it does not erase data-adaptive selection, so (C) is false. Evaluating a learned allocation rule on held-out data targets its generalization value rather than its optimized in-sample performance. Statistics & inference A researcher applies a valid Benjamini–Hochberg procedure at level 0.05 under conditions that ensure false-discovery-rate control. True or false: this guarantees that the probability of making even one false rejection is at most 5%. False discovery rate Benjamini–Hochberg procedure Family-wise error distinction False. False discovery rate is the expected proportion of false discoveries among all discoveries, not the probability of at least one false rejection. The latter is the family-wise error rate. A procedure can control FDR at 5% while the chance of one or more false rejections exceeds 5%, particularly when it makes many rejections. The statement would require a family-wise guarantee such as an appropriately implemented Bonferroni procedure, not merely valid BH FDR control. Resource economics An economy reports conventional net investment of $20 million. During the same period it extracts a nonrenewable resource with estimated scarcity rent of $30 million and restores forests worth $8 million as newly produced natural capital. Ignoring other adjustments, what is adjusted net saving? Adjusted net saving Natural-capital depletion Green accounting (A) is correct. Adjusted net saving starts from $20 million, subtracts $30 million of nonrenewable-resource depletion valued at scarcity rent, and adds $8 million of forest-capital creation: 20 − 30 + 8 = −$2 million. (B) omits the forest addition, while (C) and (D) treat depletion as asset formation. A negative value signals declining comprehensive wealth under the stated accounting prices; it is not, by itself, a complete welfare measure. Empirical research design A probability survey of small firms has substantial unit nonresponse. Administrative records provide population margins for industry, region, and firm size. Analysts plan to calibrate respondent weights to those margins before estimating average investment. Which statements are defensible? Survey nonresponse Calibration weighting Weight diagnostics (A), (B), and (D) are correct. Calibration can improve representativeness when the calibration variables capture outcome-relevant response differences and the target population totals are correct. Increasing the number of respondents reduces sampling noise around the respondent distribution but does not repair systematic exclusion. Matching industry, region, and size margins cannot rule out selection on unobserved productivity or financing conditions, so (C) is false. Extreme weights, poor overlap, and specification sensitivity can reveal instability that a single calibrated estimate conceals.",
+    "questionPositions": [
+      2
+    ],
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"The Workbook, set 016: Shared goods &amp; value\"><title>The Workbook · 016 · Shared goods &amp; value</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f7f7f3\"/><g><path d=\"M60 60H540M60 120H540M60 180H540M60 240H540M60 300H540M60 360H540M60 420H540M60 480H540M60 60V500M120 60V500M180 60V500M240 60V500M300 60V500M360 60V500M420 60V500M480 60V500M540 60V500\" fill=\"none\" stroke=\"#1c2f4a\" opacity=\".12\"/><path d=\"M110 340H235V470H110ZM110 180H235V320H110Z\" fill=\"#b5ced1\"/><path d=\"M365 160H490V470H365Z\" fill=\"#0e5360\"/><path d=\"M270 250H330M300 220V280M255 470H510\" stroke=\"#1c2f4a\" stroke-width=\"5\"/></g><path d=\"M42 570H558\" stroke=\"#1c2f4a\" stroke-width=\"2\"/><g fill=\"#1c2f4a\"><text x=\"42\" y=\"634\" font-family=\"STIX Two Text,Georgia,serif\" font-size=\"48\">The Workbook</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">SET 016 / 2026-11-13</text><text x=\"42\" y=\"740\" font-family=\"STIX Two Text,Georgia,serif\" font-size=\"26\">Shared goods &amp; value</text></g></svg>"
+  },
+  "sp:2026-11-13": {
+    "version": 6,
+    "key": "sp",
+    "date": "2026-11-13",
+    "no": "008",
+    "identity": "Loblolly & Logit",
+    "theme": "complements",
+    "subject": "adaptation",
+    "composition": "shock-transect",
+    "signature": "loblolly:shock-transect",
+    "phrase": "Shock, movement & adjustment",
+    "seed": 1316894387,
+    "framing": "Editor's synthesisThe shock is only the beginningA carbon-market announcement, a flood, a run of warm ocean days, a change in annual emissions, and a surge in electricity demand all look like discrete events. Their economic consequences travel through wages and employment, supplier relationships and routes, species and management rules, carbon stocks and sinks, and a power fleet built over decades.The five readings share an accounting discipline. Identify the first disturbance, then follow the adjustment margins before naming the final burden. A household's energy bill is not the whole incidence of a carbon price. A firm's relocation is not necessarily a reduction in system risk. A causal temperature response is not an unconditional 2100 forecast. A negative annual growth estimate is not yet a lower atmospheric stock. A rising renewable share is not the same as declining fossil generation.Each case also contains an option value. Firms learn and switch; fish and vessels may move; investment expands capacity; policy can recycle revenue. Adaptation can lower expected harm, but it can also displace exposure across people and places. Welfare analysis begins where the physical or policy shock meets those endogenous responses.The durable question is not simply what changed this week, but which choices the change unlocks—and who bears the risks while the system adjusts.",
+    "geometry": "<path d=\"M70 430Q165 335 265 400T530 335V485H70Z\" fill=\"$ink\"/><path d=\"M70 365H530\" stroke=\"$accent\" stroke-width=\"15\"/><path d=\"M115 300H195V365H115ZM395 245H485V335H395Z\" fill=\"$support\"/><path d=\"M155 300V250L115 280M155 250L195 280M440 245V190L395 220M440 190L485 220\" fill=\"none\" stroke=\"$ink\" stroke-width=\"10\"/><path d=\"M235 300Q300 240 365 285\" fill=\"none\" stroke=\"$accent\" stroke-width=\"8\" stroke-dasharray=\"12 10\"/>",
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Loblolly &amp; Logit, issue 008: Shock, movement &amp; adjustment\"><title>Loblolly &amp; Logit · 008 · Shock, movement &amp; adjustment</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f3f0e6\"/><g><g fill=\"none\" stroke=\"#1f4a3b\" opacity=\".16\"><path d=\"M-20 460Q150 290 300 440T620 410M-20 480Q150 310 300 460T620 430M-20 500Q150 330 300 480T620 450M-20 520Q150 350 300 500T620 470\"/></g><path d=\"M70 430Q165 335 265 400T530 335V485H70Z\" fill=\"#1f4a3b\"/><path d=\"M70 365H530\" stroke=\"#b4532e\" stroke-width=\"15\"/><path d=\"M115 300H195V365H115ZM395 245H485V335H395Z\" fill=\"#e3b456\"/><path d=\"M155 300V250L115 280M155 250L195 280M440 245V190L395 220M440 190L485 220\" fill=\"none\" stroke=\"#1f4a3b\" stroke-width=\"10\"/><path d=\"M235 300Q300 240 365 285\" fill=\"none\" stroke=\"#b4532e\" stroke-width=\"8\" stroke-dasharray=\"12 10\"/></g><path d=\"M42 570H558\" stroke=\"#1f4a3b\" stroke-width=\"2\"/><g fill=\"#1f4a3b\"><text x=\"42\" y=\"634\" font-family=\"Ectros,Georgia,serif\" font-size=\"43\">Loblolly &amp; Logit</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 008 / 2026-11-13</text><text x=\"42\" y=\"740\" font-family=\"Ectros,Georgia,serif\" font-size=\"26\">Shock, movement &amp; adjustment</text></g></svg>"
+  },
+  "fb:2026-11-14": {
+    "key": "fb",
+    "date": "2026-11-14",
+    "no": "047",
+    "identity": "Field Brief",
+    "theme": "institutions",
+    "framing": "A nationwide air-traffic shutdown turns infrastructure modernization into an immediate reliability problem. The Supreme Court takes up presidential authority over asylum access, producer prices show persistent upstream pressure, Commerce funds neutral-atom quantum systems, and new disclosures expose limits in WakeMed's proposed merger price cap. Infrastructure, authority and verification The five developments do not point to one policy program: they concern a network outage, a judicial grant of review, an inflation measure, a research award and a hospital-merger safeguard. Each now requires a different verification record—an outage investigation, a merits decision, subsequent price transmission, validated quantum milestones, and public evidence that the WakeMed cap is enforceable and observed.",
+    "version": 6,
+    "subject": "infrastructure",
+    "composition": "spread-unequal-dialogue-service-rack-idle-stock",
+    "signature": "issue:spread-unequal-dialogue-service-rack-idle-stock",
+    "phrase": "Airspace reliability / idle capital",
+    "seed": 1265315564,
+    "geometry": "<g transform=\"translate(65 115) scale(3.15)\"><path d=\"M12 3H88V97H12Z\" fill=\"$ink\"/><path d=\"M25 24H75M25 49H75M25 74H75\" stroke=\"$paper\" stroke-width=\"10\"/><path d=\"M90 27H99V81H90Z\" fill=\"$accent\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M8 30H92V90H8Z\" fill=\"$ink\"/><path d=\"M20 42H80M20 56H80M20 70H80\" stroke=\"$paper\" stroke-width=\"5\"/><path d=\"M40 5H60V25H40Z\" fill=\"$accent\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "01"
+        ],
+        "score": 13
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 12
+      },
+      {
+        "concept": "enforcement",
+        "storyNumbers": [
+          "02",
+          "05"
+        ],
+        "score": 4
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [
+          "03"
+        ],
+        "score": 3
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 46,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 047: Airspace reliability / idle capital\"><title>Field Brief · 047 · Airspace reliability / idle capital</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 115) scale(3.15)\"><path d=\"M12 3H88V97H12Z\" fill=\"#221a14\"/><path d=\"M25 24H75M25 49H75M25 74H75\" stroke=\"#f1e6d0\" stroke-width=\"10\"/><path d=\"M90 27H99V81H90Z\" fill=\"#8a2a36\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M8 30H92V90H8Z\" fill=\"#221a14\"/><path d=\"M20 42H80M20 56H80M20 70H80\" stroke=\"#f1e6d0\" stroke-width=\"5\"/><path d=\"M40 5H60V25H40Z\" fill=\"#8a2a36\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 047 / 2026-11-14</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Airspace reliability / idle capital</text></g></svg>"
+  },
+  "fb:2026-11-15": {
+    "key": "fb",
+    "date": "2026-11-15",
+    "no": "048",
+    "identity": "Field Brief",
+    "theme": "complements",
+    "framing": "Federal investigators disrupt a North Korean deepfake campaign that stole more than $400 million and freeze part of a separate $1.2 billion exchange theft. A Labor Department audit finds pervasive errors in health-plan directories, DOE again keeps a retired coal plant available for winter, FDA approves a survival-improving bladder-cancer regimen, and North Carolina's disability-savings program reaches $53 million after eligibility expands. Access depends on enforceable systems The five developments do not form one policy program: they concern cybercrime, health-plan administration, electricity reliability, cancer treatment and disability savings. They do share a practical test of access—whether seized assets stay recoverable, listed clinicians can actually be reached, grid capacity is available when needed, an approved regimen reaches eligible patients, and expanded savings rules translate into participation.",
+    "version": 6,
+    "subject": "enforcement",
+    "composition": "spread-long-section-inspection-screen-hiring-cohorts",
+    "signature": "issue:spread-long-section-inspection-screen-hiring-cohorts",
+    "phrase": "Cyber disruption / commitments & use",
+    "seed": 3437088170,
+    "geometry": "<g transform=\"translate(70 110) scale(1.75)\"><path d=\"M7 8H93V92H7Z\" fill=\"none\" stroke=\"$ink\" stroke-width=\"9\"/><path d=\"M28 18V82M51 18V82M74 18V82\" stroke=\"$support\" stroke-width=\"6\"/><path d=\"M10 56H90\" stroke=\"$accent\" stroke-width=\"13\"/></g><g transform=\"translate(265 270) scale(2.75)\"><path d=\"M3 94V8H24V94M40 94V38H61V94M77 94V68H98V94\" fill=\"$accent\"/><path d=\"M2 98H99\" stroke=\"$ink\" stroke-width=\"6\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "enforcement",
+        "storyNumbers": [],
+        "score": 14
+      },
+      {
+        "concept": "labor",
+        "storyNumbers": [
+          "02"
+        ],
+        "score": 3
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 47,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 048: Cyber disruption / commitments &amp; use\"><title>Field Brief · 048 · Cyber disruption / commitments &amp; use</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(70 110) scale(1.75)\"><path d=\"M7 8H93V92H7Z\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><path d=\"M28 18V82M51 18V82M74 18V82\" stroke=\"#c5ad88\" stroke-width=\"6\"/><path d=\"M10 56H90\" stroke=\"#8a2a36\" stroke-width=\"13\"/></g><g transform=\"translate(265 270) scale(2.75)\"><path d=\"M3 94V8H24V94M40 94V38H61V94M77 94V68H98V94\" fill=\"#8a2a36\"/><path d=\"M2 98H99\" stroke=\"#221a14\" stroke-width=\"6\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 048 / 2026-11-15</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Cyber disruption / commitments &amp; use</text></g></svg>"
+  },
+  "fb:2026-11-16": {
+    "key": "fb",
+    "date": "2026-11-16",
+    "no": "049",
+    "identity": "Field Brief",
+    "theme": "institutions",
+    "framing": "The Federal Reserve maps leverage and connected financing around the AI buildout, while ten governments define a shared security perimeter for the technology's supply chains. A Head Start rule shifts compensation decisions back to local programs, federal wildfire operations receive a one-year water-pollution exemption, and North Carolina funds ten coastal-access projects. Different systems, visible dependencies These five developments do not imply one common program: they concern financial leverage, technology diplomacy, early-childhood staffing, wildfire operations and coastal public space. Each makes a dependency easier to see—on connected financing, allied infrastructure, local labor markets, emergency legal authority or durable public assets—and shifts responsibility toward the institutions expected to manage it.",
+    "version": 6,
+    "subject": "risk",
+    "composition": "obligation-perimeter",
+    "signature": "issue:obligation-perimeter",
+    "phrase": "AI finance / connected obligations",
+    "seed": 1484052430,
+    "geometry": "<path d=\"M82 155H260V333H82Z\" fill=\"none\" stroke=\"$ink\" stroke-width=\"18\"/><path d=\"M117 203H225M117 253H225M117 303H190\" stroke=\"$support\" stroke-width=\"12\"/><circle cx=\"404\" cy=\"200\" r=\"62\" fill=\"$accent\"/><circle cx=\"482\" cy=\"405\" r=\"82\" fill=\"none\" stroke=\"$ink\" stroke-width=\"20\"/><path d=\"M260 244H342L378 212M433 256L466 326M298 462H400\" fill=\"none\" stroke=\"$support\" stroke-width=\"14\"/><path d=\"M282 432H322V492H282ZM541 142H565V348H541Z\" fill=\"$ink\"/><path d=\"M565 245H526\" stroke=\"$accent\" stroke-width=\"16\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "risk",
+        "storyNumbers": [
+          "01"
+        ],
+        "score": 11
+      },
+      {
+        "concept": "labor",
+        "storyNumbers": [
+          "03"
+        ],
+        "score": 3
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 48,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 049: AI finance / connected obligations\"><title>Field Brief · 049 · AI finance / connected obligations</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><path d=\"M82 155H260V333H82Z\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"18\"/><path d=\"M117 203H225M117 253H225M117 303H190\" stroke=\"#c5ad88\" stroke-width=\"12\"/><circle cx=\"404\" cy=\"200\" r=\"62\" fill=\"#8a2a36\"/><circle cx=\"482\" cy=\"405\" r=\"82\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"20\"/><path d=\"M260 244H342L378 212M433 256L466 326M298 462H400\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"14\"/><path d=\"M282 432H322V492H282ZM541 142H565V348H541Z\" fill=\"#221a14\"/><path d=\"M565 245H526\" stroke=\"#8a2a36\" stroke-width=\"16\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 049 / 2026-11-16</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">AI finance / connected obligations</text></g></svg>"
+  },
+  "fb:2026-11-17": {
+    "key": "fb",
+    "date": "2026-11-17",
+    "no": "050",
+    "identity": "Field Brief",
+    "theme": "institutions",
+    "framing": "Commerce moves advanced-chip controls beyond physical shipments to remote computing, while the Small Business Administration expands public leverage for private investment funds. Wireless carriers receive a compliance date for SIM-swap safeguards, Louisiana gains primary authority over coal-ash permits, and a court-appointed restructuring officer takes control of Saint Augustine’s University’s reorganization. Rules for access, capital and control The five developments operate in different systems: semiconductor trade, small-business finance, mobile security, environmental permitting and higher-education restructuring. Each changes who may provide access, deploy capital or exercise authority. Their consequences will depend less on the formal transfer than on licensing, underwriting, authentication, enforcement and the credibility of the plans that follow.",
+    "version": 6,
+    "subject": "capacity",
+    "composition": "spread-facing-measures-aperture-frame-trunk-branches",
+    "signature": "issue:spread-facing-measures-aperture-frame-trunk-branches",
+    "phrase": "Technology controls / contrasting scales",
+    "seed": 2809412246,
+    "geometry": "<g transform=\"translate(60 175) scale(2.4)\"><path d=\"M5 7H95V93H5ZM27 29V72H73V29Z\" fill=\"$ink\" fill-rule=\"evenodd\"/><path d=\"M40 15V85M60 15V85\" stroke=\"$accent\" stroke-width=\"7\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M15 90V15H90M15 50H70V90M50 15V35\" fill=\"none\" stroke=\"$ink\" stroke-width=\"10\"/><circle cx=\"70\" cy=\"90\" r=\"9\" fill=\"$accent\"/></g><path d=\"M315 100V500\" stroke=\"$support\" stroke-width=\"5\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "capacity",
+        "storyNumbers": [
+          "02"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "01"
+        ],
+        "score": 13
+      },
+      {
+        "concept": "enforcement",
+        "storyNumbers": [
+          "03",
+          "05"
+        ],
+        "score": 4
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 49,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 050: Technology controls / contrasting scales\"><title>Field Brief · 050 · Technology controls / contrasting scales</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(60 175) scale(2.4)\"><path d=\"M5 7H95V93H5ZM27 29V72H73V29Z\" fill=\"#221a14\" fill-rule=\"evenodd\"/><path d=\"M40 15V85M60 15V85\" stroke=\"#8a2a36\" stroke-width=\"7\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M15 90V15H90M15 50H70V90M50 15V35\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"10\"/><circle cx=\"70\" cy=\"90\" r=\"9\" fill=\"#8a2a36\"/></g><path d=\"M315 100V500\" stroke=\"#c5ad88\" stroke-width=\"5\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 050 / 2026-11-17</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Technology controls / contrasting scales</text></g></svg>"
+  },
+  "fb:2026-11-18": {
+    "key": "fb",
+    "date": "2026-11-18",
+    "no": "051",
+    "identity": "Field Brief",
+    "theme": "complements",
+    "framing": "Britain's inflation release separates fuel pressure from steadier underlying prices. U.S. officials address a widening series of technology outages, Treasury finalizes retirement-enrollment rules, Voyager 1 reaches a one-light-day milestone, and North Carolina assigns more electricity-system risk to large data centers while approving household rate increases. Different systems, different obligations These developments have different causes and time horizons. Britain's price release measures a current household cost squeeze; U.S. outage explanations remain provisional; retirement rules govern how defaults become payroll actions; Voyager makes a physical communication limit visible; and North Carolina's utility orders allocate investment costs and risk. Their practical tests are correspondingly specific: persistent inflation beyond fuel, documented incident findings, accurate enrollment and opt-out systems, reliable delayed spacecraft commands, and enforceable large-load contracts. A policy announcement, a technical explanation and a calculated milestone each require a different kind of verification.",
+    "version": 6,
+    "subject": "evidence",
+    "composition": "spread-unequal-dialogue-disclosure-ledger-power-junction",
+    "signature": "issue:spread-unequal-dialogue-disclosure-ledger-power-junction",
+    "phrase": "Prices / capacity & comparison",
+    "seed": 3789712898,
+    "geometry": "<g transform=\"translate(65 115) scale(3.15)\"><path d=\"M8 8H92V92H8Z\" fill=\"$ink\"/><path d=\"M22 25H78M22 45H78M22 65H48\" stroke=\"$paper\" stroke-width=\"7\"/><path d=\"M60 64H96V96H60Z\" fill=\"$accent\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M45 3H57V98H45ZM5 34H97V46H5Z\" fill=\"$ink\"/><circle cx=\"51\" cy=\"40\" r=\"22\" fill=\"$accent\"/><path d=\"M51 56V84H93\" fill=\"none\" stroke=\"$support\" stroke-width=\"10\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "evidence",
+        "storyNumbers": [
+          "01",
+          "02",
+          "05"
+        ],
+        "score": 27
+      },
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [],
+        "score": 12
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "enforcement",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "risk",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "labor",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 50,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 051: Prices / capacity &amp; comparison\"><title>Field Brief · 051 · Prices / capacity &amp; comparison</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 115) scale(3.15)\"><path d=\"M8 8H92V92H8Z\" fill=\"#221a14\"/><path d=\"M22 25H78M22 45H78M22 65H48\" stroke=\"#f1e6d0\" stroke-width=\"7\"/><path d=\"M60 64H96V96H60Z\" fill=\"#8a2a36\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M45 3H57V98H45ZM5 34H97V46H5Z\" fill=\"#221a14\"/><circle cx=\"51\" cy=\"40\" r=\"22\" fill=\"#8a2a36\"/><path d=\"M51 56V84H93\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"10\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 051 / 2026-11-18</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Prices / capacity &amp; comparison</text></g></svg>"
+  },
+  "fb:2026-11-19": {
+    "key": "fb",
+    "date": "2026-11-19",
+    "no": "052",
+    "identity": "Field Brief",
+    "theme": "allocation",
+    "framing": "The IEA measures the enduring reach of the Hormuz energy shock. New U.S. controls change foundry access for Chinese chip designers, a HIPAA rule accelerates health-record access, Southeast Asia agreements combine trade and strategic investment, and North Carolina advances a new way to divide food-assistance costs. Security decisions are becoming allocation decisions The five developments do not form one policy program. They do, however, each convert a broad risk into an allocation choice: energy import exposure, access to chip fabrication, control of health information, public support for overseas commerce and responsibility for food-assistance costs. The relevant evidence differs. The IEA offers scenarios rather than predictions; TSMC's operational response is reported against a published rule; HIPAA creates enforceable timelines after a transition; commercial announcements mix binding and prospective items; and North Carolina's formula still awaits gubernatorial action.",
+    "version": 6,
+    "subject": "infrastructure",
+    "composition": "spread-long-section-service-rack-control-loop",
+    "signature": "issue:spread-long-section-service-rack-control-loop",
+    "phrase": "Energy security / feedback",
+    "seed": 446427797,
+    "geometry": "<g transform=\"translate(70 110) scale(1.75)\"><path d=\"M12 3H88V97H12Z\" fill=\"$ink\"/><path d=\"M25 24H75M25 49H75M25 74H75\" stroke=\"$paper\" stroke-width=\"10\"/><path d=\"M90 27H99V81H90Z\" fill=\"$accent\"/></g><g transform=\"translate(265 270) scale(2.75)\"><path d=\"M15 70V22H78V70H50\" fill=\"none\" stroke=\"$ink\" stroke-width=\"9\"/><circle cx=\"50\" cy=\"70\" r=\"19\" fill=\"$accent\"/><path d=\"M50 45V12M34 28L50 12L66 28\" fill=\"none\" stroke=\"$support\" stroke-width=\"6\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "01",
+          "02"
+        ],
+        "score": 26
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "enforcement",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "risk",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 51,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 052: Energy security / feedback\"><title>Field Brief · 052 · Energy security / feedback</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(70 110) scale(1.75)\"><path d=\"M12 3H88V97H12Z\" fill=\"#221a14\"/><path d=\"M25 24H75M25 49H75M25 74H75\" stroke=\"#f1e6d0\" stroke-width=\"10\"/><path d=\"M90 27H99V81H90Z\" fill=\"#8a2a36\"/></g><g transform=\"translate(265 270) scale(2.75)\"><path d=\"M15 70V22H78V70H50\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><circle cx=\"50\" cy=\"70\" r=\"19\" fill=\"#8a2a36\"/><path d=\"M50 45V12M34 28L50 12L66 28\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"6\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 052 / 2026-11-19</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Energy security / feedback</text></g></svg>"
+  },
+  "cp:2026-11-20": {
+    "version": 4,
+    "key": "cp",
+    "date": "2026-11-20",
+    "no": "017",
+    "identity": "The Workbook",
+    "theme": "identification",
+    "subject": "constraints",
+    "composition": "constraint-frame",
+    "signature": "workbook:constraint-frame",
+    "phrase": "Constraints & allocation",
+    "seed": 2080726920,
+    "framing": "Econometrics A panel regression follows 240 firms for eight years. After firm and year fixed effects are included, residuals may remain correlated within firms over time and across firms within a year because of common shocks. Which statements are defensible? Two-way cluster-robust inference Common shocks Few clusters (A), (B), and (D) are correct. Firm clustering permits arbitrary serial dependence within a firm but treats different firms as independent, leaving same-year cross-firm dependence unaddressed. Two-way clustering combines firm and year covariance contributions, net of their intersection, under suitable many-cluster conditions. Fixed effects absorb additive firm and year means; they do not force residual independence, so (C) is false. Eight year clusters provide little support for a conventional cluster asymptotic approximation, making small-sample corrections, randomization-based methods when justified, or other design-specific checks important. Microeconomics A regulated utility must raise a fixed amount of revenue above marginal cost. It serves two independent markets with constant absolute demand elasticities of 2 and 4, faces the same marginal cost in both, and assigns no distributional weights. Under the Ramsey inverse-elasticity rule, how should the proportional markups compare? Ramsey pricing Inverse-elasticity rule Revenue-constrained welfare maximization (A) is correct. With independent demands and equal welfare weights, the Ramsey rule makes the proportional markup inversely proportional to the absolute elasticity. The ratio is (1/2)/(1/4) = 2, so the elasticity-2 market bears twice the proportional markup of the elasticity-4 market. Equal marginal costs do not imply equal optimal markups when demand responses differ, ruling out (C). The more elastic market generally receives a smaller, not necessarily zero, markup, so (B) and (D) also fail. Macroeconomics An economy has production Y = ZK 0.35 L 0.65 . Over one year, capital grows 4%, labor hours grow 1%, and measured total factor productivity Z grows 2%. Using the usual log-change approximation, which statements are defensible? Growth accounting Solow residual Capital deepening (A), (B), and (D) are correct. The growth-accounting approximation gives 2 + 1.4 + 0.65 = 4.05% output growth. Subtracting labor growth gives roughly 3.05% labor-productivity growth, decomposed into 2% measured TFP growth plus 0.35(4 − 1) = 1.05 percentage points from capital deepening. Because Z is a residual under the maintained production function, it can reflect omitted inputs, utilization, quality change, measurement error, and misspecification. Therefore (C) overstates an accounting identity as a causal technology estimate. Environmental economics After learning that tap water contains an undesirable contaminant, a household buys a $120 filter. The filter also improves taste, and the household may value that co-benefit. What can the purchase most defensibly reveal about willingness to pay for contaminant reduction? Averting behavior Joint products Revealed-preference bounds (B) is correct. Choosing the filter reveals that its perceived total benefit, including contaminant reduction and taste improvement, is at least its perceived full cost under the household's choice conditions. The expenditure is not automatically compensating variation for one attribute. Joint benefits, maintenance and time costs, imperfect effectiveness, and risk beliefs prevent the $120 price from isolating contaminant-reduction value. Thus (A) and (C) impose unsupported equalities or inequalities, while (D) ignores the revealed-preference content of defensive purchases. Causal inference A matched observational study balances measured covariates and then applies Rosenbaum's sensitivity model. The parameter Γ bounds how much two matched units' odds of treatment may differ because of an unobserved covariate. Which statements are defensible? Rosenbaum bounds Hidden-bias sensitivity analysis Matched observational studies (A), (B), and (D) are correct. Γ = 1 imposes equal treatment odds within a matched set, the benchmark of no hidden treatment-selection bias. Robustness through Γ = 2 means that, under the Rosenbaum model, an unobserved factor could alter the odds by up to twofold without overturning the stated inference. Observed balance cannot establish balance on unobserved causes, so (C) is false. Sensitivity analysis quantifies vulnerability to a modeled departure; even a large Γ threshold is not a proof of identification or a universal guarantee against all confounding structures. Statistics & inference A mixed model contains a random-intercept variance constrained to be nonnegative. A likelihood-ratio test evaluates the null that this variance equals zero. True or false: because the null lies on the boundary of the parameter space, the usual interior-parameter χ 2 1 reference distribution need not apply; under a simple regular case, the asymptotic null distribution can be a 50:50 mixture of a point mass at zero and χ 2 1 . Boundary hypotheses Likelihood-ratio tests Mixture chi-square distributions True. Zero is a boundary point for a variance component, so the regular interior-parameter derivation of a χ 2 1 limit fails. In a simple one-component setting with the remaining regularity conditions, half of the local realizations pile up at the constrained estimate zero and half contribute a χ 2 1 component, yielding the stated mixture. More complicated random-effects structures can have different mixtures or require simulation or bootstrap calibration, so the simple mixture is not universal. Resource economics A fishery introduces tradable quotas for a target species, fixes total allowable catch using a biological assessment, and allows quota trading. Incidental bycatch of an unpriced non-target species remains possible. Which statements are defensible? Individual transferable quotas Quota rents Bycatch externalities (A), (B), and (D) are correct. With credible catch accounting and tradability, vessels with high marginal costs can sell quota to lower-cost vessels, improving cost effectiveness for the target cap. Binding quota acquires scarcity value, and initial allocation affects who receives that rent even if ideal trading makes the final catch allocation efficient. An unpriced and uncapped bycatch effect remains external to the target-species quota, so (C) is false. Monitoring and complementary bycatch controls are often required to protect non-target stocks and deter misreporting or discarding. Empirical research design A multi-country survey uses the same questionnaire to compare a latent financial-security index. Investigators worry that respondents with the same underlying security may interpret some items differently across countries. Which practices or claims are defensible? Measurement invariance Differential item functioning Multigroup latent-variable models (A), (B), and (D) are correct. Differential item functioning means that group membership predicts an item response after conditioning on the latent trait, threatening direct score comparisons. Anchor items and multigroup IRT or factor models can place groups on a common scale when their identifying assumptions are credible and can accommodate selected noninvariant items. High within-country reliability does not establish equal loadings, thresholds, or item characteristic curves across countries, so (C) is false. Transparent invariance restrictions and sensitivity analyses reveal whether the substantive ranking or gap depends on the measurement model.",
+    "questionPositions": [
+      2,
+      6,
+      7
+    ],
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"The Workbook, set 017: Constraints &amp; allocation\"><title>The Workbook · 017 · Constraints &amp; allocation</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f7f7f3\"/><g><path d=\"M60 60H540M60 120H540M60 180H540M60 240H540M60 300H540M60 360H540M60 420H540M60 480H540M60 60V500M120 60V500M180 60V500M240 60V500M300 60V500M360 60V500M420 60V500M480 60V500M540 60V500\" fill=\"none\" stroke=\"#1c2f4a\" opacity=\".12\"/><path d=\"M95 125H505V465H95Z\" fill=\"none\" stroke=\"#1c2f4a\" stroke-width=\"18\"/><path d=\"M95 295H245M355 295H505\" stroke=\"#b5ced1\" stroke-width=\"32\"/><path d=\"M250 210H350V380H250Z\" fill=\"#0e5360\"/><path d=\"M300 135V210M300 380V455\" stroke=\"#1c2f4a\" stroke-width=\"10\"/><circle cx=\"300\" cy=\"295\" r=\"24\" fill=\"#1c2f4a\"/></g><path d=\"M42 570H558\" stroke=\"#1c2f4a\" stroke-width=\"2\"/><g fill=\"#1c2f4a\"><text x=\"42\" y=\"634\" font-family=\"STIX Two Text,Georgia,serif\" font-size=\"48\">The Workbook</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">SET 017 / 2026-11-20</text><text x=\"42\" y=\"740\" font-family=\"STIX Two Text,Georgia,serif\" font-size=\"26\">Constraints &amp; allocation</text></g></svg>"
+  },
+  "fb:2026-11-20": {
+    "key": "fb",
+    "date": "2026-11-20",
+    "no": "053",
+    "identity": "Field Brief",
+    "theme": "complements",
+    "framing": "The Senate advances a consequential rewrite of infrastructure permitting. Anthropic's public debut exposes frontier AI to shareholder discipline, the FCC narrows direct access to U.S. phone numbers, Europe delays methane-reporting duties, and North Carolina extends its child-care policy work as a subsidy floor begins reaching providers. These are separate tests of capacity and authority The five developments do not form a single program. The Senate vote reallocates authority across federal review, Anthropic's IPO exposes AI expansion to public capital, the FCC restricts access to communications infrastructure, Europe postpones an environmental reporting regime, and North Carolina continues a specific child-care financing experiment. Their evidence and status differ: one chamber has passed a bill; a company has completed a listing; an agency has voted; EU negotiators have a provisional agreement; and a state executive order extends work around an enacted subsidy floor. Each should be judged at that stage, without treating announced intent as final results.",
+    "version": 6,
+    "subject": "capacity",
+    "composition": "study-separate-registers-idle-stock-fabrication-disc-measured-range",
+    "signature": "issue:study-separate-registers-idle-stock-fabrication-disc-measured-range",
+    "phrase": "Permitting / separate decisions",
+    "seed": 2473116832,
+    "geometry": "<g transform=\"translate(65 105) scale(1.95)\"><path d=\"M8 30H92V90H8Z\" fill=\"$ink\"/><path d=\"M20 42H80M20 56H80M20 70H80\" stroke=\"$paper\" stroke-width=\"5\"/><path d=\"M40 5H60V25H40Z\" fill=\"$accent\"/></g><g transform=\"translate(350 280) scale(1.8)\"><circle cx=\"50\" cy=\"50\" r=\"44\" fill=\"$accent\"/><path d=\"M24 16V84M50 6V94M76 16V84M14 27H86M6 52H94M16 77H84\" stroke=\"$paper\" stroke-width=\"5\"/></g><g transform=\"translate(365 105) scale(1.12)\"><path d=\"M10 20H90M10 80H90M25 50H75M25 37V63M75 37V63\" stroke=\"$ink\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"50\" r=\"14\" fill=\"$accent\"/><path d=\"M50 6V30M50 70V94\" stroke=\"$support\" stroke-width=\"7\"/></g><path d=\"M305 95V505\" stroke=\"$support\" stroke-width=\"5\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "capacity",
+        "storyNumbers": [
+          "02"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "01"
+        ],
+        "score": 13
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 52,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 053: Permitting / separate decisions\"><title>Field Brief · 053 · Permitting / separate decisions</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 105) scale(1.95)\"><path d=\"M8 30H92V90H8Z\" fill=\"#221a14\"/><path d=\"M20 42H80M20 56H80M20 70H80\" stroke=\"#f1e6d0\" stroke-width=\"5\"/><path d=\"M40 5H60V25H40Z\" fill=\"#8a2a36\"/></g><g transform=\"translate(350 280) scale(1.8)\"><circle cx=\"50\" cy=\"50\" r=\"44\" fill=\"#8a2a36\"/><path d=\"M24 16V84M50 6V94M76 16V84M14 27H86M6 52H94M16 77H84\" stroke=\"#f1e6d0\" stroke-width=\"5\"/></g><g transform=\"translate(365 105) scale(1.12)\"><path d=\"M10 20H90M10 80H90M25 50H75M25 37V63M75 37V63\" stroke=\"#221a14\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"50\" r=\"14\" fill=\"#8a2a36\"/><path d=\"M50 6V30M50 70V94\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M305 95V505\" stroke=\"#c5ad88\" stroke-width=\"5\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 053 / 2026-11-20</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Permitting / separate decisions</text></g></svg>"
+  },
+  "sp:2026-11-20": {
+    "version": 6,
+    "key": "sp",
+    "date": "2026-11-20",
+    "no": "009",
+    "identity": "Loblolly & Logit",
+    "theme": "complements",
+    "subject": "adaptation",
+    "composition": "corridor-chokepoint",
+    "signature": "loblolly:corridor-chokepoint",
+    "phrase": "Rights, routes & redundancy",
+    "seed": 2855127426,
+    "framing": "Editor's synthesisWhen a route becomes an economic institutionInfrastructure is often described in physical units—miles of pipe, port days, renewable shares, gigawatts of compute. This week’s evidence shows that the decisive margins sit around those units: who has authority to assemble a corridor, which scenario justifies redundancy, how adjustment costs arrive before innovation diffuses, and how contracts allocate risk before a machine draws power.The common object is a network whose value depends on continuity. Eminent domain can break a chain of parcel vetoes; ports and straits can become single points of climate failure; innovation changes complementary capital; and leveraged compute contracts can accelerate demand for electricity and land. Private decisions therefore spill across places, counterparties and time.That does not make every large project socially valuable or every bottleneck a case for intervention. Each claim needs its own counterfactual: negotiated routing without federal authority, a port system with inventories and substitutes, a macro path without a green-composition shock, an energy scenario under different policies, or a compute buildout that internalizes both financial and environmental costs.The question to carry forward: which rule keeps a valuable flow moving while making the builder account for the burdens left along the route?",
+    "geometry": "<path d=\"M55 450Q145 400 205 315T330 245T545 135\" fill=\"none\" stroke=\"$ink\" stroke-width=\"34\"/><path d=\"M55 450Q145 400 205 315T330 245T545 135\" fill=\"none\" stroke=\"$paper\" stroke-width=\"10\" stroke-dasharray=\"18 13\"/><path d=\"M255 105V440M345 105V440\" stroke=\"$accent\" stroke-width=\"6\"/><path d=\"M235 125H365M235 420H365\" stroke=\"$accent\" stroke-width=\"15\"/><circle cx=\"300\" cy=\"265\" r=\"30\" fill=\"$support\" stroke=\"$ink\" stroke-width=\"7\"/><path d=\"M95 135Q165 95 230 135M370 470Q455 425 520 455\" fill=\"none\" stroke=\"$ink\" stroke-width=\"9\"/>",
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Loblolly &amp; Logit, issue 009: Rights, routes &amp; redundancy\"><title>Loblolly &amp; Logit · 009 · Rights, routes &amp; redundancy</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f3f0e6\"/><g><g fill=\"none\" stroke=\"#1f4a3b\" opacity=\".16\"><path d=\"M-20 460Q150 290 300 440T620 410M-20 480Q150 310 300 460T620 430M-20 500Q150 330 300 480T620 450M-20 520Q150 350 300 500T620 470\"/></g><path d=\"M55 450Q145 400 205 315T330 245T545 135\" fill=\"none\" stroke=\"#1f4a3b\" stroke-width=\"34\"/><path d=\"M55 450Q145 400 205 315T330 245T545 135\" fill=\"none\" stroke=\"#f3f0e6\" stroke-width=\"10\" stroke-dasharray=\"18 13\"/><path d=\"M255 105V440M345 105V440\" stroke=\"#b4532e\" stroke-width=\"6\"/><path d=\"M235 125H365M235 420H365\" stroke=\"#b4532e\" stroke-width=\"15\"/><circle cx=\"300\" cy=\"265\" r=\"30\" fill=\"#e3b456\" stroke=\"#1f4a3b\" stroke-width=\"7\"/><path d=\"M95 135Q165 95 230 135M370 470Q455 425 520 455\" fill=\"none\" stroke=\"#1f4a3b\" stroke-width=\"9\"/></g><path d=\"M42 570H558\" stroke=\"#1f4a3b\" stroke-width=\"2\"/><g fill=\"#1f4a3b\"><text x=\"42\" y=\"634\" font-family=\"Ectros,Georgia,serif\" font-size=\"43\">Loblolly &amp; Logit</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 009 / 2026-11-20</text><text x=\"42\" y=\"740\" font-family=\"Ectros,Georgia,serif\" font-size=\"26\">Rights, routes &amp; redundancy</text></g></svg>"
+  },
+  "fb:2026-11-23": {
+    "key": "fb",
+    "date": "2026-11-23",
+    "no": "056",
+    "identity": "Field Brief",
+    "theme": "institutions",
+    "framing": "COP31 closes without an overarching decision after negotiators split over fossil-fuel language. A new executive order reaches congressional requests to federal contractors, the White House appoints a national cyber director, the United States loses measles elimination status, and Western North Carolina receives a major life-sciences recovery investment. Five developments with different institutional consequences These stories do not support a single thesis. COP31 ended without an overarching decision; the contractor order asserts executive control that may be contested; the cyber appointment changes coordination responsibility; the measles finding is a formal epidemiological classification; and the North Carolina award is an intended investment whose results remain prospective. Their common discipline is evidentiary rather than thematic: distinguish a failed consensus from the narrower decisions that survived, an order from its eventual legal reach, an appointment from operational performance, a disease classification from uniform nationwide spread, and grant approval from realized regional development.",
+    "version": 6,
+    "subject": "risk",
+    "composition": "spread-facing-measures-exposure-field-staffed-bench",
+    "signature": "issue:spread-facing-measures-exposure-field-staffed-bench",
+    "phrase": "Climate diplomacy / productive capacity",
+    "seed": 3017296215,
+    "geometry": "<g transform=\"translate(60 175) scale(2.4)\"><circle cx=\"50\" cy=\"50\" r=\"43\" fill=\"none\" stroke=\"$ink\" stroke-width=\"10\"/><path d=\"M16 20L81 85M8 45L56 93M42 8L93 59\" stroke=\"$support\" stroke-width=\"6\"/><circle cx=\"51\" cy=\"49\" r=\"14\" fill=\"$accent\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M5 57H95V68H5ZM16 68V96M84 68V96\" fill=\"$ink\" stroke=\"$ink\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"22\" r=\"16\" fill=\"$accent\"/><path d=\"M31 54V44Q50 29 69 44V54Z\" fill=\"$support\"/></g><path d=\"M315 100V500\" stroke=\"$support\" stroke-width=\"5\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "risk",
+        "storyNumbers": [
+          "01"
+        ],
+        "score": 23
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 55,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 056: Climate diplomacy / productive capacity\"><title>Field Brief · 056 · Climate diplomacy / productive capacity</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(60 175) scale(2.4)\"><circle cx=\"50\" cy=\"50\" r=\"43\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"10\"/><path d=\"M16 20L81 85M8 45L56 93M42 8L93 59\" stroke=\"#c5ad88\" stroke-width=\"6\"/><circle cx=\"51\" cy=\"49\" r=\"14\" fill=\"#8a2a36\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M5 57H95V68H5ZM16 68V96M84 68V96\" fill=\"#221a14\" stroke=\"#221a14\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"22\" r=\"16\" fill=\"#8a2a36\"/><path d=\"M31 54V44Q50 29 69 44V54Z\" fill=\"#c5ad88\"/></g><path d=\"M315 100V500\" stroke=\"#c5ad88\" stroke-width=\"5\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 056 / 2026-11-23</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Climate diplomacy / productive capacity</text></g></svg>"
+  },
+  "fb:2026-11-21": {
+    "key": "fb",
+    "date": "2026-11-21",
+    "no": "054",
+    "identity": "Field Brief",
+    "theme": "change",
+    "framing": "Recovered November 23, 2026, from developments available by this edition’s date. A sharp equity selloff, a drug-review rejection, European budget support, space-research awards and North Carolina’s deepening drought raise different questions about evidence and resources. Different claims on scarce resources These developments have distinct evidentiary foundations: observed market prices, a regulatory judgment about unreliable trial data, a completed financing release, prospective research awards and dated water-supply measurements. They should not be read as one common economic trend. Their practical tests also differ. Financing conditions must translate into investment decisions; medical claims require reliable trials; budget support requires accountable use; research awards require demonstrations; and drought response requires local conservation and replenished storage.",
+    "version": 6,
+    "subject": "evidence",
+    "composition": "study-stepped-review-observation-window-shared-load-sampling-window",
+    "signature": "issue:study-stepped-review-observation-window-shared-load-sampling-window",
+    "phrase": "Market repricing / stages of delivery",
+    "seed": 2567030290,
+    "geometry": "<g transform=\"translate(60 315) scale(1.75)\"><path d=\"M6 12H94V88H6Z\" fill=\"none\" stroke=\"$ink\" stroke-width=\"10\"/><path d=\"M17 50Q50 17 83 50Q50 83 17 50Z\" fill=\"$support\"/><circle cx=\"50\" cy=\"50\" r=\"16\" fill=\"$accent\"/></g><g transform=\"translate(245 220) scale(1.6)\"><path d=\"M2 20H98V35H2ZM12 35H30V95H12ZM70 35H88V72H70Z\" fill=\"$ink\"/><path d=\"M43 35H57V60H43Z\" fill=\"$accent\"/><path d=\"M65 89H94\" stroke=\"$support\" stroke-width=\"9\"/></g><g transform=\"translate(405 90) scale(1.4)\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"none\" stroke=\"$ink\" stroke-width=\"9\"/><path d=\"M12 50H50V12\" fill=\"none\" stroke=\"$accent\" stroke-width=\"8\"/><circle cx=\"66\" cy=\"66\" r=\"9\" fill=\"$support\"/></g><path d=\"M60 510H242V410H415V245H550\" fill=\"none\" stroke=\"$support\" stroke-width=\"9\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "evidence",
+        "storyNumbers": [
+          "02"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 53,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 054: Market repricing / stages of delivery\"><title>Field Brief · 054 · Market repricing / stages of delivery</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(60 315) scale(1.75)\"><path d=\"M6 12H94V88H6Z\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"10\"/><path d=\"M17 50Q50 17 83 50Q50 83 17 50Z\" fill=\"#c5ad88\"/><circle cx=\"50\" cy=\"50\" r=\"16\" fill=\"#8a2a36\"/></g><g transform=\"translate(245 220) scale(1.6)\"><path d=\"M2 20H98V35H2ZM12 35H30V95H12ZM70 35H88V72H70Z\" fill=\"#221a14\"/><path d=\"M43 35H57V60H43Z\" fill=\"#8a2a36\"/><path d=\"M65 89H94\" stroke=\"#c5ad88\" stroke-width=\"9\"/></g><g transform=\"translate(405 90) scale(1.4)\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><path d=\"M12 50H50V12\" fill=\"none\" stroke=\"#8a2a36\" stroke-width=\"8\"/><circle cx=\"66\" cy=\"66\" r=\"9\" fill=\"#c5ad88\"/></g><path d=\"M60 510H242V410H415V245H550\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"9\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 054 / 2026-11-21</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Market repricing / stages of delivery</text></g></svg>"
+  },
+  "fb:2026-11-22": {
+    "key": "fb",
+    "date": "2026-11-22",
+    "no": "055",
+    "identity": "Field Brief",
+    "theme": "institutions",
+    "framing": "Recovered November 23, 2026, using reporting and documents available before Sunday morning. A renewed credit-card proposal, an AI-assisted proof claim, a prison agreement, APEC’s cooperation agenda and North Carolina fisheries decisions each face a different implementation test. Authority, verification and delivery A political promise, a proposed mathematical proof, a construction agreement, a voluntary international declaration and a rule awaiting further review occupy different stages. None should be reported as a completed outcome merely because an institution announced it. The relevant next evidence is specific: legislative action and credit availability, independent proof checks, funded and accountable prison operations, implemented trade procedures, and effective fisheries rules with ecological monitoring. These stories do not establish one common policy direction.",
+    "version": 6,
+    "subject": "capacity",
+    "composition": "spread-unequal-dialogue-control-loop-disclosure-ledger",
+    "signature": "issue:spread-unequal-dialogue-control-loop-disclosure-ledger",
+    "phrase": "Credit policy / disclosure",
+    "seed": 226788905,
+    "geometry": "<g transform=\"translate(65 115) scale(3.15)\"><path d=\"M15 70V22H78V70H50\" fill=\"none\" stroke=\"$ink\" stroke-width=\"9\"/><circle cx=\"50\" cy=\"70\" r=\"19\" fill=\"$accent\"/><path d=\"M50 45V12M34 28L50 12L66 28\" fill=\"none\" stroke=\"$support\" stroke-width=\"6\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M8 8H92V92H8Z\" fill=\"$ink\"/><path d=\"M22 25H78M22 45H78M22 65H48\" stroke=\"$paper\" stroke-width=\"7\"/><path d=\"M60 64H96V96H60Z\" fill=\"$accent\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 14
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 54,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 055: Credit policy / disclosure\"><title>Field Brief · 055 · Credit policy / disclosure</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 115) scale(3.15)\"><path d=\"M15 70V22H78V70H50\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><circle cx=\"50\" cy=\"70\" r=\"19\" fill=\"#8a2a36\"/><path d=\"M50 45V12M34 28L50 12L66 28\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"6\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M8 8H92V92H8Z\" fill=\"#221a14\"/><path d=\"M22 25H78M22 45H78M22 65H48\" stroke=\"#f1e6d0\" stroke-width=\"7\"/><path d=\"M60 64H96V96H60Z\" fill=\"#8a2a36\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 055 / 2026-11-22</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Credit policy / disclosure</text></g></svg>"
+  },
+  "fb:2026-11-24": {
+    "key": "fb",
+    "date": "2026-11-24",
+    "no": "057",
+    "identity": "Field Brief",
+    "theme": "institutions",
+    "framing": "The Justice Department moves a defined pool of assets from restraint toward forfeiture after the Binance theft. U.S. business activity remains expansive but cools, a court permits an emergency lead-azide detonation, the White House orders faster pursuit of federal capital cases, and a North Carolina recount helps set the next House majority. Five developments with separate institutional tests These developments do not form one story. The cryptocurrency case concerns asset recovery after a cyber theft; the PMI is preliminary evidence about growth and prices; the Iowa ruling permits an emergency hazardous-waste operation; the capital-punishment memorandum changes executive enforcement priorities; and the North Carolina recount helps determine congressional control. Each carries a distinct verification test: a forfeiture judgment and returned assets, subsequent official economic data, measured environmental exposure after the detonation, case-level implementation within judicial safeguards, and certified election results followed by the actual conduct of divided government.",
+    "version": 6,
+    "subject": "enforcement",
+    "composition": "spread-long-section-review-docket-idle-stock",
+    "signature": "issue:spread-long-section-review-docket-idle-stock",
+    "phrase": "Cyber recovery / idle capital",
+    "seed": 2919798991,
+    "geometry": "<g transform=\"translate(70 110) scale(1.75)\"><path d=\"M13 3H70L92 25V97H13Z\" fill=\"$ink\"/><path d=\"M28 35H76M28 54H76M28 73H55\" stroke=\"$paper\" stroke-width=\"7\"/><path d=\"M62 79L73 90L94 64\" fill=\"none\" stroke=\"$accent\" stroke-width=\"9\"/></g><g transform=\"translate(265 270) scale(2.75)\"><path d=\"M8 30H92V90H8Z\" fill=\"$ink\"/><path d=\"M20 42H80M20 56H80M20 70H80\" stroke=\"$paper\" stroke-width=\"5\"/><path d=\"M40 5H60V25H40Z\" fill=\"$accent\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "enforcement",
+        "storyNumbers": [
+          "03",
+          "04"
+        ],
+        "score": 4
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "risk",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 56,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 057: Cyber recovery / idle capital\"><title>Field Brief · 057 · Cyber recovery / idle capital</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(70 110) scale(1.75)\"><path d=\"M13 3H70L92 25V97H13Z\" fill=\"#221a14\"/><path d=\"M28 35H76M28 54H76M28 73H55\" stroke=\"#f1e6d0\" stroke-width=\"7\"/><path d=\"M62 79L73 90L94 64\" fill=\"none\" stroke=\"#8a2a36\" stroke-width=\"9\"/></g><g transform=\"translate(265 270) scale(2.75)\"><path d=\"M8 30H92V90H8Z\" fill=\"#221a14\"/><path d=\"M20 42H80M20 56H80M20 70H80\" stroke=\"#f1e6d0\" stroke-width=\"5\"/><path d=\"M40 5H60V25H40Z\" fill=\"#8a2a36\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 057 / 2026-11-24</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Cyber recovery / idle capital</text></g></svg>"
+  },
+  "fb:2026-11-25": {
+    "key": "fb",
+    "date": "2026-11-25",
+    "no": "058",
+    "identity": "Field Brief",
+    "theme": "institutions",
+    "framing": "CrowdStrike proposes a $43.9 billion cybersecurity combination. FDA approves a new early-stage breast-cancer hormone therapy, the FTC files a $100 million SHEIN settlement, Savannah River advances domestic advanced-reactor fuel, and North Carolina backs a high-wage engineering hub in Charlotte. Five developments with distinct tests of delivery The five stories do not share a single policy direction. Each instead has a different next test: regulatory and shareholder review for the cybersecurity merger; mature survival, safety and access evidence for the cancer therapy; court approval and actual consumer redress in the SHEIN case; delivered fuel under safeguards and cost control at Savannah River; and verified jobs and wages in Charlotte. Across those separate records, announced scale is not the same as completed public value. The useful evidence will arrive through approvals, implementation data and independently verifiable outcomes rather than through the initial headline alone.",
+    "version": 6,
+    "subject": "enforcement",
+    "composition": "study-broad-and-narrow-threshold-gate-hiring-cohorts-sampling-window",
+    "signature": "issue:study-broad-and-narrow-threshold-gate-hiring-cohorts-sampling-window",
+    "phrase": "Cybersecurity / unequal capacity",
+    "seed": 2592796684,
+    "geometry": "<g transform=\"translate(75 100) scale(2.45)\"><path d=\"M12 90V10H88V90M50 10V55\" fill=\"none\" stroke=\"$ink\" stroke-width=\"8\"/><path d=\"M5 70H40M60 70H95\" stroke=\"$accent\" stroke-width=\"8\"/></g><g transform=\"translate(360 130) scale(1.7)\"><path d=\"M3 94V8H24V94M40 94V38H61V94M77 94V68H98V94\" fill=\"$accent\"/><path d=\"M2 98H99\" stroke=\"$ink\" stroke-width=\"6\"/></g><g transform=\"translate(350 355) scale(1.45)\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"none\" stroke=\"$ink\" stroke-width=\"9\"/><path d=\"M12 50H50V12\" fill=\"none\" stroke=\"$accent\" stroke-width=\"8\"/><circle cx=\"66\" cy=\"66\" r=\"9\" fill=\"$support\"/></g><path d=\"M75 495H525M330 130V455\" stroke=\"$support\" stroke-width=\"6\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "enforcement",
+        "storyNumbers": [],
+        "score": 14
+      },
+      {
+        "concept": "labor",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "05"
+        ],
+        "score": 1
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 57,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 058: Cybersecurity / unequal capacity\"><title>Field Brief · 058 · Cybersecurity / unequal capacity</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(75 100) scale(2.45)\"><path d=\"M12 90V10H88V90M50 10V55\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"8\"/><path d=\"M5 70H40M60 70H95\" stroke=\"#8a2a36\" stroke-width=\"8\"/></g><g transform=\"translate(360 130) scale(1.7)\"><path d=\"M3 94V8H24V94M40 94V38H61V94M77 94V68H98V94\" fill=\"#8a2a36\"/><path d=\"M2 98H99\" stroke=\"#221a14\" stroke-width=\"6\"/></g><g transform=\"translate(350 355) scale(1.45)\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><path d=\"M12 50H50V12\" fill=\"none\" stroke=\"#8a2a36\" stroke-width=\"8\"/><circle cx=\"66\" cy=\"66\" r=\"9\" fill=\"#c5ad88\"/></g><path d=\"M75 495H525M330 130V455\" stroke=\"#c5ad88\" stroke-width=\"6\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 058 / 2026-11-25</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Cybersecurity / unequal capacity</text></g></svg>"
+  },
+  "fb:2026-11-26": {
+    "key": "fb",
+    "date": "2026-11-26",
+    "no": "059",
+    "identity": "Field Brief",
+    "theme": "institutions",
+    "framing": "USTR proposes new tariffs after Section 301 findings against 14 economies. U.S. growth is revised sharply higher while inflation remains elevated, a jury convicts Huawei and three subsidiaries, the Justice Department clarifies drone-detection law, and North Carolina creates a six-month Medicaid work-rule grace period. Five developments, five implementation tests The developments have different objects and institutions. The tariff proposals face public comment, negotiation and possible legal challenge; the economic data will be tested against later revisions and the Federal Reserve's December decision; Huawei's verdict moves toward sentencing and potential appeal; drone guidance will be tested in agency procurement and litigation; and North Carolina's Medicaid transition will be measured by coverage continuity after the grace period. The common editorial discipline is narrower than a unifying thesis: distinguish a proposal from an imposed tariff, a revised estimate from a forecast, a verdict from a final sentence, legal guidance from unlimited authority, and a temporary grace period from repeal of the underlying rule.",
+    "version": 6,
+    "subject": "evidence",
+    "composition": "spread-unequal-dialogue-measured-range-shared-load",
+    "signature": "issue:spread-unequal-dialogue-measured-range-shared-load",
+    "phrase": "Trade measures / shared capacity",
+    "seed": 3271269435,
+    "geometry": "<g transform=\"translate(65 115) scale(3.15)\"><path d=\"M10 20H90M10 80H90M25 50H75M25 37V63M75 37V63\" stroke=\"$ink\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"50\" r=\"14\" fill=\"$accent\"/><path d=\"M50 6V30M50 70V94\" stroke=\"$support\" stroke-width=\"7\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M2 20H98V35H2ZM12 35H30V95H12ZM70 35H88V72H70Z\" fill=\"$ink\"/><path d=\"M43 35H57V60H43Z\" fill=\"$accent\"/><path d=\"M65 89H94\" stroke=\"$support\" stroke-width=\"9\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "evidence",
+        "storyNumbers": [
+          "02"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "enforcement",
+        "storyNumbers": [
+          "03"
+        ],
+        "score": 1
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 58,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 059: Trade measures / shared capacity\"><title>Field Brief · 059 · Trade measures / shared capacity</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 115) scale(3.15)\"><path d=\"M10 20H90M10 80H90M25 50H75M25 37V63M75 37V63\" stroke=\"#221a14\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"50\" r=\"14\" fill=\"#8a2a36\"/><path d=\"M50 6V30M50 70V94\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M2 20H98V35H2ZM12 35H30V95H12ZM70 35H88V72H70Z\" fill=\"#221a14\"/><path d=\"M43 35H57V60H43Z\" fill=\"#8a2a36\"/><path d=\"M65 89H94\" stroke=\"#c5ad88\" stroke-width=\"9\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 059 / 2026-11-26</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Trade measures / shared capacity</text></g></svg>"
+  },
+  "fb:2026-11-27": {
+    "key": "fb",
+    "date": "2026-11-27",
+    "no": "060",
+    "identity": "Field Brief",
+    "theme": "change",
+    "framing": "The FCC authorizes a million-module orbital-computing system. China extends a critical-minerals reprieve, a COP31 coalition sets a 2035 electrification target, USDA reopens its foreign-farmland disclosure rule, and Enfield negotiates a data-center energy bargain. Permission, deadlines and delivery These developments do not form one coherent policy story. The orbital-computing license tests whether authorization can precede proof of feasibility at unprecedented scale; China's extension and USDA's reopened comment period change near-term deadlines; the electrification pledge depends on voluntary delivery; and Enfield is still negotiating enforceable local terms. The useful distinction is between permission and performance. A large license, a temporary export reprieve, a coalition target, a rulemaking window and a proposed community agreement each open a path. None guarantees that capital, infrastructure, enforcement or public benefits will follow.",
+    "version": 6,
+    "subject": "infrastructure",
+    "composition": "spread-facing-measures-service-rack-observation-window",
+    "signature": "issue:spread-facing-measures-service-rack-observation-window",
+    "phrase": "Orbital computing / observation",
+    "seed": 2822449482,
+    "geometry": "<g transform=\"translate(60 175) scale(2.4)\"><path d=\"M12 3H88V97H12Z\" fill=\"$ink\"/><path d=\"M25 24H75M25 49H75M25 74H75\" stroke=\"$paper\" stroke-width=\"10\"/><path d=\"M90 27H99V81H90Z\" fill=\"$accent\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M6 12H94V88H6Z\" fill=\"none\" stroke=\"$ink\" stroke-width=\"10\"/><path d=\"M17 50Q50 17 83 50Q50 83 17 50Z\" fill=\"$support\"/><circle cx=\"50\" cy=\"50\" r=\"16\" fill=\"$accent\"/></g><path d=\"M315 100V500\" stroke=\"$support\" stroke-width=\"5\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "01",
+          "05"
+        ],
+        "score": 26
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [
+          "04",
+          "05"
+        ],
+        "score": 4
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "enforcement",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 59,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 060: Orbital computing / observation\"><title>Field Brief · 060 · Orbital computing / observation</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(60 175) scale(2.4)\"><path d=\"M12 3H88V97H12Z\" fill=\"#221a14\"/><path d=\"M25 24H75M25 49H75M25 74H75\" stroke=\"#f1e6d0\" stroke-width=\"10\"/><path d=\"M90 27H99V81H90Z\" fill=\"#8a2a36\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M6 12H94V88H6Z\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"10\"/><path d=\"M17 50Q50 17 83 50Q50 83 17 50Z\" fill=\"#c5ad88\"/><circle cx=\"50\" cy=\"50\" r=\"16\" fill=\"#8a2a36\"/></g><path d=\"M315 100V500\" stroke=\"#c5ad88\" stroke-width=\"5\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 060 / 2026-11-27</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Orbital computing / observation</text></g></svg>"
+  },
+  "sp:2026-11-27": {
+    "version": 6,
+    "key": "sp",
+    "date": "2026-11-27",
+    "no": "010",
+    "identity": "Loblolly & Logit",
+    "theme": "complements",
+    "subject": "adaptation",
+    "composition": "signal-shelter-contours",
+    "signature": "loblolly:signal-shelter-contours",
+    "phrase": "Scarcity, signals & shelter",
+    "seed": 1974048084,
+    "framing": "Editor's synthesisScarcity is observed through institutionsEach reading begins with a visible signal—a cleaner vehicle mix, a house price, an oil price, an intensity ratio or a food index—and asks what sits behind it. The answer is institutional. A boundary rations access; annual insurance mediates long-lived risk; competitive-fringe constraints amplify cartel power; emergency support reshapes conservation; crop geography concentrates an ocean shock.The empirical discipline is to name the counterfactual and the incidence. Cleaner purchases are not sufficient for positive welfare. A risk-adjusted premium is not sufficient for feasible relocation. A planner gap is not automatically one firm’s distortion. Lower energy use is not automatically technical progress. A global commodity forecast is not a household treatment effect.The common policy lesson is narrower than a slogan: improve the signal where information is missing, but repair the constraint that prevents response. Prices work through access, liquidity, contracts, geography and political boundaries. Those channels determine both efficiency and who carries the adjustment.",
+    "geometry": "<path d=\"M55 430Q155 315 275 380T545 295\" fill=\"none\" stroke=\"$ink\" stroke-width=\"10\"/><path d=\"M55 462Q155 347 275 412T545 327\" fill=\"none\" stroke=\"$support\" stroke-width=\"7\"/><path d=\"M70 160H330\" stroke=\"$accent\" stroke-width=\"13\"/><circle cx=\"330\" cy=\"160\" r=\"24\" fill=\"$support\" stroke=\"$ink\" stroke-width=\"7\"/><path d=\"M360 410V255L445 190L530 255V410Z\" fill=\"$paper\" stroke=\"$ink\" stroke-width=\"12\"/><path d=\"M425 410V315H475V410\" fill=\"$support\"/><path d=\"M110 160V350M110 260H275\" stroke=\"$ink\" stroke-width=\"8\"/>",
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Loblolly &amp; Logit, issue 010: Scarcity, signals &amp; shelter\"><title>Loblolly &amp; Logit · 010 · Scarcity, signals &amp; shelter</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f3f0e6\"/><g><g fill=\"none\" stroke=\"#1f4a3b\" opacity=\".16\"><path d=\"M-20 460Q150 290 300 440T620 410M-20 480Q150 310 300 460T620 430M-20 500Q150 330 300 480T620 450M-20 520Q150 350 300 500T620 470\"/></g><path d=\"M55 430Q155 315 275 380T545 295\" fill=\"none\" stroke=\"#1f4a3b\" stroke-width=\"10\"/><path d=\"M55 462Q155 347 275 412T545 327\" fill=\"none\" stroke=\"#e3b456\" stroke-width=\"7\"/><path d=\"M70 160H330\" stroke=\"#b4532e\" stroke-width=\"13\"/><circle cx=\"330\" cy=\"160\" r=\"24\" fill=\"#e3b456\" stroke=\"#1f4a3b\" stroke-width=\"7\"/><path d=\"M360 410V255L445 190L530 255V410Z\" fill=\"#f3f0e6\" stroke=\"#1f4a3b\" stroke-width=\"12\"/><path d=\"M425 410V315H475V410\" fill=\"#e3b456\"/><path d=\"M110 160V350M110 260H275\" stroke=\"#1f4a3b\" stroke-width=\"8\"/></g><path d=\"M42 570H558\" stroke=\"#1f4a3b\" stroke-width=\"2\"/><g fill=\"#1f4a3b\"><text x=\"42\" y=\"634\" font-family=\"Ectros,Georgia,serif\" font-size=\"43\">Loblolly &amp; Logit</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 010 / 2026-11-27</text><text x=\"42\" y=\"740\" font-family=\"Ectros,Georgia,serif\" font-size=\"26\">Scarcity, signals &amp; shelter</text></g></svg>"
+  },
+  "cp:2026-11-27": {
+    "version": 4,
+    "key": "cp",
+    "date": "2026-11-27",
+    "no": "018",
+    "identity": "The Workbook",
+    "theme": "institutions",
+    "subject": "panels",
+    "composition": "panel-decomposition",
+    "signature": "workbook:panel-decomposition",
+    "phrase": "Within & between",
+    "seed": 245924254,
+    "framing": "Econometrics A researcher estimates a linear panel model in which a time-varying regressor may be correlated with an unobserved unit effect. She fits a correlated-random-effects (Mundlak) specification by adding each unit's time mean of that regressor. Which statements are defensible? Correlated random effects Mundlak adjustment Within-between decomposition (A), (B), and (D) are correct. The Mundlak device parameterizes the conditional mean of the unit effect as a function of unit-level regressor means. With both the current regressor and its unit mean included, the current-regressor coefficient is identified by within-unit deviations and matches the fixed-effects slope in the standard balanced linear case. Ordinary random effects instead requires the unit effect to be uncorrelated with the regressors, so time variation alone does not rescue (C). Because time-invariant regressors are not collinear with unit dummies in the correlated-random-effects formulation, their coefficients can be estimated, although that between-unit interpretation depends on the model's conditional-mean assumptions. Microeconomics A monopolist offers a quantity-payment menu to two privately informed buyer types. The high type has the larger marginal willingness to pay at every quantity, preferences satisfy single crossing, production cost is increasing, and the standard two-type screening solution is interior except for the low type's participation constraint. Which allocation pattern is characteristic of the optimum? Nonlinear screening Single crossing Information rents (B) is correct. With single crossing, the low type's participation constraint and the high type's incentive-compatibility constraint bind in the canonical separating solution. The high type earns an information rent and receives the full-information efficient quantity: distorting that top quantity would create a first-order efficiency loss without reducing the relevant rent at the margin. The low type's quantity is reduced below its full-information level because doing so makes the low contract less attractive to the high type and lowers the rent the seller must leave. Thus the optimum generally separates rather than pools and exhibits distortion only at the bottom under the stated assumptions. Macroeconomics Manufacturing labor productivity rises persistently, while productivity in an in-person care sector changes little. Workers can move between sectors, so long-run wage growth is similar in both. Which implications are consistent with Baumol's cost-disease mechanism? Baumol cost disease Relative prices Sectoral reallocation (A), (B), and (D) are correct. Common wage growth paired with stagnant care productivity raises care's unit labor cost and therefore its relative price when costs pass through. With price-inelastic demand, spending on care can rise as a share of nominal expenditure even if its real quantity grows slowly. Reallocation toward the low-productivity-growth sector can also reduce the aggregate productivity-growth rate through composition. None of these accounting and equilibrium effects establishes inefficiency or declining welfare on its own, so (C) is false; the services may be valuable and the higher share may reflect income growth or preferences. Environmental economics Two neighborhoods experience annual pollution exposures of 10 and 2 units. The first has 100 residents and the second has 900. If every resident within a neighborhood is assigned its neighborhood exposure, what is the population-weighted mean exposure across residents? Population-weighted exposure Environmental justice metrics Aggregation weights (A) is correct. The combined population is 1,000, so the resident-weighted mean is [100(10) + 900(2)]/1,000 = 2.8 units. The unweighted neighborhood mean, (10 + 2)/2 = 6, answers a different question: the exposure of a neighborhood drawn uniformly from the two neighborhoods. Environmental-distribution analyses must match weights to the estimand; population weights describe average personal exposure, while area, facility, or jurisdiction weights can produce different summaries. Causal inference An observational study compares one-year mortality for patients who 'ever initiated' a drug during follow-up with patients who never initiated it. Patients classified as treated must survive from eligibility until initiation. Which design statements are defensible? Immortal-time bias Target-trial emulation Dynamic treatment strategies (A), (B), and (D) are correct. An eventual-treatment label uses future information: to enter the treated group, a patient must remain alive until initiation, creating a guaranteed-survival interval that is wrongly credited to treatment if follow-up begins at eligibility. Aligning eligibility, strategy assignment, and follow-up avoids that temporal mismatch. A baseline indicator for a future event encodes rather than repairs the problem, so (C) is false. When the estimand concerns sustained strategies, cloning eligible patients into compatible strategies, censoring at deviation, and weighting for informative censoring can emulate a per-protocol comparison if consistency, exchangeability, positivity, and correct weighting models are credible. Statistics & inference A researcher plots separate pointwise 95% confidence intervals for an unknown regression function at 100 covariate values. True or false: even if each interval has 95% coverage at its own covariate value, the probability that all 100 intervals simultaneously cover the entire evaluated function can be substantially below 95%. Pointwise confidence intervals Simultaneous confidence bands Multiplicity True. Pointwise coverage states that, for any prespecified covariate value, its interval covers the corresponding function value with probability 0.95. The event that every one of 100 intervals covers is an intersection of coverage events and generally has smaller probability; under independence it would be 0.95 100 , though estimates along a curve are usually dependent. A simultaneous confidence band calibrates a supremum or other joint critical value to control coverage of the whole evaluated function. Pointwise intervals therefore should not be read as a 95% band. Resource economics Several firms hold surface leases over a single connected oil reservoir. Each firm's drilling lowers pressure and raises extraction costs for the others. Regulators consider unitization, under which the reservoir is operated as one field and output is shared by an agreed formula. Which statements are defensible? Common-pool reservoirs Unitization Rule of capture (A), (B), and (D) are correct. Because reservoir fluids migrate and pressure is shared, each independent operator ignores some depletion and pressure costs imposed on neighboring leases. The resulting race can produce premature extraction, excessive wells, and lower ultimate recovery. Unitization assigns operating decisions to the field and can maximize joint reservoir value. But distributing the joint output or revenue is central to participation and rent division, so (C) is false. Heterogeneous geological beliefs, private information, strategic holdout, and enforcement costs can block a value-increasing agreement and motivate regulatory rules. Empirical research design A policy evaluation surveys a fresh representative sample of adults in each region every year rather than reinterviewing the same people. Which statements about this repeated-cross-section design are defensible? Repeated cross-sections Within-person change Synthetic cohorts (A), (B), and (D) are correct. Comparable probability samples identify each year's population distribution and therefore changes in region-level means. They do not reveal which individuals gained or lost, so individual changes, transitions, and fixed effects are not directly identified. Representativeness does not freeze the population: migration, aging, and other compositional shifts can be substantively part of the estimand or a source requiring standardization, making (C) false. Synthetic cohorts track stable cells across waves, but their interpretation as life-cycle or individual dynamics relies on cell stability, adequate sample size, and restrictions on selective composition.",
+    "questionPositions": [
+      1,
+      8
+    ],
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"The Workbook, set 018: Within &amp; between\"><title>The Workbook · 018 · Within &amp; between</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f7f7f3\"/><g><path d=\"M60 60H540M60 120H540M60 180H540M60 240H540M60 300H540M60 360H540M60 420H540M60 480H540M60 60V500M120 60V500M180 60V500M240 60V500M300 60V500M360 60V500M420 60V500M480 60V500M540 60V500\" fill=\"none\" stroke=\"#1c2f4a\" opacity=\".12\"/><g fill=\"none\" stroke=\"#1c2f4a\" stroke-width=\"5\"><path d=\"M75 145H215V430H75ZM230 145H370V430H230ZM385 145H525V430H385Z\"/><path d=\"M145 115V465M300 115V465M455 115V465\" stroke-dasharray=\"8 9\"/></g><g fill=\"#b5ced1\"><circle cx=\"115\" cy=\"335\" r=\"20\"/><circle cx=\"175\" cy=\"245\" r=\"20\"/><circle cx=\"270\" cy=\"295\" r=\"20\"/><circle cx=\"330\" cy=\"205\" r=\"20\"/><circle cx=\"425\" cy=\"255\" r=\"20\"/><circle cx=\"485\" cy=\"165\" r=\"20\"/></g><path d=\"M115 335L175 245M270 295L330 205M425 255L485 165\" stroke=\"#0e5360\" stroke-width=\"14\"/><path d=\"M100 485H500\" stroke=\"#1c2f4a\" stroke-width=\"8\"/><path d=\"M455 455L500 485L455 515\" fill=\"none\" stroke=\"#0e5360\" stroke-width=\"11\"/></g><path d=\"M42 570H558\" stroke=\"#1c2f4a\" stroke-width=\"2\"/><g fill=\"#1c2f4a\"><text x=\"42\" y=\"634\" font-family=\"STIX Two Text,Georgia,serif\" font-size=\"48\">The Workbook</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">SET 018 / 2026-11-27</text><text x=\"42\" y=\"740\" font-family=\"STIX Two Text,Georgia,serif\" font-size=\"26\">Within &amp; between</text></g></svg>"
+  },
+  "fb:2026-11-28": {
+    "key": "fb",
+    "date": "2026-11-28",
+    "no": "061",
+    "identity": "Field Brief",
+    "theme": "change",
+    "framing": "Meta extends a consumer AI agent into UK transactions. Black Friday spending shifts further online, an East Coast storm tests essential systems, the House queues a major permitting package, and Triangle bus ridership accelerates. Five separate tests of market and public capacity These developments do not form one policy narrative. Meta is testing how much transactional work consumers will delegate; Black Friday is testing household demand and channel choice; the storm tested physical networks; Congress is testing whether review can move faster without losing legitimacy; and Triangle transit is testing the ridership response to frequency. The common analytical caution is narrower than a theme: an early indicator is not an outcome. Product safeguards must survive real transactions, preliminary spending requires final data, restoration is not resilience, a committee meeting is not enactment, and ridership growth is not yet a complete fiscal case.",
+    "version": 6,
+    "subject": "infrastructure",
+    "composition": "spread-long-section-fabrication-disc-sampling-window",
+    "signature": "issue:spread-long-section-fabrication-disc-sampling-window",
+    "phrase": "AI agents / sampling",
+    "seed": 1723408824,
+    "geometry": "<g transform=\"translate(70 110) scale(1.75)\"><circle cx=\"50\" cy=\"50\" r=\"44\" fill=\"$accent\"/><path d=\"M24 16V84M50 6V94M76 16V84M14 27H86M6 52H94M16 77H84\" stroke=\"$paper\" stroke-width=\"5\"/></g><g transform=\"translate(265 270) scale(2.75)\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"none\" stroke=\"$ink\" stroke-width=\"9\"/><path d=\"M12 50H50V12\" fill=\"none\" stroke=\"$accent\" stroke-width=\"8\"/><circle cx=\"66\" cy=\"66\" r=\"9\" fill=\"$support\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "03"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [
+          "05"
+        ],
+        "score": 3
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "risk",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 60,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 061: AI agents / sampling\"><title>Field Brief · 061 · AI agents / sampling</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(70 110) scale(1.75)\"><circle cx=\"50\" cy=\"50\" r=\"44\" fill=\"#8a2a36\"/><path d=\"M24 16V84M50 6V94M76 16V84M14 27H86M6 52H94M16 77H84\" stroke=\"#f1e6d0\" stroke-width=\"5\"/></g><g transform=\"translate(265 270) scale(2.75)\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><path d=\"M12 50H50V12\" fill=\"none\" stroke=\"#8a2a36\" stroke-width=\"8\"/><circle cx=\"66\" cy=\"66\" r=\"9\" fill=\"#c5ad88\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 061 / 2026-11-28</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">AI agents / sampling</text></g></svg>"
+  },
+  "fb:2026-11-29": {
+    "key": "fb",
+    "date": "2026-11-29",
+    "no": "062",
+    "identity": "Field Brief",
+    "theme": "institutions",
+    "framing": "The Air Force assesses a breach of its flagship cloud platform. OPEC+ confronts divided oil-capacity claims, initial Iowa tests show no detonation-linked lead in water, a Medicare drug-pricing model takes legal effect, and North Carolina's temporary fuel-tax suspension nears its end. Five developments without a single policy thread These stories do not resolve into one theme. Cloud One is an incident-response and military-continuity problem; OPEC+ is allocating market share under wartime uncertainty; Iowa's detonation is now an empirical exposure question; GLOBE is a health-payment experiment; and North Carolina is ending a temporary tax holiday. The useful discipline across them is to keep status precise. A confirmed intrusion is not a confirmed mission failure. An agreement in principle is not a final OPEC statement. Initial non-detections are not a complete environmental clearance. A rule taking effect is not evidence that its model will work. A tax's statutory return does not dictate the exact one-day pump-price change.",
+    "version": 6,
+    "subject": "capacity",
+    "composition": "study-central-boundary-control-loop-comparison-pair-shared-load",
+    "signature": "issue:study-central-boundary-control-loop-comparison-pair-shared-load",
+    "phrase": "Cloud security / limits & scope",
+    "seed": 1725731482,
+    "geometry": "<g transform=\"translate(65 175) scale(1.8)\"><path d=\"M15 70V22H78V70H50\" fill=\"none\" stroke=\"$ink\" stroke-width=\"9\"/><circle cx=\"50\" cy=\"70\" r=\"19\" fill=\"$accent\"/><path d=\"M50 45V12M34 28L50 12L66 28\" fill=\"none\" stroke=\"$support\" stroke-width=\"6\"/></g><g transform=\"translate(353 105) scale(1.75)\"><path d=\"M5 16H35V85H5Z\" fill=\"$ink\"/><path d=\"M65 16H95V85H65Z\" fill=\"$accent\"/><path d=\"M43 39H57M43 61H57\" stroke=\"$support\" stroke-width=\"6\"/></g><g transform=\"translate(395 365) scale(1.15)\"><path d=\"M2 20H98V35H2ZM12 35H30V95H12ZM70 35H88V72H70Z\" fill=\"$ink\"/><path d=\"M43 35H57V60H43Z\" fill=\"$accent\"/><path d=\"M65 89H94\" stroke=\"$support\" stroke-width=\"9\"/></g><path d=\"M290 90V505M275 90H305M275 505H305\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 61,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 062: Cloud security / limits &amp; scope\"><title>Field Brief · 062 · Cloud security / limits &amp; scope</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 175) scale(1.8)\"><path d=\"M15 70V22H78V70H50\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><circle cx=\"50\" cy=\"70\" r=\"19\" fill=\"#8a2a36\"/><path d=\"M50 45V12M34 28L50 12L66 28\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"6\"/></g><g transform=\"translate(353 105) scale(1.75)\"><path d=\"M5 16H35V85H5Z\" fill=\"#221a14\"/><path d=\"M65 16H95V85H65Z\" fill=\"#8a2a36\"/><path d=\"M43 39H57M43 61H57\" stroke=\"#c5ad88\" stroke-width=\"6\"/></g><g transform=\"translate(395 365) scale(1.15)\"><path d=\"M2 20H98V35H2ZM12 35H30V95H12ZM70 35H88V72H70Z\" fill=\"#221a14\"/><path d=\"M43 35H57V60H43Z\" fill=\"#8a2a36\"/><path d=\"M65 89H94\" stroke=\"#c5ad88\" stroke-width=\"9\"/></g><path d=\"M290 90V505M275 90H305M275 505H305\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 062 / 2026-11-29</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Cloud security / limits &amp; scope</text></g></svg>"
+  },
+  "fb:2026-11-30": {
+    "key": "fb",
+    "date": "2026-11-30",
+    "no": "063",
+    "identity": "Field Brief",
+    "theme": "allocation",
+    "framing": "Gigabyte traces an export-restricted AI server through Malaysia to Shanghai. Cyber responders report an October capacity crunch, Taiwan voters reverse the island's nuclear-free policy, lower U.S. fuel-economy standards take effect, and North Carolina enacts a wide budget-adjustment law. Five decisions, no single governing logic These developments do not resolve into one theme. The Gigabyte trace is an export-enforcement problem; the cyber surge is a professional-capacity constraint; Taiwan's vote changes an energy-policy mandate; the vehicle rule reallocates costs over time; and North Carolina's law bundles appropriations with state-policy changes. The useful common discipline is status. A traced server does not identify the diverter. A vendor-reported response surge is not a uniform market count. A referendum does not restart a reactor. An effective rule does not settle lifetime household welfare. Enacted appropriations do not demonstrate results.",
+    "version": 6,
+    "subject": "infrastructure",
+    "composition": "spread-unequal-dialogue-corridor-node-staffed-bench",
+    "signature": "issue:spread-unequal-dialogue-corridor-node-staffed-bench",
+    "phrase": "Chip diversion / productive capacity",
+    "seed": 2227083858,
+    "geometry": "<g transform=\"translate(65 115) scale(3.15)\"><path d=\"M5 50H95\" stroke=\"$ink\" stroke-width=\"12\"/><path d=\"M50 5V95\" stroke=\"$support\" stroke-width=\"8\"/><circle cx=\"50\" cy=\"50\" r=\"18\" fill=\"$accent\"/><path d=\"M15 20H35V40H15ZM65 60H85V80H65Z\" fill=\"$ink\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M5 57H95V68H5ZM16 68V96M84 68V96\" fill=\"$ink\" stroke=\"$ink\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"22\" r=\"16\" fill=\"$accent\"/><path d=\"M31 54V44Q50 29 69 44V54Z\" fill=\"$support\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "03"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 14
+      },
+      {
+        "concept": "enforcement",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 62,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 063: Chip diversion / productive capacity\"><title>Field Brief · 063 · Chip diversion / productive capacity</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 115) scale(3.15)\"><path d=\"M5 50H95\" stroke=\"#221a14\" stroke-width=\"12\"/><path d=\"M50 5V95\" stroke=\"#c5ad88\" stroke-width=\"8\"/><circle cx=\"50\" cy=\"50\" r=\"18\" fill=\"#8a2a36\"/><path d=\"M15 20H35V40H15ZM65 60H85V80H65Z\" fill=\"#221a14\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M5 57H95V68H5ZM16 68V96M84 68V96\" fill=\"#221a14\" stroke=\"#221a14\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"22\" r=\"16\" fill=\"#8a2a36\"/><path d=\"M31 54V44Q50 29 69 44V54Z\" fill=\"#c5ad88\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 063 / 2026-11-30</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Chip diversion / productive capacity</text></g></svg>"
+  },
+  "fb:2026-12-01": {
+    "key": "fb",
+    "date": "2026-12-01",
+    "no": "064",
+    "identity": "Field Brief",
+    "theme": "institutions",
+    "framing": "Anthropic's AI-assisted lattice result changes the long-run cryptography map without breaking today's standards. A million-path optical-network trial tests open disaster recovery, the UN records a historic slowdown in human development, an independent review sharpens the lessons of Silicon Valley Bank, and North Carolina redirects lithium-ion batteries away from disposal sites. What changed, and what did not These five do not form one policy story. The cryptography result changes theoretical knowledge without breaking deployed systems; the optical trial demonstrates scale without proving commercial readiness; the UN report measures a broad development slowdown; the SVB review concerns institutional follow-through; and North Carolina's ban changes waste practice. The common editorial discipline is to preserve each development's boundary. A formal algorithm is not an exploit, a proof of concept is not a carrier rollout, an index is not a causal model, an interim review is not a final verdict, and a disposal ban is not yet a complete recycling network.",
+    "version": 6,
+    "subject": "infrastructure",
+    "composition": "spread-facing-measures-coupled-grid-aperture-frame",
+    "signature": "issue:spread-facing-measures-coupled-grid-aperture-frame",
+    "phrase": "Cryptography / capability limits",
+    "seed": 2285821849,
+    "geometry": "<g transform=\"translate(60 175) scale(2.4)\"><path d=\"M5 10H40V90H5ZM60 10H95V90H60Z\" fill=\"$ink\"/><path d=\"M40 32H60M40 68H60\" stroke=\"$accent\" stroke-width=\"10\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M5 7H95V93H5ZM27 29V72H73V29Z\" fill=\"$ink\" fill-rule=\"evenodd\"/><path d=\"M40 15V85M60 15V85\" stroke=\"$accent\" stroke-width=\"7\"/></g><path d=\"M315 100V500\" stroke=\"$support\" stroke-width=\"5\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "02"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 14
+      },
+      {
+        "concept": "risk",
+        "storyNumbers": [
+          "04"
+        ],
+        "score": 13
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 63,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 064: Cryptography / capability limits\"><title>Field Brief · 064 · Cryptography / capability limits</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(60 175) scale(2.4)\"><path d=\"M5 10H40V90H5ZM60 10H95V90H60Z\" fill=\"#221a14\"/><path d=\"M40 32H60M40 68H60\" stroke=\"#8a2a36\" stroke-width=\"10\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M5 7H95V93H5ZM27 29V72H73V29Z\" fill=\"#221a14\" fill-rule=\"evenodd\"/><path d=\"M40 15V85M60 15V85\" stroke=\"#8a2a36\" stroke-width=\"7\"/></g><path d=\"M315 100V500\" stroke=\"#c5ad88\" stroke-width=\"5\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 064 / 2026-12-01</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Cryptography / capability limits</text></g></svg>"
+  },
+  "fb:2026-12-02": {
+    "key": "fb",
+    "date": "2026-12-02",
+    "no": "065",
+    "identity": "Field Brief",
+    "theme": "institutions",
+    "framing": "CellGemma turns single-cell data into laboratory-tested cancer hypotheses, Amazon separates inference into an SRAM-accelerated path, EPA finalizes voluntary PFAS safeguards for land-applied biosolids, Congress completes a bipartisan permitting overhaul, and North Carolina weighs stronger hospital-merger oversight. Models, infrastructure and institutional choices The five developments are not one story. Two concern models and computing systems; one addresses a persistent contaminant in an agricultural waste stream; one would rewrite federal infrastructure procedure; and one asks how North Carolina should govern health-care consolidation. Their next tests differ: CellGemma needs broader biological replication, Trainium3SR needs independent price-and-performance evidence, PFAS guidance needs implementation and rulemaking, the permitting bill needs signature and agency execution, and North Carolina's commission must turn debate into a specific recommendation.",
+    "version": 6,
+    "subject": "infrastructure",
+    "composition": "spread-long-section-frequency-loop-observation-window",
+    "signature": "issue:spread-long-section-frequency-loop-observation-window",
+    "phrase": "Models / observation",
+    "seed": 1942635080,
+    "geometry": "<g transform=\"translate(70 110) scale(1.75)\"><path d=\"M12 20H75Q90 20 90 35V75H25Q10 75 10 60Z\" fill=\"none\" stroke=\"$ink\" stroke-width=\"9\"/><circle cx=\"25\" cy=\"75\" r=\"10\" fill=\"$accent\"/><circle cx=\"78\" cy=\"20\" r=\"10\" fill=\"$support\"/></g><g transform=\"translate(265 270) scale(2.75)\"><path d=\"M6 12H94V88H6Z\" fill=\"none\" stroke=\"$ink\" stroke-width=\"10\"/><path d=\"M17 50Q50 17 83 50Q50 83 17 50Z\" fill=\"$support\"/><circle cx=\"50\" cy=\"50\" r=\"16\" fill=\"$accent\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "02"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [
+          "01"
+        ],
+        "score": 13
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 64,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 065: Models / observation\"><title>Field Brief · 065 · Models / observation</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(70 110) scale(1.75)\"><path d=\"M12 20H75Q90 20 90 35V75H25Q10 75 10 60Z\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><circle cx=\"25\" cy=\"75\" r=\"10\" fill=\"#8a2a36\"/><circle cx=\"78\" cy=\"20\" r=\"10\" fill=\"#c5ad88\"/></g><g transform=\"translate(265 270) scale(2.75)\"><path d=\"M6 12H94V88H6Z\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"10\"/><path d=\"M17 50Q50 17 83 50Q50 83 17 50Z\" fill=\"#c5ad88\"/><circle cx=\"50\" cy=\"50\" r=\"16\" fill=\"#8a2a36\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 065 / 2026-12-02</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Models / observation</text></g></svg>"
+  },
+  "fb:2026-12-03": {
+    "key": "fb",
+    "date": "2026-12-03",
+    "no": "066",
+    "identity": "Field Brief",
+    "theme": "complements",
+    "framing": "NSA urges an immediate post-quantum migration, employers project net job growth alongside a widening training gap, European buyers commit capital to permanent carbon removal, federal agencies propose a research definition of ultra-processed food, and Duke seeks to operate Brunswick Nuclear Plant into the 2050s. Five developments with different implementation horizons These developments do not form a single policy story. One accelerates a security migration, one models labor-market churn, one finances future carbon removal, one proposes a research vocabulary, and one begins a long nuclear licensing review. Their evidence clocks differ. Cryptographic inventories and training plans can start now; carbon-removal contracts must become verified storage; the food definition remains open to comment; and Brunswick's case requires years of safety and environmental review.",
+    "version": 6,
+    "subject": "labor",
+    "composition": "labor-pathways",
+    "signature": "issue:labor-pathways",
+    "phrase": "Cybersecurity / pathways",
+    "seed": 2344354635,
+    "geometry": "<path d=\"M75 125H205V255H75ZM75 350H205V480H75Z\" fill=\"$ink\"/><path d=\"M205 190H315V302M205 415H315V302\" fill=\"none\" stroke=\"$support\" stroke-width=\"20\"/><circle cx=\"315\" cy=\"302\" r=\"44\" fill=\"$accent\"/><path d=\"M359 302H430\" stroke=\"$accent\" stroke-width=\"24\"/><path d=\"M430 95H530V510H430Z\" fill=\"$ink\"/><path d=\"M458 155H502M458 230H502M458 305H502M458 380H502M458 455H502\" stroke=\"$paper\" stroke-width=\"15\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "labor",
+        "storyNumbers": [],
+        "score": 14
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [
+          "04"
+        ],
+        "score": 3
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 65,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 066: Cybersecurity / pathways\"><title>Field Brief · 066 · Cybersecurity / pathways</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><path d=\"M75 125H205V255H75ZM75 350H205V480H75Z\" fill=\"#221a14\"/><path d=\"M205 190H315V302M205 415H315V302\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"20\"/><circle cx=\"315\" cy=\"302\" r=\"44\" fill=\"#8a2a36\"/><path d=\"M359 302H430\" stroke=\"#8a2a36\" stroke-width=\"24\"/><path d=\"M430 95H530V510H430Z\" fill=\"#221a14\"/><path d=\"M458 155H502M458 230H502M458 305H502M458 380H502M458 455H502\" stroke=\"#f1e6d0\" stroke-width=\"15\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 066 / 2026-12-03</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Cybersecurity / pathways</text></g></svg>"
+  },
+  "fb:2026-12-04": {
+    "key": "fb",
+    "date": "2026-12-04",
+    "no": "067",
+    "identity": "Field Brief",
+    "theme": "change",
+    "framing": "Telecom operators confront faster attacks and slow recovery, federal and state enforcers challenge a nationwide services merger, EPA updates Florida's human-health water criteria, HUD investigates campus affinity housing, and Lotus Bakeries plans a major Mebane expansion. Five separate tests of implementation These stories do not share one policy thesis. They concern attack recovery, merger law, water-quality enforcement, civil-rights investigations and a regional manufacturing investment. What links them operationally is the distance between announcement and outcome: telecom resilience must be measured in recovery, antitrust and housing claims require adjudication, water criteria need permits and monitoring, and Mebane's promised investment and jobs must be verified over time.",
+    "version": 6,
+    "subject": "infrastructure",
+    "composition": "spread-unequal-dialogue-power-junction-staffed-bench",
+    "signature": "issue:spread-unequal-dialogue-power-junction-staffed-bench",
+    "phrase": "Network security / productive capacity",
+    "seed": 2245905291,
+    "geometry": "<g transform=\"translate(65 115) scale(3.15)\"><path d=\"M45 3H57V98H45ZM5 34H97V46H5Z\" fill=\"$ink\"/><circle cx=\"51\" cy=\"40\" r=\"22\" fill=\"$accent\"/><path d=\"M51 56V84H93\" fill=\"none\" stroke=\"$support\" stroke-width=\"10\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M5 57H95V68H5ZM16 68V96M84 68V96\" fill=\"$ink\" stroke=\"$ink\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"22\" r=\"16\" fill=\"$accent\"/><path d=\"M31 54V44Q50 29 69 44V54Z\" fill=\"$support\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "01"
+        ],
+        "score": 23
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 14
+      },
+      {
+        "concept": "enforcement",
+        "storyNumbers": [],
+        "score": 14
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 66,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 067: Network security / productive capacity\"><title>Field Brief · 067 · Network security / productive capacity</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 115) scale(3.15)\"><path d=\"M45 3H57V98H45ZM5 34H97V46H5Z\" fill=\"#221a14\"/><circle cx=\"51\" cy=\"40\" r=\"22\" fill=\"#8a2a36\"/><path d=\"M51 56V84H93\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"10\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M5 57H95V68H5ZM16 68V96M84 68V96\" fill=\"#221a14\" stroke=\"#221a14\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"22\" r=\"16\" fill=\"#8a2a36\"/><path d=\"M31 54V44Q50 29 69 44V54Z\" fill=\"#c5ad88\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 067 / 2026-12-04</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Network security / productive capacity</text></g></svg>"
+  },
+  "cp:2026-12-04": {
+    "version": 4,
+    "key": "cp",
+    "date": "2026-12-04",
+    "no": "019",
+    "identity": "The Workbook",
+    "theme": "allocation",
+    "subject": "timing",
+    "composition": "risk-set-timeline",
+    "signature": "workbook:risk-set-timeline",
+    "phrase": "Timing & comparison",
+    "seed": 1246501098,
+    "framing": "Econometrics A researcher estimates two linear outcome equations for the same cities. Each equation has exogenous regressors, but the regressor sets differ and the two disturbances are contemporaneously correlated within a city. Which statements about seemingly unrelated regressions (SUR) are defensible? Seemingly unrelated regressions Cross-equation covariance GLS efficiency (A), (B), and (C) are correct. With equation-specific exogeneity, OLS consistently estimates each coefficient vector despite contemporaneously correlated disturbances. When equations use different regressors, feasible GLS can exploit the cross-equation covariance matrix and gain efficiency. With identical regressors in every equation, the SUR and OLS coefficient estimates coincide because the same projection is applied throughout the system, although estimated covariance remains useful for joint tests. Error correlation is not an instrument and does not repair endogenous regressors, so (D) is false. Microeconomics A monopsonistic employer faces a firm-level labor-supply elasticity of 3. At the profit-maximizing employment level, the marginal revenue product of labor is $32 per hour. Using the standard constant-elasticity markdown formula, what hourly wage does the firm pay? Monopsony Labor-supply elasticity Wage markdown (B) is correct. Profit maximization sets marginal revenue product equal to marginal labor cost: 32 = w (1 + 1/3) = (4/3) w . Therefore w = 32(3/4) = $24. Equivalently, the wage-to-marginal-product ratio is ε/(1 + ε) = 3/4. A perfectly competitive labor market would pay the full $32 marginal product, whereas the upward-sloping firm labor supply creates the markdown. Macroeconomics After a deep recession, employment and output remain below their former trends even after aggregate demand recovers. Which statements are consistent with macroeconomic hysteresis? Macroeconomic hysteresis Potential output Scarring and reverse hysteresis (A), (B), and (D) are correct. Skill depreciation, labor-force exit, weaker matching, forgone capital formation, and reduced firm entry can transmit a temporary demand contraction into later productive capacity. Those mechanisms make potential output path-dependent. But potential output is unobserved and estimated with substantial real-time uncertainty, so a statistical revision alone cannot establish that the recession caused permanent damage; (C) is false. Re-entry, renewed investment, and tighter labor markets may repair some scarring, which motivates the idea of reverse hysteresis rather than treating every effect as irreversible. Environmental economics A jurisdiction has a binding cap-and-trade program with a fixed current compliance-period cap. It adds a subsidy that reduces electricity-sector demand for permits, but does not cancel permits or change the cap. Ignoring banking across periods, which statements are defensible? Waterbed effect Overlapping climate policies Permit cancellation (A), (B), and (D) are correct. The subsidy shifts abatement toward the supported sector and reduces its permit demand. With a fixed binding cap and no banking, another source can use the released permit, so total covered emissions remain equal to the cap—the classic waterbed effect. The permit price may fall even while the subsidy forces relatively expensive abatement and raises total social compliance cost, so (C) is false. Rules that cancel permits or tighten current or future supply can puncture the waterbed and make at least part of the overlapping policy's abatement additional. Causal inference A time-stratified case-crossover study compares each patient's air-pollution exposure on an emergency-visit day with that same patient's exposure on control days matched within the same month and day of week. Which interpretation is most defensible? Case-crossover design Time-stratified control days Transient exposure effects (B) is correct. Self-matching removes confounding by characteristics that are constant within a person over the sampled period. Time-stratified control selection also helps control seasonality, long-term trends, and day-of-week patterns. It does not randomize exposure, remove all time-varying confounding, or eliminate measurement error. Because the contrast concerns exposure shortly before an acute event, it is not a design for the causal effect of lifelong cumulative exposure, ruling out (A), (C), and (D). Statistics & inference A machine-learning pipeline chooses hyperparameters by minimizing cross-validated error and then reports that same minimum cross-validated error as its out-of-sample performance. True or false: this performance estimate can be optimistically biased, and an outer validation loop in nested cross-validation can estimate the performance of the entire tuning procedure more honestly. Nested cross-validation Hyperparameter selection bias Out-of-sample evaluation True. Hyperparameter search selects a configuration partly because its validation error received a favorable random fluctuation. Reporting that winning value on the same folds reuses evaluation information and tends to understate future error. Nested cross-validation repeats tuning inside each outer training set and evaluates the selected pipeline on an outer fold that played no role in selection. The outer results therefore assess the full model-selection procedure, although they still have sampling variability and depend on representative, leakage-free splits. Resource economics A fishery raises its minimum legal size so that more juveniles can grow before capture. Fish gain weight and market value with age, but some die naturally before reaching the new size. Which conclusion is most defensible? Growth overfishing Yield per recruit Size-selective regulation (B) is correct. A minimum-size increase can raise yield per recruit when the biological and market value gained through growth outweighs natural mortality before capture. That is the logic of reducing growth overfishing. The result is not automatic: survival, growth, price by size, discounting, gear response, effort displacement, and enforcement determine economic returns. A size limit does not impose the same aggregate constraint as a total allowable catch, and higher yield per recruit does not guarantee higher total abundance or ecosystem welfare, so (A), (C), and (D) overreach. Empirical research design A school district enrolls campuses in an improvement program only when their measured test scores are exceptionally low. It then compares each enrolled campus's score one year later with its own baseline, without a comparison group. Which statements are defensible? Regression to the mean Extreme-baseline selection Pre-post design (A), (B), and (D) are correct. Selection on an exceptionally low measured score enriches the treated sample with campuses experiencing negative noise or temporary shocks. When those components are less extreme later, scores rise mechanically, so an uncontrolled pre-post gain is not a causal estimate. Multiple baselines reveal whether the selection-year value is anomalous. Comparable untreated campuses, interrupted comparative trends, or a valid threshold design can help identify the counterfactual. An objective assignment rule does not by itself solve regression to the mean, making (C) false.",
+    "questionPositions": [
+      5,
+      8
+    ],
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"The Workbook, set 019: Timing &amp; comparison\"><title>The Workbook · 019 · Timing &amp; comparison</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f7f7f3\"/><g><path d=\"M60 60H540M60 120H540M60 180H540M60 240H540M60 300H540M60 360H540M60 420H540M60 480H540M60 60V500M120 60V500M180 60V500M240 60V500M300 60V500M360 60V500M420 60V500M480 60V500M540 60V500\" fill=\"none\" stroke=\"#1c2f4a\" opacity=\".12\"/><g fill=\"none\" stroke=\"#1c2f4a\" stroke-width=\"8\"><path d=\"M80 170H510M80 295H510M80 420H510\"/><path d=\"M480 145L510 170L480 195M480 270L510 295L480 320M480 395L510 420L480 445\"/></g><g fill=\"#b5ced1\"><circle cx=\"150\" cy=\"170\" r=\"21\"/><circle cx=\"265\" cy=\"170\" r=\"21\"/><circle cx=\"150\" cy=\"295\" r=\"21\"/><circle cx=\"265\" cy=\"295\" r=\"21\"/><circle cx=\"150\" cy=\"420\" r=\"21\"/><circle cx=\"265\" cy=\"420\" r=\"21\"/></g><g fill=\"#0e5360\"><path d=\"M370 135L405 170L370 205L335 170Z\"/><path d=\"M370 260L405 295L370 330L335 295Z\"/><path d=\"M370 385L405 420L370 455L335 420Z\"/></g><path d=\"M370 95V485\" stroke=\"#1c2f4a\" stroke-width=\"4\" stroke-dasharray=\"9 10\"/><path d=\"M115 115H300M115 475H300\" stroke=\"#0e5360\" stroke-width=\"11\"/></g><path d=\"M42 570H558\" stroke=\"#1c2f4a\" stroke-width=\"2\"/><g fill=\"#1c2f4a\"><text x=\"42\" y=\"634\" font-family=\"STIX Two Text,Georgia,serif\" font-size=\"48\">The Workbook</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">SET 019 / 2026-12-04</text><text x=\"42\" y=\"740\" font-family=\"STIX Two Text,Georgia,serif\" font-size=\"26\">Timing &amp; comparison</text></g></svg>"
+  },
+  "sp:2026-12-04": {
+    "version": 6,
+    "key": "sp",
+    "date": "2026-12-04",
+    "no": "011",
+    "identity": "Loblolly & Logit",
+    "theme": "complements",
+    "subject": "stocks-and-contracts",
+    "composition": "canopy-contract-transect",
+    "signature": "loblolly:canopy-contract-transect",
+    "phrase": "Contracts, canopies & claims",
+    "seed": 40412026,
+    "framing": "Editor's synthesis Institutions decide what counts as adjustment A carbon credit, a forward contract, an expiring electricity tariff, a tree canopy and a farming system all convert an underlying physical condition into an economic claim. The conversion rule matters. One credited offset may displace a capped ton or supplement a priced response. A fixed forward may hedge price while leaving quantity risk. A household may face the same tariff increase with very different room to conserve, earn or borrow. Biological capacity adds a slower register. Toronto’s ash-tree loss exposes a stock of urban services that property markets bundled before researchers separated cooling from other amenities. Across a much longer history, replenishing soil nitrogen governed how much surplus a landscape could sustain. In both cases, the measurable flow depends on the renewal and coordination of a stock. The common empirical discipline is to state the unit, the counterfactual and the institution that links them. Prices and credits are signals, not self-executing welfare measures. Their incidence depends on the contracts, constraints and ecological processes beneath them.",
+    "geometry": "<path d=\"M80 250Q170 110 300 165Q430 110 520 250Q455 225 405 280Q350 225 300 275Q250 225 195 280Q145 225 80 250Z\" fill=\"$support\" stroke=\"$ink\" stroke-width=\"10\"/><path d=\"M272 255H328V430H272Z\" fill=\"$ink\"/><path d=\"M70 440Q180 400 300 438T530 420M70 472Q180 432 300 470T530 452M70 504Q180 464 300 502T530 484\" fill=\"none\" stroke=\"$ink\" stroke-width=\"7\" opacity=\".55\"/><path d=\"M300 430L180 500M300 430L420 500M300 350H155M300 350H445\" fill=\"none\" stroke=\"$accent\" stroke-width=\"14\"/><path d=\"M135 320H205V380H135ZM395 320H465V380H395Z\" fill=\"$paper\" stroke=\"$ink\" stroke-width=\"8\"/><circle cx=\"300\" cy=\"350\" r=\"24\" fill=\"$support\" stroke=\"$ink\" stroke-width=\"7\"/>",
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Loblolly &amp; Logit, issue 011: Contracts, canopies &amp; claims\"><title>Loblolly &amp; Logit · 011 · Contracts, canopies &amp; claims</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f3f0e6\"/><g><g fill=\"none\" stroke=\"#1f4a3b\" opacity=\".16\"><path d=\"M-20 460Q150 290 300 440T620 410M-20 480Q150 310 300 460T620 430M-20 500Q150 330 300 480T620 450M-20 520Q150 350 300 500T620 470\"/></g><path d=\"M80 250Q170 110 300 165Q430 110 520 250Q455 225 405 280Q350 225 300 275Q250 225 195 280Q145 225 80 250Z\" fill=\"#e3b456\" stroke=\"#1f4a3b\" stroke-width=\"10\"/><path d=\"M272 255H328V430H272Z\" fill=\"#1f4a3b\"/><path d=\"M70 440Q180 400 300 438T530 420M70 472Q180 432 300 470T530 452M70 504Q180 464 300 502T530 484\" fill=\"none\" stroke=\"#1f4a3b\" stroke-width=\"7\" opacity=\".55\"/><path d=\"M300 430L180 500M300 430L420 500M300 350H155M300 350H445\" fill=\"none\" stroke=\"#b4532e\" stroke-width=\"14\"/><path d=\"M135 320H205V380H135ZM395 320H465V380H395Z\" fill=\"#f3f0e6\" stroke=\"#1f4a3b\" stroke-width=\"8\"/><circle cx=\"300\" cy=\"350\" r=\"24\" fill=\"#e3b456\" stroke=\"#1f4a3b\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#1f4a3b\" stroke-width=\"2\"/><g fill=\"#1f4a3b\"><text x=\"42\" y=\"634\" font-family=\"Ectros,Georgia,serif\" font-size=\"43\">Loblolly &amp; Logit</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 011 / 2026-12-04</text><text x=\"42\" y=\"740\" font-family=\"Ectros,Georgia,serif\" font-size=\"26\">Contracts, canopies &amp; claims</text></g></svg>"
+  },
+  "fb:2026-12-05": {
+    "key": "fb",
+    "date": "2026-12-05",
+    "no": "068",
+    "identity": "Field Brief",
+    "theme": "change",
+    "framing": "TSMC starts a fifth Arizona fab, U.S. payroll growth stalls, Interior activates an energy-priority system, bank regulators revise CAMELS, and Durham begins a targeted gun-violence initiative. Five developments with separate tests of delivery These stories do not form a single policy narrative. They concern semiconductor capacity, labor-market momentum, emergency energy authority, bank supervision and a local violence-reduction program. Each has a distinct evidence test: Arizona needs qualified production, the jobs estimate needs subsequent data, priority orders need transparent findings, CAMELS needs consistent examination practice, and Durham needs published outcomes and safeguards.",
+    "version": 6,
+    "subject": "infrastructure",
+    "composition": "spread-facing-measures-fabrication-disc-hiring-cohorts",
+    "signature": "issue:spread-facing-measures-fabrication-disc-hiring-cohorts",
+    "phrase": "Semiconductors / contrasting scales",
+    "seed": 10882490,
+    "geometry": "<g transform=\"translate(60 175) scale(2.4)\"><circle cx=\"50\" cy=\"50\" r=\"44\" fill=\"$accent\"/><path d=\"M24 16V84M50 6V94M76 16V84M14 27H86M6 52H94M16 77H84\" stroke=\"$paper\" stroke-width=\"5\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M3 94V8H24V94M40 94V38H61V94M77 94V68H98V94\" fill=\"$accent\"/><path d=\"M2 98H99\" stroke=\"$ink\" stroke-width=\"6\"/></g><path d=\"M315 100V500\" stroke=\"$support\" stroke-width=\"5\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "01",
+          "03"
+        ],
+        "score": 26
+      },
+      {
+        "concept": "labor",
+        "storyNumbers": [
+          "02"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 67,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 068: Semiconductors / contrasting scales\"><title>Field Brief · 068 · Semiconductors / contrasting scales</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(60 175) scale(2.4)\"><circle cx=\"50\" cy=\"50\" r=\"44\" fill=\"#8a2a36\"/><path d=\"M24 16V84M50 6V94M76 16V84M14 27H86M6 52H94M16 77H84\" stroke=\"#f1e6d0\" stroke-width=\"5\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M3 94V8H24V94M40 94V38H61V94M77 94V68H98V94\" fill=\"#8a2a36\"/><path d=\"M2 98H99\" stroke=\"#221a14\" stroke-width=\"6\"/></g><path d=\"M315 100V500\" stroke=\"#c5ad88\" stroke-width=\"5\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 068 / 2026-12-05</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Semiconductors / contrasting scales</text></g></svg>"
+  },
+  "fb:2026-12-06": {
+    "key": "fb",
+    "date": "2026-12-06",
+    "no": "069",
+    "identity": "Field Brief",
+    "theme": "complements",
+    "framing": "Bank application data reaches advertising systems before submission, federal agencies temporarily control concentrated 7-OH opioids, droughts grow more synchronized across regions, permitting reform becomes law, and a Durham land transfer establishes Indigenous stewardship. Five developments with distinct evidence tests These stories do not form a single policy narrative. They concern financial-data handling, opioid-product thresholds, correlated drought exposure, implementation of a new permitting law and Indigenous land stewardship in Durham County. Each should be judged on different evidence: disclosed data flows and remediation, enforceable chemistry and health outcomes, replicated climate-risk measurement, agency implementation and litigation, and durable ecological and cultural stewardship.",
+    "version": 6,
+    "subject": "evidence",
+    "composition": "spread-long-section-comparison-pair-comment-window",
+    "signature": "issue:spread-long-section-comparison-pair-comment-window",
+    "phrase": "Data privacy / commitments & use",
+    "seed": 1679387522,
+    "geometry": "<g transform=\"translate(70 110) scale(1.75)\"><path d=\"M5 16H35V85H5Z\" fill=\"$ink\"/><path d=\"M65 16H95V85H65Z\" fill=\"$accent\"/><path d=\"M43 39H57M43 61H57\" stroke=\"$support\" stroke-width=\"6\"/></g><g transform=\"translate(265 270) scale(2.75)\"><path d=\"M8 10H92V70H8Z\" fill=\"none\" stroke=\"$ink\" stroke-width=\"8\"/><path d=\"M22 28H78M22 47H64\" stroke=\"$support\" stroke-width=\"6\"/><path d=\"M65 70L82 91V70\" fill=\"$accent\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "evidence",
+        "storyNumbers": [
+          "01"
+        ],
+        "score": 25
+      },
+      {
+        "concept": "enforcement",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "risk",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 68,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 069: Data privacy / commitments &amp; use\"><title>Field Brief · 069 · Data privacy / commitments &amp; use</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(70 110) scale(1.75)\"><path d=\"M5 16H35V85H5Z\" fill=\"#221a14\"/><path d=\"M65 16H95V85H65Z\" fill=\"#8a2a36\"/><path d=\"M43 39H57M43 61H57\" stroke=\"#c5ad88\" stroke-width=\"6\"/></g><g transform=\"translate(265 270) scale(2.75)\"><path d=\"M8 10H92V70H8Z\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"8\"/><path d=\"M22 28H78M22 47H64\" stroke=\"#c5ad88\" stroke-width=\"6\"/><path d=\"M65 70L82 91V70\" fill=\"#8a2a36\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 069 / 2026-12-06</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Data privacy / commitments &amp; use</text></g></svg>"
+  }
+};if(typeof module==='object'&&module.exports)module.exports=archive;else root.PeriodicalsMarkArchive=archive;})(typeof window==='object'?window:{});
