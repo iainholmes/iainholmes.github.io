@@ -26377,11 +26377,189 @@ Hash routes: #YYYY-MM-DD and #YYYY-MM-DD/NN (story). These are permanent keepabl
       "diversity": {"counts": {"technology": 1, "public-policy": 2, "environment": 1, "north-carolina": 1}, "warnings": [], "exception": null, "needsEditorialDecision": false},
       "exceptions": []
     }
+  },
+  {
+    "date": "2026-12-07",
+    "issueTitle": "AI finance, electricity and public authority",
+    "displayDate": "Monday, December 7, 2026",
+    "shortDate": "Dec 7",
+    "title": "Daily Briefing",
+    "deck": "Credit markets reprice the AI buildout, OpenAI releases a claimed topology breakthrough, renewables pass coal while grid queues expand, a court vacates a refugee-detention policy, and North Carolina creates a private robocall remedy.",
+    "readTime": "9 min read",
+    "stories": [
+      {
+        "title": "Credit markets begin pricing the financing risk of the AI buildout",
+        "category": "Technology · capital markets",
+        "summary": [
+          "The Bank for International Settlements says credit investors have begun differentiating among companies exposed to the artificial-intelligence investment boom. From June 1 through October 21, median five-year credit-default-swap spreads rose about 36 basis points for six AI hyperscalers and 64 basis points for nine other AI companies, mainly chipmakers, while non-AI technology firms and other corporations moved much less.",
+          "The BIS also estimates hyperscaler bond issuance at roughly $167 billion in 2026, up from about $24 billion in 2023. On large issuance dates, 30-year U.S. Treasury and investment-grade corporate yields rose only about two basis points, a small and temporary effect so far. The report cautions that heavier future borrowing could compete with government refinancing and other corporate demand if investor capacity does not keep pace."
+        ],
+        "why": "The AI buildout is moving from retained cash toward external finance at a time of high long-term borrowing costs. Credit pricing is an early market test of whether expected AI returns justify the scale and timing of data-center, chip and power investment.",
+        "implications": [
+          ["Technology investment", "Firms with weaker free cash flow or greater reliance on external funding may face sharper discipline, changing project timing, supplier demand and the distribution of risk across the AI infrastructure chain."],
+          ["Capital markets", "Current issuance remains small beside sovereign borrowing, but sustained growth could raise funding costs at the margin. The BIS evidence shows selective repricing, not a system-wide credit crisis or a verdict on AI productivity."]
+        ],
+        "editorial": {
+          "domain": "technology",
+          "entities": ["Bank for International Settlements", "AI hyperscalers", "semiconductor manufacturers", "bond investors"],
+          "disputes": ["AI infrastructure returns", "external financing risk", "capital-market crowding"],
+          "technologies": ["artificial intelligence infrastructure", "data centers", "semiconductors"],
+          "industries": ["technology", "corporate credit", "capital markets"],
+          "geographies": ["United States", "global capital markets"],
+          "mechanisms": ["credit default swap pricing", "corporate bond issuance", "long-term yield transmission"],
+          "questions": ["Will debt-funded AI infrastructure generate returns before rising financing costs constrain investment or compete with other borrowers?"]
+        },
+        "number": "01",
+        "art": "ai-credit-spread",
+        "sources": [
+          ["BIS Quarterly Review · rising financing costs and AI credit", "https://www.bis.org/publications/qr-202612.htm"],
+          ["BIS · AI firms' foreign-currency borrowing", "https://www.bis.org/publications/bulletin-142-ai-firms-fx-borrowing.htm"],
+          ["Reuters · BIS assessment of the AI-market repricing", "https://www.reuters.com/business/retail-consumer/global-markets-bis-pix-2026-12-07/"]
+        ]
+      },
+      {
+        "title": "OpenAI claims a counterexample to the smooth four-dimensional Poincaré conjecture",
+        "category": "Technology · mathematical research",
+        "summary": [
+          "OpenAI released six manuscripts claiming that the smooth four-dimensional Poincaré conjecture is false. The lead preprint says it constructs homotopy four-spheres that are homeomorphic but not diffeomorphic to the standard four-sphere, using Khovanov-homology machinery; a separate manuscript proposes a route through nonabelian monopoles. The release also includes a Lean artifact for a core existence statement, using an argument different from the lead paper.",
+          "The claim would resolve a decades-old problem about whether a topological four-sphere can carry an exotic smooth structure, but it has not been independently verified. Nature reports that specialists have only begun examining the hundreds of pages, and OpenAI's repository describes the manuscripts as research at differing verification stages. The formal artifact also requires review of its definitions, assumptions and correspondence to the mathematical claim."
+        ],
+        "why": "If the construction survives expert scrutiny, it would be a major result in topology and a striking demonstration of AI-assisted mathematical discovery. Until that review is complete, the consequential development is the publication of a checkable claim and proof artifacts—not a settled theorem.",
+        "implications": [
+          ["Mathematics and verification", "Independent researchers must inspect the gluing arguments, invariants and monopole construction, rebuild the formal artifact and confirm that its definitions match the intended smooth-manifold statement."],
+          ["AI research", "The release tests a higher standard than benchmark performance: whether an AI-generated result can provide transparent artifacts, withstand domain-expert review and support reproducible correction if a gap is found."]
+        ],
+        "editorial": {
+          "domain": "technology",
+          "entities": ["OpenAI", "four-manifold researchers", "Lean formalization community"],
+          "disputes": ["independent verification of AI-generated mathematics", "scope of formal proof"],
+          "technologies": ["AI-assisted theorem discovery", "Lean formal verification", "Khovanov homology", "nonabelian monopoles"],
+          "industries": ["artificial intelligence research", "mathematics"],
+          "geographies": ["United States", "global research community"],
+          "mechanisms": ["preprint release", "formal proof artifact", "independent mathematical review"],
+          "questions": ["Do the manuscripts and formal artifact withstand independent expert verification and actually establish an exotic smooth four-sphere?"]
+        },
+        "number": "02",
+        "art": "exotic-sphere-proof",
+        "sources": [
+          ["OpenAI Math · lead exotic four-spheres manuscript", "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md"],
+          ["OpenAI Math · Lean formalization scope", "https://github.com/openai/math/blob/main/lean/docs/381.md"],
+          ["Nature · claim and early independent reaction", "https://www.nature.com/articles/d41586-026-03994-0"]
+        ]
+      },
+      {
+        "title": "Renewables pass coal in global electricity as grid queues lengthen",
+        "category": "Environment · electricity systems",
+        "summary": [
+          "Ember's Global Electricity Review estimates that renewables supplied 33.8% of world electricity in 2025, or 10,730 terawatt-hours, narrowly exceeding coal's 33.0% share for the first time in the modern power system. Solar met about three-quarters of the year's increase in electricity demand, and total low-carbon generation grew enough for fossil generation to decline slightly even as the economy expanded.",
+          "The deployment bottleneck is moving toward networks. The International Energy Agency's Renewables 2026 outlook says advanced-stage renewable and storage projects waiting for grid connections grew 60% in a year to 3,000 gigawatts—about four times the wind and solar capacity connected last year. Storage and hybrid applications accounted for the increase, while stricter queue rules removed many less mature standalone projects."
+        ],
+        "why": "The generation crossover is a structural milestone, but capacity that cannot connect does not displace fuel, lower prices or improve reliability. Grid construction, flexible demand, storage and better queue management now determine how quickly low-cost projects become usable electricity.",
+        "implications": [
+          ["Energy economics", "Solar and wind costs continue to support deployment even without uniform climate policy, but financing and network access remain especially limiting in emerging markets and Southeast Asia."],
+          ["Infrastructure policy", "The IEA argues that regulators can unlock some hosting capacity through non-firm connections, storage, grid-enhancing technologies and queue reform while longer transmission projects are built."]
+        ],
+        "editorial": {
+          "domain": "environment",
+          "entities": ["Ember", "International Energy Agency", "International Renewable Energy Agency", "grid operators"],
+          "disputes": ["pace of renewable deployment", "grid investment", "connection-queue reform"],
+          "technologies": ["solar power", "wind power", "battery storage", "electric grids"],
+          "industries": ["electric power", "renewable energy", "grid infrastructure"],
+          "geographies": ["global electricity system", "Asia", "Southeast Asia"],
+          "mechanisms": ["generation share", "grid connection queues", "capital investment", "interconnection reform"],
+          "questions": ["Can grid investment and connection reform convert record renewable capacity into reliable delivered electricity quickly enough?"]
+        },
+        "number": "03",
+        "art": "renewable-coal-crossover",
+        "sources": [
+          ["Ember · Global Electricity Review 2026", "https://ember-energy.org/latest-insights/global-electricity-review-2026/2025-in-review/"],
+          ["IEA · Renewables 2026 executive summary", "https://www.iea.org/reports/renewables-2026/executive-summary"],
+          ["Associated Press · deployment, costs and grid barriers", "https://apnews.com/article/a151e4c4ee699cb8a470b3f4e5fabc9f"]
+        ]
+      },
+      {
+        "title": "Federal court vacates nationwide refugee detention policy",
+        "category": "U.S. policy · immigration administration",
+        "summary": [
+          "U.S. District Judge Richard Stearns certified a nationwide class and ruled that the federal government may not detain lawfully admitted refugees solely because they have not adjusted to permanent-resident status after one year. The December 4 order vacated a Department of Homeland Security policy that replaced a 2010 practice and could have required refugees awaiting green cards to return to custody.",
+          "The court held that treating statutory 'custody' as authority for physical detention conflicted with the Refugee Act's resettlement purpose and the immigration statute. The government had argued that admission is conditional and that renewed custody supports inspection and public-safety review. The judgment applies nationwide, but the government may appeal; detention remains available on other lawful grounds."
+        ],
+        "why": "The ruling changes the operative legal status of a policy affecting a nationwide class, separating administrative delay in green-card processing from detention authority. Its durability will depend on any appeal and on agency compliance.",
+        "implications": [
+          ["Immigration administration", "DHS, ICE and USCIS must operate without the vacated policy unless a higher court stays or reverses the judgment, while continuing adjustment processing and any individualized enforcement allowed by law."],
+          ["Administrative law", "The decision reinforces that agencies cannot create a broad detention power by reinterpreting statutory terms contrary to the structure and purpose Congress enacted; appellate review may refine that boundary."]
+        ],
+        "editorial": {
+          "domain": "public-policy",
+          "entities": ["U.S. District Court for the District of Massachusetts", "Department of Homeland Security", "ICE", "USCIS", "lawfully admitted refugees"],
+          "disputes": ["refugee detention authority", "adjustment-of-status delays", "administrative-law limits"],
+          "technologies": ["immigration case-management systems"],
+          "industries": ["federal immigration administration", "refugee resettlement"],
+          "geographies": ["United States", "Massachusetts"],
+          "mechanisms": ["class certification", "Administrative Procedure Act review", "summary judgment", "policy vacatur"],
+          "questions": ["Will the nationwide judgment remain in force and prevent detention based solely on delayed refugee status adjustment?"]
+        },
+        "number": "04",
+        "art": "refugee-policy-vacatur",
+        "sources": [
+          ["U.S. District Court · Jean A. v. Mullin order", "https://cases.justia.com/federal/district-courts/massachusetts/madce/3%3A2026cv30031/296756/102/0.pdf"],
+          ["Associated Press · ruling and government position", "https://apnews.com/article/ef21caeae4f250998975844997105c00"]
+        ]
+      },
+      {
+        "title": "North Carolina gives robocall victims a $10,000 private remedy",
+        "category": "North Carolina · consumer protection",
+        "summary": [
+          "A North Carolina law effective December 1 expands the state's prohibition on deceptive caller-ID information and allows a person harmed by a knowing violation to sue for $10,000 in statutory damages, plus additional relief available under state law. The measure also bars telephone-service providers from knowingly supplying numbers to a person the provider knows has violated the anti-spoofing law.",
+          "The private right of action gives consumers a direct enforcement tool, but identifying the real caller remains difficult. Many robocall operations are overseas, spoofed display numbers may belong to uninvolved people, and detailed traceback records are typically held by carriers and available to law enforcement or industry investigators rather than directly to consumers."
+        ],
+        "why": "North Carolina has shifted part of robocall enforcement from regulators to injured residents and added responsibility at the number-provisioning stage. The practical test is whether plaintiffs can obtain reliable attribution and collect judgments from the actual operators.",
+        "implications": [
+          ["North Carolina consumers", "The $10,000 remedy can make individual cases economically viable, but residents should preserve call records and avoid assuming that the displayed number identifies the caller."],
+          ["Telecommunications governance", "Providers face a clearer duty not to provision numbers knowingly to violators. Effective enforcement will still require traceback cooperation, evidence sharing and coordination across state, federal and international boundaries."]
+        ],
+        "editorial": {
+          "domain": "north-carolina",
+          "feature": "north-carolina",
+          "entities": ["North Carolina General Assembly", "North Carolina consumers", "telecommunications providers", "robocall operators"],
+          "disputes": ["caller-ID spoofing", "private enforcement", "carrier responsibility"],
+          "technologies": ["caller-ID systems", "telephone-number provisioning", "call traceback"],
+          "industries": ["telecommunications", "consumer protection"],
+          "geographies": ["North Carolina", "Triangle region"],
+          "mechanisms": ["private right of action", "statutory damages", "carrier provisioning restriction", "caller-ID anti-spoofing law"],
+          "questions": ["Can private lawsuits and carrier restrictions deter spoofed robocalls when many operators are overseas and evidence is controlled by network providers?"]
+        },
+        "number": "05",
+        "art": "nc-robocall-remedy",
+        "sources": [
+          ["North Carolina General Assembly · Session Law 2026-59", "https://house.ncleg.gov/EnactedLegislation/SessionLaws/HTML/2025-2026/SL2026-59.html"],
+          ["North Carolina General Assembly · 2026 laws effective December 1", "https://www.ncleg.gov/Legislation/SummariesPublication/Summary/2026/13/H445-SMTG-128(sl)-v-2/"],
+          ["WRAL · remedy and traceback limits", "https://www.wral.com/consumer/5onyourside/robocall-north-carolina-law-lawsuit-fcc-december-2026/"]
+        ]
+      }
+    ],
+    "signalTitle": "Five developments with different verification burdens",
+    "signal": [
+      "These stories do not form one policy narrative. They concern corporate finance, an unsettled mathematical claim, electricity infrastructure, statutory limits on detention and consumer enforcement in North Carolina.",
+      "Their evidence tests are distinct: credit spreads must be read against cash flow and issuance, the topology result needs independent proof review, renewables need usable grid connections, the refugee judgment faces compliance and possible appeal, and robocall damages require reliable attribution."
+    ],
+    "editorialSelection": {
+      "historyDates": ["2026-12-06", "2026-12-05", "2026-12-04", "2026-12-03", "2026-12-02", "2026-12-01", "2026-11-30"],
+      "assessments": [
+        {"number": "01", "title": "Credit markets begin pricing the financing risk of the AI buildout", "rawPenalty": 6.142857142857142, "penalty": 6.142857142857142, "override": false, "development": null, "matchedDates": ["2026-12-06", "2026-12-05", "2026-12-04", "2026-12-03", "2026-12-02", "2026-12-01", "2026-11-30"], "reason": "Recent editions covered AI chips, cryptography and data handling, but this story examines corporate-credit pricing, external finance and potential capital-market crowding as a distinct economic mechanism and editorial question."},
+        {"number": "02", "title": "OpenAI claims a counterexample to the smooth four-dimensional Poincaré conjecture", "rawPenalty": 4, "penalty": 4, "override": false, "development": null, "matchedDates": ["2026-12-06", "2026-12-05", "2026-12-04", "2026-12-03", "2026-12-02", "2026-12-01", "2026-11-30"], "reason": "The broad AI domain recurs, but no recent story examined AI-generated mathematical research, exotic four-spheres, formal proof scope or the institutional burden of independent theorem verification."},
+        {"number": "03", "title": "Renewables pass coal in global electricity as grid queues lengthen", "rawPenalty": 4.571428571428572, "penalty": 4.571428571428572, "override": false, "development": null, "matchedDates": ["2026-12-06", "2026-12-05", "2026-12-04", "2026-12-03", "2026-12-02", "2026-12-01", "2026-11-30"], "reason": "Electricity appeared in permitting, nuclear and emergency-authority stories, but this selection centers global generation shares, storage-heavy connection queues and grid hosting capacity rather than a repeated entity, geography or regulatory dispute."},
+        {"number": "04", "title": "Federal court vacates nationwide refugee detention policy", "rawPenalty": 8, "penalty": 8, "override": false, "development": null, "matchedDates": ["2026-12-06", "2026-12-05", "2026-12-04", "2026-12-03", "2026-12-02", "2026-12-01", "2026-11-30"], "reason": "The elevated heuristic score reflects generic U.S. geography and judicial-review language. Explicit tags show a new immigration entity set, nationwide class, detention mechanism and Refugee Act question within the seven-edition window."},
+        {"number": "05", "title": "North Carolina gives robocall victims a $10,000 private remedy", "rawPenalty": 5.142857142857142, "penalty": 5.142857142857142, "override": false, "development": null, "matchedDates": ["2026-12-06", "2026-12-05", "2026-12-04", "2026-12-03", "2026-12-02", "2026-12-01", "2026-11-30"], "reason": "The required North Carolina feature returns to the state and to telecommunications after a recent global telecom story, but caller-ID spoofing, private statutory damages and carrier number provisioning are materially different from network attack recovery and recent Triangle land or public-safety subjects."}
+      ],
+      "diversity": {"counts": {"technology": 2, "environment": 1, "public-policy": 1, "north-carolina": 1}, "warnings": [], "exception": null, "needsEditorialDecision": false},
+      "exceptions": []
+    }
   }
 ]
 }
 </script>
-<script src="artwork-archive.js?v=071c8241b670"></script>
+<script src="artwork-archive.js?v=8be67b594634"></script>
 <script src="artwork.js?v=e00af08dff38"></script>
 <script>
 (function(){

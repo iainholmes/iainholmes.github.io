@@ -4076,6 +4076,68 @@
         "seed": 2965616451,
         "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Indigenous ownership and a conservation easement weave around a public preserve\"><title>Triangle Native American Society receives 384 acres in Durham County</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-06-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-06-05)\"><circle cx=\"215\" cy=\"320\" r=\"155\" fill=\"#1b4a6b\"/><path d=\"M110 245Q215 145 320 245M110 320Q215 220 320 320M110 395Q215 295 320 395\" fill=\"none\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M370 115H520V525H370Z\" fill=\"#2c241d\"/><path d=\"M410 180H480M410 255H480M410 330H480M410 405H480M410 480H480\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M320 320H370M520 320H590\" stroke=\"#c98a12\" stroke-width=\"30\"/><path d=\"M590 145H745V495H590Z\" fill=\"#1d5f47\"/><path d=\"M625 210H710M625 285H710M625 360H710M625 435H690\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M545 210V430\" stroke=\"#c4452c\" stroke-width=\"20\" stroke-dasharray=\"25 16\"/></g></svg>"
       }
+    },
+    "2026-12-07": {
+      "01": {
+        "version": 2,
+        "date": "2026-12-07",
+        "number": "01",
+        "category": "Technology · capital markets",
+        "topic": "finance",
+        "title": "Credit markets begin pricing the financing risk of the AI buildout",
+        "composition": "ai-credit-spread",
+        "signature": "plate:ai-credit-spread",
+        "seed": 2857350943,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"AI borrowers separate from the wider corporate market as credit spreads rise unevenly\"><title>Credit markets begin pricing the financing risk of the AI buildout</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-07-01\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-07-01)\"><path d=\"M55 105H395V535H55Z\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"20\"/><path d=\"M95 455L155 425L215 440L275 300L345 205\" fill=\"none\" stroke=\"#7a1f33\" stroke-width=\"24\"/><path d=\"M95 455L155 445L215 420L275 400L345 385\" fill=\"none\" stroke=\"#1b4a6b\" stroke-width=\"18\"/><path d=\"M95 455H355M95 155V455\" stroke=\"#2c241d\" stroke-width=\"15\"/><path d=\"M395 320H500\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M500 125H735V515H500Z\" fill=\"#2c241d\"/><path d=\"M545 195H695M545 275H695M545 355H655\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M570 435H695\" stroke=\"#c4452c\" stroke-width=\"28\"/><circle cx=\"635\" cy=\"435\" r=\"27\" fill=\"#1d5f47\"/></g></svg>"
+      },
+      "02": {
+        "version": 2,
+        "date": "2026-12-07",
+        "number": "02",
+        "category": "Technology · mathematical research",
+        "topic": "research",
+        "title": "OpenAI claims a counterexample to the smooth four-dimensional Poincaré conjecture",
+        "composition": "formal-verification-boundary",
+        "signature": "plate:formal-verification-boundary",
+        "seed": 13489264,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A formal existence claim and six manuscripts meet separate verification boundaries\"><title>OpenAI claims a counterexample to the smooth four-dimensional Poincaré conjecture</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-07-02\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-07-02)\"><path d=\"M55 115H285V525H55Z\" fill=\"#7a1f33\"/><path d=\"M95 185H245M95 265H245M95 345H205M95 425H245\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M285 320H390\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M390 95H525V545H390Z\" fill=\"#2c241d\"/><path d=\"M430 165H485M430 245H485M430 325H485M430 405H485M430 485H485\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M525 320H610\" stroke=\"#c4452c\" stroke-width=\"30\"/><path d=\"M610 155H745V485H610Z\" fill=\"#1b4a6b\"/><path d=\"M645 225H710M645 305H710M645 385H690\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M565 175V465\" stroke=\"#1d5f47\" stroke-width=\"20\" stroke-dasharray=\"24 15\"/></g></svg>"
+      },
+      "03": {
+        "version": 2,
+        "date": "2026-12-07",
+        "number": "03",
+        "category": "Environment · electricity systems",
+        "topic": "energy",
+        "title": "Renewables pass coal in global electricity as grid queues lengthen",
+        "composition": "renewable-coal-crossover",
+        "signature": "plate:renewable-coal-crossover",
+        "seed": 2108811584,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Renewable generation rises past coal while the two shares remain close\"><title>Renewables pass coal in global electricity as grid queues lengthen</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-07-03\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-07-03)\"><path d=\"M65 500L145 445L225 410L305 325L385 245L465 180\" fill=\"none\" stroke=\"#1d5f47\" stroke-width=\"30\"/><path d=\"M65 205L145 235L225 275L305 320L385 350L465 385\" fill=\"none\" stroke=\"#7c5a3e\" stroke-width=\"30\"/><circle cx=\"305\" cy=\"323\" r=\"38\" fill=\"#c98a12\"/><path d=\"M55 530H500M55 135V530\" stroke=\"#2c241d\" stroke-width=\"18\"/><path d=\"M500 320H585\" stroke=\"#c4452c\" stroke-width=\"30\"/><path d=\"M585 120H745V520H585Z\" fill=\"#1b4a6b\"/><path d=\"M625 190H705M625 270H705M625 350H705M625 430H680\" stroke=\"#f4ead7\" stroke-width=\"18\"/></g></svg>"
+      },
+      "04": {
+        "version": 2,
+        "date": "2026-12-07",
+        "number": "04",
+        "category": "U.S. policy · immigration administration",
+        "topic": "government",
+        "title": "Federal court vacates nationwide refugee detention policy",
+        "composition": "refugee-policy-vacatur",
+        "signature": "plate:refugee-policy-vacatur",
+        "seed": 4209479026,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A federal judgment crosses out a nationwide refugee detention policy\"><title>Federal court vacates nationwide refugee detention policy</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-07-04\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-07-04)\"><path d=\"M55 100H350V540H55Z\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"20\"/><path d=\"M95 170H310M95 245H310M95 320H260M95 395H310\" stroke=\"#1b4a6b\" stroke-width=\"18\"/><path d=\"M105 465L285 285M285 465L105 285\" stroke=\"#7a1f33\" stroke-width=\"28\"/><path d=\"M350 320H455\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M455 105H575V535H455Z\" fill=\"#2c241d\"/><path d=\"M495 175H535M495 255H535M495 335H535M495 415H535\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M575 320H655\" stroke=\"#c4452c\" stroke-width=\"30\"/><circle cx=\"700\" cy=\"320\" r=\"45\" fill=\"#1d5f47\"/></g></svg>"
+      },
+      "05": {
+        "version": 2,
+        "date": "2026-12-07",
+        "number": "05",
+        "category": "North Carolina · consumer protection",
+        "topic": "government",
+        "title": "North Carolina gives robocall victims a $10,000 private remedy",
+        "composition": "nc-robocall-remedy",
+        "signature": "plate:nc-robocall-remedy",
+        "seed": 208734179,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A spoofed North Carolina call reaches a private statutory-damages remedy\"><title>North Carolina gives robocall victims a $10,000 private remedy</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-07-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-07-05)\"><path d=\"M70 145Q70 95 120 95H265Q315 95 315 145V495Q315 545 265 545H120Q70 545 70 495Z\" fill=\"#1b4a6b\"/><path d=\"M115 165H270M115 245H270M115 325H225\" stroke=\"#f4ead7\" stroke-width=\"18\"/><circle cx=\"190\" cy=\"450\" r=\"42\" fill=\"#7a1f33\"/><path d=\"M315 320H425\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M425 105H555V535H425Z\" fill=\"#2c241d\"/><path d=\"M465 175H515M465 255H515M465 335H515M465 415H515\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M555 320H635\" stroke=\"#c4452c\" stroke-width=\"30\"/><circle cx=\"690\" cy=\"320\" r=\"52\" fill=\"#1d5f47\"/><path d=\"M665 320H715M690 295V345\" stroke=\"#f4ead7\" stroke-width=\"15\"/></g></svg>"
+      }
     }
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.FieldBriefArtworkArchive=archive;})(typeof window==='object'?window:{});
