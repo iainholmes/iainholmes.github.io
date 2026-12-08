@@ -4138,6 +4138,68 @@
         "seed": 208734179,
         "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A spoofed North Carolina call reaches a private statutory-damages remedy\"><title>North Carolina gives robocall victims a $10,000 private remedy</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-07-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-07-05)\"><path d=\"M70 145Q70 95 120 95H265Q315 95 315 145V495Q315 545 265 545H120Q70 545 70 495Z\" fill=\"#1b4a6b\"/><path d=\"M115 165H270M115 245H270M115 325H225\" stroke=\"#f4ead7\" stroke-width=\"18\"/><circle cx=\"190\" cy=\"450\" r=\"42\" fill=\"#7a1f33\"/><path d=\"M315 320H425\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M425 105H555V535H425Z\" fill=\"#2c241d\"/><path d=\"M465 175H515M465 255H515M465 335H515M465 415H515\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M555 320H635\" stroke=\"#c4452c\" stroke-width=\"30\"/><circle cx=\"690\" cy=\"320\" r=\"52\" fill=\"#1d5f47\"/><path d=\"M665 320H715M690 295V345\" stroke=\"#f4ead7\" stroke-width=\"15\"/></g></svg>"
       }
+    },
+    "2026-12-08": {
+      "01": {
+        "version": 2,
+        "date": "2026-12-08",
+        "number": "01",
+        "category": "Economy · labor productivity",
+        "topic": "labor",
+        "title": "Revised productivity figures show output rising while labor hours hold steady",
+        "composition": "output-hour-revision",
+        "signature": "plate:output-hour-revision",
+        "seed": 3434685950,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Measured output rises along a fixed-length working-time ruler\"><title>Revised productivity figures show output rising while labor hours hold steady</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-08-01\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-08-01)\"><path d=\"M80 486H717V523H80Z\" fill=\"#2c241d\"/><path d=\"M120 486V381H226V486M287 486V308H393V486M454 486V202H560V486\" fill=\"#1b4a6b\"/><path d=\"M120 351L340 264L505 146L660 105\" fill=\"none\" stroke=\"#c4452c\" stroke-width=\"24\"/><path d=\"M617 105H660V148\" fill=\"none\" stroke=\"#c4452c\" stroke-width=\"20\"/><path d=\"M105 559H680\" stroke=\"#7c5a3e\" stroke-width=\"15\"/><path d=\"M120 547V580M260 547V580M400 547V580M540 547V580M680 547V580\" stroke=\"#7c5a3e\" stroke-width=\"12\"/></g></svg>"
+      },
+      "02": {
+        "version": 2,
+        "date": "2026-12-08",
+        "number": "02",
+        "category": "Technology · quantum computing",
+        "topic": "research",
+        "title": "IonQ and Notch plan an on-site quantum computing and training hub in Utah",
+        "composition": "quantum-hybrid-lab",
+        "signature": "plate:quantum-hybrid-lab",
+        "seed": 2514682021,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Ion-trap instrument beside classical computing racks\"><title>IonQ and Notch plan an on-site quantum computing and training hub in Utah</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-08-02\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-08-02)\"><path d=\"M87 190L245 113L397 190L245 268Z\" fill=\"#1b4a6b\"/><path d=\"M87 190V375L245 453V268Z\" fill=\"#2c241d\"/><path d=\"M245 268L397 190V375L245 453Z\" fill=\"#7c5a3e\"/><ellipse cx=\"245\" cy=\"190\" rx=\"87\" ry=\"44\" fill=\"#f4ead7\"/><path d=\"M181 190H309\" stroke=\"#c4452c\" stroke-width=\"13\"/><g fill=\"#c98a12\"><circle cx=\"207\" cy=\"190\" r=\"11\"/><circle cx=\"245\" cy=\"190\" r=\"11\"/><circle cx=\"283\" cy=\"190\" r=\"11\"/></g><path d=\"M397 315H482V153H690V474H482V315\" fill=\"none\" stroke=\"#2c241d\" stroke-width=\"17\"/><path d=\"M514 210H658M514 276H658M514 342H658M514 408H658\" stroke=\"#1d5f47\" stroke-width=\"25\"/><path d=\"M84 529H715\" stroke=\"#2c241d\" stroke-width=\"18\"/></g></svg>"
+      },
+      "03": {
+        "version": 2,
+        "date": "2026-12-08",
+        "number": "03",
+        "category": "Environment · water security",
+        "topic": "water",
+        "title": "UN water conference opens with investment and governance on the agenda",
+        "composition": "water-investment-conference",
+        "signature": "plate:water-investment-conference",
+        "seed": 2743144553,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Shared water basin leads through treatment conduits to households\"><title>UN water conference opens with investment and governance on the agenda</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-08-03\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-08-03)\"><path d=\"M90 110L280 110L355 225L280 300H90Z\" fill=\"#1b4a6b\"/><path d=\"M90 160Q165 130 240 160T330 160M90 225Q160 195 230 225T330 225\" fill=\"none\" stroke=\"#f4ead7\" stroke-width=\"13\"/><path d=\"M354 226H438V350H600\" fill=\"none\" stroke=\"#2c241d\" stroke-width=\"31\"/><path d=\"M439 226V135H682V293\" fill=\"none\" stroke=\"#1d5f47\" stroke-width=\"22\"/><path d=\"M505 410L588 342L671 410V535H505ZM90 443L195 365L300 443V535H90Z\" fill=\"#7c5a3e\"/><path d=\"M137 458H170V505H137ZM228 458H260V505H228ZM550 450H581V505H550ZM615 450H646V505H615Z\" fill=\"#f4ead7\"/><path d=\"M300 493H390V350H438\" fill=\"none\" stroke=\"#1b4a6b\" stroke-width=\"20\"/><path d=\"M79 558H714\" stroke=\"#2c241d\" stroke-width=\"15\"/></g></svg>"
+      },
+      "04": {
+        "version": 2,
+        "date": "2026-12-08",
+        "number": "04",
+        "category": "Public policy · global health governance",
+        "topic": "government",
+        "title": "Kenyan High Court voids bilateral US health funding and data agreement",
+        "composition": "health-aid-data-judgment",
+        "signature": "plate:health-aid-data-judgment",
+        "seed": 3567699069,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Health funding documents and medical records meet a judicial boundary\"><title>Kenyan High Court voids bilateral US health funding and data agreement</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-08-04\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-08-04)\"><path d=\"M80 136H291V476H80Z\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"18\"/><path d=\"M115 191H256M115 253H256M115 315H224\" stroke=\"#1b4a6b\" stroke-width=\"18\"/><path d=\"M164 361H208V440H164Z M146 379H226V422H146Z\" fill=\"#c4452c\"/><path d=\"M352 103H376V531H352Z\" fill=\"#7a1f33\"/><path d=\"M306 317H426\" stroke=\"#7a1f33\" stroke-width=\"28\"/><path d=\"M445 177L579 119L713 177V209H445Z\" fill=\"#2c241d\"/><path d=\"M477 222V459M579 222V459M681 222V459\" stroke=\"#7c5a3e\" stroke-width=\"31\"/><path d=\"M436 479H722V527H436Z\" fill=\"#2c241d\"/></g></svg>"
+      },
+      "05": {
+        "version": 2,
+        "date": "2026-12-08",
+        "number": "05",
+        "category": "North Carolina · municipal finance",
+        "topic": "finance",
+        "title": "Cary reviews procurement controls following state audit",
+        "composition": "municipal-card-controls",
+        "signature": "plate:municipal-card-controls",
+        "seed": 318700242,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Municipal purchasing card, receipts and an inspection ledger\"><title>Cary reviews procurement controls following state audit</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-08-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-08-05)\"><path d=\"M79 119Q79 104 95 104H402Q419 104 419 119V295H79Z\" fill=\"#1b4a6b\"/><path d=\"M97 154H401\" stroke=\"#2c241d\" stroke-width=\"32\"/><rect x=\"117\" y=\"205\" width=\"74\" height=\"48\" fill=\"#c98a12\"/><path d=\"M107 349H270V533L243 514L216 533L189 514L162 533L135 514L107 533Z\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"11\"/><path d=\"M134 390H243M134 432H243M134 474H211\" stroke=\"#7c5a3e\" stroke-width=\"11\"/><path d=\"M455 151H704V537H455Z\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"18\"/><path d=\"M493 226H665M493 315H665M493 404H665\" stroke=\"#1d5f47\" stroke-width=\"16\"/><path d=\"M500 207L519 227L552 191M500 296L519 316L552 280\" fill=\"none\" stroke=\"#c4452c\" stroke-width=\"14\"/></g></svg>"
+      }
     }
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.FieldBriefArtworkArchive=archive;})(typeof window==='object'?window:{});

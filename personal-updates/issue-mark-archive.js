@@ -3212,5 +3212,63 @@
       "recentWindow": 3
     },
     "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 070: AI finance / interdependent choices\"><title>Field Brief · 070 · AI finance / interdependent choices</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(205 85) scale(1.85)\"><path d=\"M6 22Q50 0 94 22V80Q50 106 6 80Z\" fill=\"#221a14\"/><ellipse cx=\"50\" cy=\"22\" rx=\"44\" ry=\"16\" fill=\"#c5ad88\"/><path d=\"M18 59H82\" stroke=\"#8a2a36\" stroke-width=\"12\"/></g><g transform=\"translate(65 340) scale(1.6)\"><path d=\"M7 8H93V92H7Z\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><path d=\"M28 18V82M51 18V82M74 18V82\" stroke=\"#c5ad88\" stroke-width=\"6\"/><path d=\"M10 56H90\" stroke=\"#8a2a36\" stroke-width=\"13\"/></g><g transform=\"translate(390 345) scale(1.45)\"><path d=\"M12 20H75Q90 20 90 35V75H25Q10 75 10 60Z\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><circle cx=\"25\" cy=\"75\" r=\"10\" fill=\"#8a2a36\"/><circle cx=\"78\" cy=\"20\" r=\"10\" fill=\"#c5ad88\"/></g><path d=\"M80 295H205M410 295H535\" stroke=\"#c5ad88\" stroke-width=\"9\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 070 / 2026-12-07</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">AI finance / interdependent choices</text></g></svg>"
+  },
+  "fb:2026-12-08": {
+    "key": "fb",
+    "date": "2026-12-08",
+    "no": "071",
+    "identity": "Field Brief",
+    "theme": "institutions",
+    "framing": "Revised productivity figures, a quantum computing investment, international water talks, a Kenyan health-funding judgment and municipal procurement reform in Cary. From measured performance to institutional delivery The five developments concern different kinds of capacity: production per hour, research infrastructure, water services, legal authority for health financing and municipal purchasing controls. A revision, a signed agreement, a conference, a judicial decision and a scheduled work session are not equivalent evidence of outcomes. Distinguish observed performance from plans and anticipated benefits.",
+    "version": 6,
+    "subject": "capacity",
+    "composition": "spread-unequal-dialogue-idle-stock-working-hours",
+    "signature": "issue:spread-unequal-dialogue-idle-stock-working-hours",
+    "phrase": "Productivity / capacity & comparison",
+    "seed": 334948511,
+    "geometry": "<g transform=\"translate(65 115) scale(3.15)\"><path d=\"M8 30H92V90H8Z\" fill=\"$ink\"/><path d=\"M20 42H80M20 56H80M20 70H80\" stroke=\"$paper\" stroke-width=\"5\"/><path d=\"M40 5H60V25H40Z\" fill=\"$accent\"/></g><g transform=\"translate(412 365) scale(1.2)\"><circle cx=\"50\" cy=\"50\" r=\"44\" fill=\"$ink\"/><circle cx=\"50\" cy=\"50\" r=\"33\" fill=\"$support\"/><path d=\"M50 23V50L75 66\" fill=\"none\" stroke=\"$accent\" stroke-width=\"9\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "capacity",
+        "storyNumbers": [
+          "03"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "labor",
+        "storyNumbers": [
+          "01"
+        ],
+        "score": 11
+      },
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "02"
+        ],
+        "score": 3
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [
+          "04"
+        ],
+        "score": 3
+      },
+      {
+        "concept": "enforcement",
+        "storyNumbers": [
+          "04"
+        ],
+        "score": 1
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 70,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 071: Productivity / capacity &amp; comparison\"><title>Field Brief · 071 · Productivity / capacity &amp; comparison</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 115) scale(3.15)\"><path d=\"M8 30H92V90H8Z\" fill=\"#221a14\"/><path d=\"M20 42H80M20 56H80M20 70H80\" stroke=\"#f1e6d0\" stroke-width=\"5\"/><path d=\"M40 5H60V25H40Z\" fill=\"#8a2a36\"/></g><g transform=\"translate(412 365) scale(1.2)\"><circle cx=\"50\" cy=\"50\" r=\"44\" fill=\"#221a14\"/><circle cx=\"50\" cy=\"50\" r=\"33\" fill=\"#c5ad88\"/><path d=\"M50 23V50L75 66\" fill=\"none\" stroke=\"#8a2a36\" stroke-width=\"9\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 071 / 2026-12-08</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Productivity / capacity &amp; comparison</text></g></svg>"
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.PeriodicalsMarkArchive=archive;})(typeof window==='object'?window:{});
