@@ -1,0 +1,35 @@
+name: Temporary Atlas public source recovery
+on:
+  push:
+    branches: [verify/atlas-source-recovery-20261208]
+permissions:
+  contents: read
+jobs:
+  public-source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 4620a5bfb9609710c42a8a96177c53e96a504eea
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: |
+            rupert
+            assets/identity
+      - name: Export exact already-public tracked source and Git base
+        run: |
+          test "$(git rev-parse HEAD)" = "4620a5bfb9609710c42a8a96177c53e96a504eea"
+          git update-ref refs/heads/master HEAD
+          git update-ref refs/remotes/origin/master HEAD
+          git symbolic-ref HEAD refs/heads/master
+          git config --local --unset-all http.https://github.com/.extraheader || true
+          git config --local remote.origin.url https://github.com/iainholmes/iainholmes.github.io.git
+          # No private inputs, workspace credentials, unpublished assets or drafts.
+          git ls-files rupert/_private | grep . && exit 1 || true
+          tar -czf "$RUNNER_TEMP/atlas-public-source.tar.gz" --exclude=.git/logs --exclude=.git/hooks --exclude=.git/FETCH_HEAD --exclude=.git/ORIG_HEAD .git rupert assets/identity
+      - uses: actions/upload-artifact@v4
+        with:
+          name: atlas-public-source-4620a5b
+          path: ${{ runner.temp }}/atlas-public-source.tar.gz
+          retention-days: 1
