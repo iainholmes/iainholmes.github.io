@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "id": "2026-W50-tue",
+  "slot": "tuesday",
+  "status": "published",
+  "published_at": "2026-12-10T08:14:15-05:00",
+  "weekend": {
+    "start": "2026-12-12",
+    "end": "2026-12-13"
+  },
+  "flagship": {
+    "place_id": "umstead-sals-branch",
+    "title": "Sal’s Branch, by the orange circles",
+    "standfirst": "A 2.8-mile wooded loop near Big Lake, reached through Umstead’s northern entrance.",
+    "why_this_week": "Use the Crabtree Creek entrance off Glenwood Avenue and the trailhead near the visitor center for the orange-circle Sal’s Branch loop. The official 2.8-mile route gives Rupert a local woodland walk with lake-edge sections, roots and small hills. Pause for sniffing on the trail, carry water, keep him on a six-foot leash and out of the lake, and return on the same named loop rather than adding Sycamore or the multiuse roads. Current bridge notices concern the South Turkey Creek multiuse network; this plan does not use those connections. Saturday late morning is the preferred provisional window: sunny with a high near 53, while Sunday evening has rain forecast. A forecast does not establish dry or safe footing.",
+    "headline_condition": "Saturday daylight, after a fresh check",
+    "condition_level": "normal",
+    "snapshot": {
+      "as_of": "2026-12-10",
+      "route": {
+        "route_id": "umstead-sals-branch-route@1",
+        "distance_mi": 2.8,
+        "shape": "loop",
+        "difficulty": "moderate",
+        "surface": "Natural surface, roots, leaves and mud possible; orange circles."
+      },
+      "access": {
+        "name": "William B. Umstead State Park — Sal’s Branch Trail public access, 8801 Glenwood Avenue, Raleigh",
+        "parking": "Enter Crabtree Creek at 8801 Glenwood Avenue and follow signs to visitor-center trail parking for Sal’s Branch. The official home gives public entrance GPS 35.8905,-78.7502; the actual map shows parking and the orange loop near the visitor center and Big Lake. This is not the Reedy Creek/Company Mill entrance. December gates 8 a.m.–6 p.m.; visitor center 8 a.m.–5 p.m. Finish before dusk."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          30,
+          45
+        ]
+      },
+      "duration_h": [
+        1.5,
+        2.5
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets indoors.",
+        "water": "Carry water and bowl; no swimming, paddling or water contact in this plan.",
+        "shade": "Woodland, Big Lake margins and small hills.",
+        "watch_for": [
+          "Slippery roots, wet leaves and mud",
+          "Falling limbs, water crossings and changing conditions",
+          "Posted closures; stay on the named public route"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "photo": {
+      "id": "atlas-plate-6122f997f41a",
+      "alt": "Engraved print of Rupert resting his chin between his forepaws, mustard collar against an oxblood field."
+    },
+    "sources": [
+      {
+        "kind": "park",
+        "label": "Official home information",
+        "url": "https://www.ncparks.gov/state-parks/william-b-umstead-state-park",
+        "retrieved": "2026-12-10"
+      },
+      {
+        "kind": "park",
+        "label": "Official trails information",
+        "url": "https://www.ncparks.gov/state-parks/william-b-umstead-state-park/trails",
+        "retrieved": "2026-12-10"
+      },
+      {
+        "kind": "park",
+        "label": "Official news information",
+        "url": "https://www.ncparks.gov/state-parks/william-b-umstead-state-park/news",
+        "retrieved": "2026-12-10"
+      },
+      {
+        "kind": "park",
+        "label": "Official map information",
+        "url": "https://www.ncparks.gov/maps/william-b-umstead-state-park-map/open",
+        "retrieved": "2026-12-10"
+      },
+      {
+        "kind": "forecast",
+        "label": "National Weather Service — weekend forecast and active alerts",
+        "url": "https://api.weather.gov/gridpoints/RAH/70,62/forecast",
+        "retrieved": "2026-12-10"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "woodland",
+      "short-walk"
+    ],
+    "experience_id": "umstead-sals-branch-walk",
+    "experience_basis": {
+      "activity_id": "leashed-woodland-walk",
+      "feature_id": "umstead-sals-branch",
+      "format_id": "marked-loop-with-sniff-stops"
+    },
+    "panels": [
+      {
+        "label": "Follow the named trail",
+        "text": "2.8 miles, moderate; orange circles. Woodland, Big Lake margins and small hills. Do not add connecting routes or enter closed areas."
+      },
+      {
+        "label": "A daylight window",
+        "text": "Saturday 10 a.m.–noon is provisional after fresh official access and NWS checks. Saturday sunny, high near 53; Sunday partly sunny, high near 61; Sunday-night showers after 7 p.m. (90%). Postpone for thunder, closures or unsafe footing."
+      }
+    ],
+    "qualities": {
+      "activity": "hike",
+      "expected_heat": "unknown"
+    },
+    "artwork": {
+      "image_id": "atlas-plate-6122f997f41a",
+      "brief": "Minimal engraved frontal chin-and-forepaws crop of Rupert in his mustard collar, on an oxblood field.",
+      "characters": [
+        "rupert"
+      ]
+    }
+  },
+  "local_trail": {
+    "place_id": "umstead-sals-branch",
+    "title": "A shorter return",
+    "line": "Use the start of the named public trail and return the same way if Rupert or conditions need less.",
+    "snapshot": {
+      "as_of": "2026-12-10",
+      "access": {
+        "name": "William B. Umstead State Park — Sal’s Branch Trail public access, 8801 Glenwood Avenue, Raleigh",
+        "parking": "Enter Crabtree Creek at 8801 Glenwood Avenue and follow signs to visitor-center trail parking for Sal’s Branch. The official home gives public entrance GPS 35.8905,-78.7502; the actual map shows parking and the orange loop near the visitor center and Big Lake. This is not the Reedy Creek/Company Mill entrance. December gates 8 a.m.–6 p.m.; visitor center 8 a.m.–5 p.m. Finish before dusk."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          30,
+          45
+        ]
+      },
+      "duration_h": [
+        0.25,
+        0.75
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets indoors.",
+        "water": "Carry water and bowl; no swimming, paddling or water contact in this plan.",
+        "shade": "Woodland, Big Lake margins and small hills.",
+        "watch_for": [
+          "Slippery roots, wet leaves and mud",
+          "Falling limbs, water crossings and changing conditions",
+          "Posted closures; stay on the named public route"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "short-walk"
+    ]
+  },
+  "away_mission": {
+    "place_id": "umstead-sals-branch",
+    "title": "The full named route",
+    "line": "Complete the named route only if footing, energy and weather permit; add no connecting trails.",
+    "snapshot": {
+      "as_of": "2026-12-10",
+      "route": {
+        "route_id": "umstead-sals-branch-route@1",
+        "distance_mi": 2.8,
+        "shape": "loop",
+        "difficulty": "moderate",
+        "surface": "Natural surface, roots, leaves and mud possible; orange circles."
+      },
+      "access": {
+        "name": "William B. Umstead State Park — Sal’s Branch Trail public access, 8801 Glenwood Avenue, Raleigh",
+        "parking": "Enter Crabtree Creek at 8801 Glenwood Avenue and follow signs to visitor-center trail parking for Sal’s Branch. The official home gives public entrance GPS 35.8905,-78.7502; the actual map shows parking and the orange loop near the visitor center and Big Lake. This is not the Reedy Creek/Company Mill entrance. December gates 8 a.m.–6 p.m.; visitor center 8 a.m.–5 p.m. Finish before dusk."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          30,
+          45
+        ]
+      },
+      "duration_h": [
+        1.5,
+        2.5
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets indoors.",
+        "water": "Carry water and bowl; no swimming, paddling or water contact in this plan.",
+        "shade": "Woodland, Big Lake margins and small hills.",
+        "watch_for": [
+          "Slippery roots, wet leaves and mud",
+          "Falling limbs, water crossings and changing conditions",
+          "Posted closures; stay on the named public route"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "short-walk"
+    ]
+  },
+  "wildcard": {
+    "place_id": "umstead-sals-branch",
+    "title": "Postpone the outing",
+    "line": "Postpone for thunder, heavy rain, closed access or unsafe footing. Another outdoor trail is not a storm shelter.",
+    "snapshot": {
+      "as_of": "2026-12-10",
+      "access": {
+        "name": "William B. Umstead State Park — Sal’s Branch Trail public access, 8801 Glenwood Avenue, Raleigh",
+        "parking": "Enter Crabtree Creek at 8801 Glenwood Avenue and follow signs to visitor-center trail parking for Sal’s Branch. The official home gives public entrance GPS 35.8905,-78.7502; the actual map shows parking and the orange loop near the visitor center and Big Lake. This is not the Reedy Creek/Company Mill entrance. December gates 8 a.m.–6 p.m.; visitor center 8 a.m.–5 p.m. Finish before dusk."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          30,
+          45
+        ]
+      },
+      "duration_h": [
+        0.25,
+        0.5
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets indoors.",
+        "water": "Carry water and bowl; no swimming, paddling or water contact in this plan.",
+        "shade": "Woodland, Big Lake margins and small hills.",
+        "watch_for": [
+          "Slippery roots, wet leaves and mud",
+          "Falling limbs, water crossings and changing conditions",
+          "Posted closures; stay on the named public route"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "short-walk"
+    ]
+  },
+  "mission": {
+    "text": "Give Rupert unhurried sniffing stops on the public trail; keep clear of wildlife and other users.",
+    "tone": "explore"
+  },
+  "memory_prompt": {
+    "kind": "observation",
+    "text": "Which trail scent made Rupert pause longest?"
+  },
+  "conditions": {
+    "kind": "forecast",
+    "as_of": "2026-12-10T06:45:29-05:00",
+    "checked_at": "2026-12-10T13:13:03.157Z",
+    "source": {
+      "label": "National Weather Service",
+      "url": "https://api.weather.gov/gridpoints/RAH/70,62/forecast",
+      "issued_at": "2026-12-10T11:45:29.000Z",
+      "retrieved_at": "2026-12-10T13:13:03.157Z"
+    },
+    "days": [
+      {
+        "day": "Saturday",
+        "forecast": "Sunny, with a high near 53. Southwest wind around 2 mph."
+      },
+      {
+        "day": "Sunday",
+        "forecast": "Partly sunny, with a high near 61."
+      }
+    ],
+    "summary": "Saturday: Sunny, with a high near 53. Southwest wind around 2 mph. Sunday: Partly sunny, with a high near 61. Saturday night: Mostly cloudy, with a low around 33. Sunday night: Rain showers after 7pm. Cloudy, with a low around 52. Chance of precipitation is 90%.",
+    "alerts": [],
+    "alerts_checked_at": "2026-12-10T13:13:03.157Z",
+    "pivot": {
+      "if": "Thunder, heavy rain, rising water, unstable limbs, unsafe footing or official closure",
+      "note": "Postpone the outing. Seek a substantial building or enclosed vehicle for thunder, wait at least 30 minutes after last thunder and recheck. Do not pivot to another exposed trail."
+    },
+    "trail_note": "Sunny daytime forecasts do not establish safe footing. Check roots, leaves, bridges and posted access before setting off; no water contact. Saturday sunny, high near 53; Sunday partly sunny, high near 61; Sunday-night showers after 7 p.m. (90%)."
+  },
+  "practical": {
+    "best_window": "Saturday 10 a.m.–noon, provisionally after a fresh official access and NWS check. Finish in daylight, obey gate hours and postpone for unsafe conditions. Saturday sunny, high near 53; Sunday partly sunny, high near 61; Sunday-night showers after 7 p.m. (90%).",
+    "fees": "Free ordinary day use; reserved facilities and camping are separate and excluded.",
+    "bring": [
+      "Water and bowl",
+      "Six-foot leash and waste bags",
+      "Traction shoes",
+      "Official map offline"
+    ],
+    "closures_checked": "2026-12-10",
+    "closures_note": "Read current official home/trails/news and actual map: trails OPEN; Sal’s Branch orange circles, 2.8-mile moderate loop from visitor-center area at Crabtree Creek entrance. Public entrance GPS 35.8905,-78.7502, 8801 Glenwood Avenue from official home. December gates 8 a.m.–6 p.m.; visitor center 8 a.m.–5 p.m.; free ordinary day use. Pets attended leash no longer than six feet, no buildings; no swimming. South Turkey Creek bridge notice and missing North Turkey Creek/Cedar Ridge connections do not lie on this loop. Distinct access and route from historical Company Mill."
+  }
+}

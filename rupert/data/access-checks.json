@@ -345,6 +345,42 @@
       "official_url": "https://www.ncparks.gov/state-parks/eno-river-state-park/trails",
       "discrepancy": false,
       "note": "Read official home, current trail table, dedicated access page, actual southside map, and November30 recovery blog. Park partial-closure banner retained: Pump Station loop explicitly OPEN; blog lists all trails at this access open. Bobbitt Hole and Pea Creek closures are elsewhere and are not routes in this plan. Verified red-circle1.5-mile easy loop, signed Rivermont parking and public GPS36.0594,-78.9652 at4023Rivermont Road from official home. Six-foot attended leash, no pets indoors, free day use. Official map GPS in its heading is for another access and was not used. Gate-hours coverage on the park home omits Pump Station: live official trail-steward MST Day Hike2 lists8a.m.–sunset/no overnight parking, attributed with this limitation. Provisional10a.m.–noon avoids boundary hours. No river contact or climbing historic ruins. Read actual NWS Saturday rain/fog, Sunday mostly cloudy with afternoon shower chance and Sunday-night thunderstorms100%; no active alerts at retrieval. This is conditional advice, not an assurance of safe footing. Immediately before release, refetched home, route table, recovery blog and access page; actual bytes unchanged. No park-wide clearance inferred: named loop and access only. Posted restrictions override trail-steward hours; plan10a.m.–noon and finish before dusk."
+    },
+    {
+      "place_id": "singletary-lake-ccc-loop",
+      "status": "open",
+      "checked": "2026-12-10",
+      "checked_at": "2026-12-10T13:04:11.861Z",
+      "official_url": "https://www.ncparks.gov/state-parks/singletary-lake-state-park",
+      "discrepancy": false,
+      "note": "Read current official home/trails/news and directly inspected park map: Hiking Trail OPEN. CCC Loop is one-mile easy hiking loop, orange triangles, trailhead near Education Building; natural surface with paved/gravel portions and two footbridges. Home lists public access GPS 34.5831,-78.4496 and 6707 N.C. 53 E., Kelly. Map locates road, parking and trail separately from reserved camps. Year-round 8 a.m.–5 p.m.; free ordinary day use; public hiking allowed. Attended leash at most six feet, yield to other users, no buildings/cabins, pick up waste. Swimming restricted to group campers, so no water contact or paddling in this plan. Actual NWS read: Saturday sunny, high near 57; Sunday mostly cloudy, high near 69; Sunday-night showers and thunderstorms after 7 p.m. (90%). No active alerts returned at 2026-12-10T13:05:56.089Z. Conditions remain provisional, not a guarantee of safe footing."
+    },
+    {
+      "place_id": "umstead-sals-branch",
+      "status": "open",
+      "checked": "2026-12-10",
+      "checked_at": "2026-12-10T13:04:11.552Z",
+      "official_url": "https://www.ncparks.gov/state-parks/william-b-umstead-state-park",
+      "discrepancy": false,
+      "note": "Read current official home/trails/news and actual map: trails OPEN; Sal’s Branch orange circles, 2.8-mile moderate loop from visitor-center area at Crabtree Creek entrance. Public entrance GPS 35.8905,-78.7502, 8801 Glenwood Avenue from official home. December gates 8 a.m.–6 p.m.; visitor center 8 a.m.–5 p.m.; free ordinary day use. Pets attended leash no longer than six feet, no buildings; no swimming. South Turkey Creek bridge notice and missing North Turkey Creek/Cedar Ridge connections do not lie on this loop. Distinct access and route from historical Company Mill. Actual NWS read: Saturday sunny, high near 53; Sunday partly sunny, high near 61; Sunday-night showers after 7 p.m. (90%). No active alerts returned at 2026-12-10T13:05:56.075Z. Conditions remain provisional, not a guarantee of safe footing."
+    },
+    {
+      "place_id": "umstead-sals-branch",
+      "status": "open",
+      "checked": "2026-12-10",
+      "checked_at": "2026-12-10T13:13:15.818Z",
+      "official_url": "https://www.ncparks.gov/state-parks/william-b-umstead-state-park",
+      "discrepancy": false,
+      "note": "Read current official home/trails/news and actual map: trails OPEN; Sal’s Branch orange circles, 2.8-mile moderate loop from visitor-center area at Crabtree Creek entrance. Public entrance GPS 35.8905,-78.7502, 8801 Glenwood Avenue from official home. December gates 8 a.m.–6 p.m.; visitor center 8 a.m.–5 p.m.; free ordinary day use. Pets attended leash no longer than six feet, no buildings; no swimming. South Turkey Creek bridge notice and missing North Turkey Creek/Cedar Ridge connections do not lie on this loop. Distinct access and route from historical Company Mill. Actual NWS read: Saturday sunny, high near 53; Sunday partly sunny, high near 61; Sunday-night showers after 7 p.m. (90%). No active alerts returned at 2026-12-10T13:05:56.075Z. Conditions remain provisional, not a guarantee of safe footing. Re-fetched official home, trails, news and map immediately before release review; home is byte-identical to directly reviewed report. Current publication-day review retains all access-specific restrictions."
+    },
+    {
+      "place_id": "singletary-lake-ccc-loop",
+      "status": "open",
+      "checked": "2026-12-10",
+      "checked_at": "2026-12-10T13:13:15.882Z",
+      "official_url": "https://www.ncparks.gov/state-parks/singletary-lake-state-park",
+      "discrepancy": false,
+      "note": "Read current official home/trails/news and directly inspected park map: Hiking Trail OPEN. CCC Loop is one-mile easy hiking loop, orange triangles, trailhead near Education Building; natural surface with paved/gravel portions and two footbridges. Home lists public access GPS 34.5831,-78.4496 and 6707 N.C. 53 E., Kelly. Map locates road, parking and trail separately from reserved camps. Year-round 8 a.m.–5 p.m.; free ordinary day use; public hiking allowed. Attended leash at most six feet, yield to other users, no buildings/cabins, pick up waste. Swimming restricted to group campers, so no water contact or paddling in this plan. Actual NWS read: Saturday sunny, high near 57; Sunday mostly cloudy, high near 69; Sunday-night showers and thunderstorms after 7 p.m. (90%). No active alerts returned at 2026-12-10T13:05:56.089Z. Conditions remain provisional, not a guarantee of safe footing. Re-fetched official home, trails, news and map immediately before release review; home is byte-identical to directly reviewed report. Current publication-day review retains all access-specific restrictions."
     }
   ],
   "official_hosts": [

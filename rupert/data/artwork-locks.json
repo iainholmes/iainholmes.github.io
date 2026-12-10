@@ -191,6 +191,24 @@
         "atlas-plate-09fb0f3e20b6-800.jpg": "61247b5c028c5b877405d7434e53c36cad7297e273f47025f3d7924e3e725338",
         "atlas-plate-09fb0f3e20b6-1122.jpg": "8161a34ca7eab7ce957261d8939d0ed5e4c84a094ec31aa3204a1965003846f8"
       }
+    },
+    "2026-W50-thu": {
+      "image_id": "atlas-plate-d29cb3e44367",
+      "association": "4a2a583d1070f7b424249c916232237a5440204b06207a183375832091cbf013",
+      "record": "c9453500e879c37770362573433eb9e7f30702b45f5d0350adf44a3905710090",
+      "files": {
+        "atlas-plate-d29cb3e44367-800.jpg": "0ab0526e09a157c0430591c79ad0a82790de79161e3ef497c4e130996a49a580",
+        "atlas-plate-d29cb3e44367-1122.jpg": "b9916d90dc4d391ce7e03dbdddf52f584cce79a86cb13685fc32e83eac7de35b"
+      }
+    },
+    "2026-W50-tue": {
+      "image_id": "atlas-plate-6122f997f41a",
+      "association": "64e1a1cbaa0dab3882001255b9792ec223deda25bf2b5607a6b7a65f5aa38e0a",
+      "record": "8e3791b72eaeb6e0cc84f6e8602fe99bd55c5e3849dd18ae64851cc05a2d2c71",
+      "files": {
+        "atlas-plate-6122f997f41a-800.jpg": "7d92f95a3f7bdb75ed6ff2ce0f733747b10b2f103dc93ed30527c498ac56ad2a",
+        "atlas-plate-6122f997f41a-1122.jpg": "e342b34ba6caeee1d613ad990f5d4cdedfea8e4c7be72523dbaf7a0a7f928918"
+      }
     }
   }
 }

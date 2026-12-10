@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "id": "2026-W50-thu",
+  "slot": "thursday",
+  "status": "published",
+  "published_at": "2026-12-10T08:14:15-05:00",
+  "weekend": {
+    "start": "2026-12-12",
+    "end": "2026-12-13"
+  },
+  "flagship": {
+    "place_id": "singletary-lake-ccc-loop",
+    "title": "A short circuit at Singletary Lake",
+    "standfirst": "One mile through Carolina bay woodland: a deliberately longer journey for a short lakeside walk.",
+    "why_this_week": "The CCC Loop starts near the Education Building and makes an easy one-mile circuit through bay shrubs and woodland, past the lake pier and back through longleaf pine and bay vegetation. Let Rupert pause on the trail for unfamiliar scents, yielding to other users and keeping his six-foot leash short at the two footbridges. This is a destination day, not a convenient local leg-stretcher: the public Chapel Hill reference route is roughly 2 hours 45 minutes each way before stops or traffic. Choose it for the Carolina bay setting and leave enough daylight for the return drive. Public hiking is allowed; cabins and group camps are not this outing, and swimming is only for group campers. Saturday midday is the provisional preference, sunny with a high near 57. Sunday evening has showers and thunderstorms forecast.",
+    "headline_condition": "Saturday daylight, after a fresh check",
+    "condition_level": "normal",
+    "snapshot": {
+      "as_of": "2026-12-10",
+      "route": {
+        "route_id": "singletary-lake-ccc-loop-route@1",
+        "distance_mi": 1,
+        "shape": "loop",
+        "difficulty": "easy",
+        "surface": "Natural surface, roots, leaves and mud possible; orange triangles."
+      },
+      "access": {
+        "name": "Singletary Lake State Park — CCC Loop Trail public access, 6707 N.C. 53 E., Kelly",
+        "parking": "Enter at 6707 N.C. 53 E., Kelly (public GPS 34.5831,-78.4496). Follow public day-use/trail signs to marked parking by the CCC Loop near the Education Building, shown on the official map. Do not park in or enter reserved group camps/cabins. Open 8 a.m.–5 p.m. year-round; finish the walk well before closing and daylight ends. No roadside parking or Bay Tree Lake access substitution."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          160,
+          175
+        ]
+      },
+      "duration_h": [
+        0.5,
+        1.25
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets indoors.",
+        "water": "Carry water and bowl; no swimming, paddling or water contact in this plan.",
+        "shade": "Carolina bay woodland, lakeshore and two footbridges.",
+        "watch_for": [
+          "Slippery roots, wet leaves and mud",
+          "Falling limbs, water crossings and changing conditions",
+          "Posted closures; stay on the named public route"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "photo": {
+      "id": "atlas-plate-d29cb3e44367",
+      "alt": "Engraved woodland print of Rupert sitting in profile beside a quiet path, wearing his mustard collar."
+    },
+    "sources": [
+      {
+        "kind": "park",
+        "label": "Official home information",
+        "url": "https://www.ncparks.gov/state-parks/singletary-lake-state-park",
+        "retrieved": "2026-12-10"
+      },
+      {
+        "kind": "park",
+        "label": "Official trails information",
+        "url": "https://www.ncparks.gov/state-parks/singletary-lake-state-park/trails",
+        "retrieved": "2026-12-10"
+      },
+      {
+        "kind": "park",
+        "label": "Official news information",
+        "url": "https://www.ncparks.gov/state-parks/singletary-lake-state-park/news",
+        "retrieved": "2026-12-10"
+      },
+      {
+        "kind": "park",
+        "label": "Official map information",
+        "url": "https://www.ncparks.gov/maps/singletary-lake-state-park-map/open",
+        "retrieved": "2026-12-10"
+      },
+      {
+        "kind": "forecast",
+        "label": "National Weather Service — weekend forecast and active alerts",
+        "url": "https://api.weather.gov/gridpoints/ILM/69,88/forecast",
+        "retrieved": "2026-12-10"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "woodland",
+      "short-walk"
+    ],
+    "experience_id": "singletary-lake-ccc-loop-walk",
+    "experience_basis": {
+      "activity_id": "leashed-woodland-walk",
+      "feature_id": "singletary-lake-ccc-loop",
+      "format_id": "marked-loop-with-sniff-stops"
+    },
+    "panels": [
+      {
+        "label": "Follow the named trail",
+        "text": "1 miles, easy; orange triangles. Carolina bay woodland, lakeshore and two footbridges. Do not add connecting routes or enter closed areas."
+      },
+      {
+        "label": "A daylight window",
+        "text": "Saturday 11 a.m.–1 p.m. is provisional after fresh official access and NWS checks. Saturday sunny, high near 57; Sunday mostly cloudy, high near 69; Sunday-night showers and thunderstorms after 7 p.m. (90%). Postpone for thunder, closures or unsafe footing."
+      }
+    ],
+    "qualities": {
+      "activity": "hike",
+      "expected_heat": "unknown"
+    },
+    "artwork": {
+      "image_id": "atlas-plate-d29cb3e44367",
+      "brief": "Restrained engraved woodland clearing with Rupert seated in profile, mustard collar and slim tapered tail.",
+      "characters": [
+        "rupert"
+      ]
+    }
+  },
+  "local_trail": {
+    "place_id": "singletary-lake-ccc-loop",
+    "title": "A shorter return",
+    "line": "Use the start of the named public trail and return the same way if Rupert or conditions need less.",
+    "snapshot": {
+      "as_of": "2026-12-10",
+      "access": {
+        "name": "Singletary Lake State Park — CCC Loop Trail public access, 6707 N.C. 53 E., Kelly",
+        "parking": "Enter at 6707 N.C. 53 E., Kelly (public GPS 34.5831,-78.4496). Follow public day-use/trail signs to marked parking by the CCC Loop near the Education Building, shown on the official map. Do not park in or enter reserved group camps/cabins. Open 8 a.m.–5 p.m. year-round; finish the walk well before closing and daylight ends. No roadside parking or Bay Tree Lake access substitution."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          160,
+          175
+        ]
+      },
+      "duration_h": [
+        0.25,
+        0.75
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets indoors.",
+        "water": "Carry water and bowl; no swimming, paddling or water contact in this plan.",
+        "shade": "Carolina bay woodland, lakeshore and two footbridges.",
+        "watch_for": [
+          "Slippery roots, wet leaves and mud",
+          "Falling limbs, water crossings and changing conditions",
+          "Posted closures; stay on the named public route"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "short-walk"
+    ]
+  },
+  "away_mission": {
+    "place_id": "singletary-lake-ccc-loop",
+    "title": "The full named route",
+    "line": "Complete the named route only if footing, energy and weather permit; add no connecting trails.",
+    "snapshot": {
+      "as_of": "2026-12-10",
+      "route": {
+        "route_id": "singletary-lake-ccc-loop-route@1",
+        "distance_mi": 1,
+        "shape": "loop",
+        "difficulty": "easy",
+        "surface": "Natural surface, roots, leaves and mud possible; orange triangles."
+      },
+      "access": {
+        "name": "Singletary Lake State Park — CCC Loop Trail public access, 6707 N.C. 53 E., Kelly",
+        "parking": "Enter at 6707 N.C. 53 E., Kelly (public GPS 34.5831,-78.4496). Follow public day-use/trail signs to marked parking by the CCC Loop near the Education Building, shown on the official map. Do not park in or enter reserved group camps/cabins. Open 8 a.m.–5 p.m. year-round; finish the walk well before closing and daylight ends. No roadside parking or Bay Tree Lake access substitution."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          160,
+          175
+        ]
+      },
+      "duration_h": [
+        0.5,
+        1.25
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets indoors.",
+        "water": "Carry water and bowl; no swimming, paddling or water contact in this plan.",
+        "shade": "Carolina bay woodland, lakeshore and two footbridges.",
+        "watch_for": [
+          "Slippery roots, wet leaves and mud",
+          "Falling limbs, water crossings and changing conditions",
+          "Posted closures; stay on the named public route"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "short-walk"
+    ]
+  },
+  "wildcard": {
+    "place_id": "singletary-lake-ccc-loop",
+    "title": "Postpone the outing",
+    "line": "Postpone for thunder, heavy rain, closed access or unsafe footing. Another outdoor trail is not a storm shelter.",
+    "snapshot": {
+      "as_of": "2026-12-10",
+      "access": {
+        "name": "Singletary Lake State Park — CCC Loop Trail public access, 6707 N.C. 53 E., Kelly",
+        "parking": "Enter at 6707 N.C. 53 E., Kelly (public GPS 34.5831,-78.4496). Follow public day-use/trail signs to marked parking by the CCC Loop near the Education Building, shown on the official map. Do not park in or enter reserved group camps/cabins. Open 8 a.m.–5 p.m. year-round; finish the walk well before closing and daylight ends. No roadside parking or Bay Tree Lake access substitution."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          160,
+          175
+        ]
+      },
+      "duration_h": [
+        0.25,
+        0.5
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets indoors.",
+        "water": "Carry water and bowl; no swimming, paddling or water contact in this plan.",
+        "shade": "Carolina bay woodland, lakeshore and two footbridges.",
+        "watch_for": [
+          "Slippery roots, wet leaves and mud",
+          "Falling limbs, water crossings and changing conditions",
+          "Posted closures; stay on the named public route"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "short-walk"
+    ]
+  },
+  "mission": {
+    "text": "Give Rupert unhurried sniffing stops on the public trail; keep clear of wildlife and other users.",
+    "tone": "explore"
+  },
+  "memory_prompt": {
+    "kind": "observation",
+    "text": "Which trail scent made Rupert pause longest?"
+  },
+  "conditions": {
+    "kind": "forecast",
+    "as_of": "2026-12-10T05:52:34-05:00",
+    "checked_at": "2026-12-10T13:13:09.275Z",
+    "source": {
+      "label": "National Weather Service",
+      "url": "https://api.weather.gov/gridpoints/ILM/69,88/forecast",
+      "issued_at": "2026-12-10T10:52:34.000Z",
+      "retrieved_at": "2026-12-10T13:13:09.275Z"
+    },
+    "days": [
+      {
+        "day": "Saturday",
+        "forecast": "Sunny, with a high near 57. Northeast wind around 2 mph."
+      },
+      {
+        "day": "Sunday",
+        "forecast": "Mostly cloudy, with a high near 69."
+      }
+    ],
+    "summary": "Saturday: Sunny, with a high near 57. Northeast wind around 2 mph. Sunday: Mostly cloudy, with a high near 69. Saturday night: Partly cloudy, with a low around 34. Sunday night: Showers and thunderstorms after 7pm. Cloudy, with a low around 58. Chance of precipitation is 90%.",
+    "alerts": [],
+    "alerts_checked_at": "2026-12-10T13:13:09.275Z",
+    "pivot": {
+      "if": "Thunder, heavy rain, rising water, unstable limbs, unsafe footing or official closure",
+      "note": "Postpone the outing. Seek a substantial building or enclosed vehicle for thunder, wait at least 30 minutes after last thunder and recheck. Do not pivot to another exposed trail."
+    },
+    "trail_note": "Sunny daytime forecasts do not establish safe footing. Check roots, leaves, bridges and posted access before setting off; no water contact. Saturday sunny, high near 57; Sunday mostly cloudy, high near 69; Sunday-night showers and thunderstorms after 7 p.m. (90%)."
+  },
+  "practical": {
+    "best_window": "Saturday 11 a.m.–1 p.m., provisionally after a fresh official access and NWS check. Finish in daylight, obey gate hours and postpone for unsafe conditions. Saturday sunny, high near 57; Sunday mostly cloudy, high near 69; Sunday-night showers and thunderstorms after 7 p.m. (90%).",
+    "fees": "Free ordinary day use; reserved facilities and camping are separate and excluded.",
+    "bring": [
+      "Water and bowl",
+      "Six-foot leash and waste bags",
+      "Traction shoes",
+      "Official map offline"
+    ],
+    "closures_checked": "2026-12-10",
+    "closures_note": "Read current official home/trails/news and directly inspected park map: Hiking Trail OPEN. CCC Loop is one-mile easy hiking loop, orange triangles, trailhead near Education Building; natural surface with paved/gravel portions and two footbridges. Home lists public access GPS 34.5831,-78.4496 and 6707 N.C. 53 E., Kelly. Map locates road, parking and trail separately from reserved camps. Year-round 8 a.m.–5 p.m.; free ordinary day use; public hiking allowed. Attended leash at most six feet, yield to other users, no buildings/cabins, pick up waste. Swimming restricted to group campers, so no water contact or paddling in this plan."
+  }
+}
