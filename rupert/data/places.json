@@ -1067,6 +1067,102 @@
         "checked": "2026-12-03",
         "source": "https://www.ncparks.gov/state-parks/eno-river-state-park/trails"
       }
+    },
+    {
+      "id": "singletary-lake-ccc-loop",
+      "name": "Singletary Lake State Park — CCC Loop Trail",
+      "short_name": "Singletary CCC Loop",
+      "kind": "trail",
+      "region": "Bladen County",
+      "access": {
+        "name": "Singletary Lake State Park — CCC Loop Trail public access, 6707 N.C. 53 E., Kelly",
+        "lat": 34.5831,
+        "lng": -78.4496,
+        "coords_verified": true,
+        "coords_checked": "2026-12-10",
+        "coords_source": "NC State Parks current official home gives this public entrance GPS and address; actual official map inspected for trail parking and route."
+      },
+      "dog_policy": "Attended leash no longer than six feet; no pets indoors.",
+      "routes": [
+        {
+          "route_id": "singletary-lake-ccc-loop-route@1",
+          "distance_mi": 1,
+          "shape": "loop",
+          "difficulty": "easy",
+          "surface": "Natural surface, roots, leaves and mud possible; orange triangles."
+        }
+      ],
+      "links": [
+        {
+          "label": "Official status/access",
+          "url": "https://www.ncparks.gov/state-parks/singletary-lake-state-park"
+        },
+        {
+          "label": "Official trails",
+          "url": "https://www.ncparks.gov/state-parks/singletary-lake-state-park/trails"
+        },
+        {
+          "label": "Official map",
+          "url": "https://www.ncparks.gov/maps/singletary-lake-state-park-map/open"
+        }
+      ],
+      "tags": [
+        "woodland",
+        "short-walk"
+      ],
+      "closure": {
+        "status": "open",
+        "checked": "2026-12-10",
+        "source": "https://www.ncparks.gov/state-parks/singletary-lake-state-park"
+      }
+    },
+    {
+      "id": "umstead-sals-branch",
+      "name": "William B. Umstead State Park — Sal’s Branch Trail",
+      "short_name": "Sal’s Branch",
+      "kind": "trail",
+      "region": "Wake County",
+      "access": {
+        "name": "William B. Umstead State Park — Sal’s Branch Trail public access, 8801 Glenwood Avenue, Raleigh",
+        "lat": 35.8905,
+        "lng": -78.7502,
+        "coords_verified": true,
+        "coords_checked": "2026-12-10",
+        "coords_source": "NC State Parks current official home gives this public entrance GPS and address; actual official map inspected for trail parking and route."
+      },
+      "dog_policy": "Attended leash no longer than six feet; no pets indoors.",
+      "routes": [
+        {
+          "route_id": "umstead-sals-branch-route@1",
+          "distance_mi": 2.8,
+          "shape": "loop",
+          "difficulty": "moderate",
+          "surface": "Natural surface, roots, leaves and mud possible; orange circles."
+        }
+      ],
+      "links": [
+        {
+          "label": "Official status/access",
+          "url": "https://www.ncparks.gov/state-parks/william-b-umstead-state-park"
+        },
+        {
+          "label": "Official trails",
+          "url": "https://www.ncparks.gov/state-parks/william-b-umstead-state-park/trails"
+        },
+        {
+          "label": "Official map",
+          "url": "https://www.ncparks.gov/maps/william-b-umstead-state-park-map/open"
+        }
+      ],
+      "tags": [
+        "woodland",
+        "short-walk"
+      ],
+      "closure": {
+        "status": "open",
+        "checked": "2026-12-10",
+        "source": "https://www.ncparks.gov/state-parks/william-b-umstead-state-park"
+      }
     }
   ]
 }

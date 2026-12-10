@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_by": "rupert/_tools/rupert.mjs",
-  "revision": "a62925f974cc69fd",
+  "revision": "6c1e03af01ccef4c",
   "editions": [
     {
       "id": "2026-W40-tue",
@@ -1056,6 +1056,106 @@
       ],
       "photo_id": "atlas-plate-09fb0f3e20b6",
       "path": "data/editions/2026-W49-thu.json"
+    },
+    {
+      "id": "2026-W50-thu",
+      "slot": "thursday",
+      "status": "published",
+      "published_at": "2026-12-10T08:14:15-05:00",
+      "weekend": {
+        "start": "2026-12-12",
+        "end": "2026-12-13"
+      },
+      "title": "A short circuit at Singletary Lake",
+      "place_id": "singletary-lake-ccc-loop",
+      "experience_key": "singletary-lake-ccc-loop-walk",
+      "options": [
+        {
+          "role": "flagship",
+          "title": "A short circuit at Singletary Lake",
+          "place_id": "singletary-lake-ccc-loop",
+          "seasons": [
+            "spring",
+            "autumn",
+            "winter"
+          ],
+          "experiences": [
+            "woodland",
+            "short-walk"
+          ],
+          "crowd": {
+            "typical_level": null,
+            "low_crowd_window": null,
+            "peak_period": null,
+            "weekend_vs_weekday": null,
+            "foot_traffic": null,
+            "dog_density": null,
+            "attendance": null,
+            "perceived_crowding": null
+          }
+        }
+      ],
+      "place_ids": [
+        "singletary-lake-ccc-loop"
+      ],
+      "place_roles": [
+        {
+          "place_id": "singletary-lake-ccc-loop",
+          "role": "flagship"
+        }
+      ],
+      "photo_id": "atlas-plate-d29cb3e44367",
+      "path": "data/editions/2026-W50-thu.json"
+    },
+    {
+      "id": "2026-W50-tue",
+      "slot": "tuesday",
+      "status": "published",
+      "published_at": "2026-12-10T08:14:15-05:00",
+      "weekend": {
+        "start": "2026-12-12",
+        "end": "2026-12-13"
+      },
+      "title": "Sal’s Branch, by the orange circles",
+      "place_id": "umstead-sals-branch",
+      "experience_key": "umstead-sals-branch-walk",
+      "options": [
+        {
+          "role": "flagship",
+          "title": "Sal’s Branch, by the orange circles",
+          "place_id": "umstead-sals-branch",
+          "seasons": [
+            "spring",
+            "autumn",
+            "winter"
+          ],
+          "experiences": [
+            "woodland",
+            "short-walk"
+          ],
+          "crowd": {
+            "typical_level": null,
+            "low_crowd_window": null,
+            "peak_period": null,
+            "weekend_vs_weekday": null,
+            "foot_traffic": null,
+            "dog_density": null,
+            "attendance": null,
+            "perceived_crowding": null
+          }
+        }
+      ],
+      "place_ids": [
+        "umstead-sals-branch"
+      ],
+      "place_roles": [
+        {
+          "place_id": "umstead-sals-branch",
+          "role": "flagship"
+        }
+      ],
+      "photo_id": "atlas-plate-6122f997f41a",
+      "path": "data/editions/2026-W50-tue.json"
     }
   ]
 }

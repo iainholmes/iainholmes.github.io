@@ -819,6 +819,92 @@
       ],
       "headline_condition": "Sunday morning provisional; wet paths",
       "condition_level": "adverse"
+    },
+    {
+      "edition_id": "2026-W50-tue",
+      "replaced_at": "2026-12-10T13:13:03.157Z",
+      "conditions": {
+        "kind": "forecast",
+        "as_of": "2026-12-10T06:45:29-05:00",
+        "checked_at": "2026-12-10T13:05:56.075Z",
+        "source": {
+          "label": "National Weather Service",
+          "url": "https://api.weather.gov/gridpoints/RAH/70,62/forecast",
+          "issued_at": "2026-12-10T11:45:29.000Z",
+          "retrieved_at": "2026-12-10T13:05:56.075Z"
+        },
+        "days": [
+          {
+            "day": "Saturday",
+            "forecast": "Sunny, with a high near 53. Southwest wind around 2 mph."
+          },
+          {
+            "day": "Sunday",
+            "forecast": "Partly sunny, with a high near 61."
+          }
+        ],
+        "summary": "Saturday: Sunny, with a high near 53. Southwest wind around 2 mph. Sunday: Partly sunny, with a high near 61. Saturday night: Mostly cloudy, with a low around 33. Sunday night: Rain showers after 7pm. Cloudy, with a low around 52. Chance of precipitation is 90%.",
+        "alerts": [],
+        "alerts_checked_at": "2026-12-10T13:05:56.075Z",
+        "pivot": {
+          "if": "Thunder, heavy rain, rising water, unstable limbs, unsafe footing or official closure",
+          "note": "Postpone the outing. Seek a substantial building or enclosed vehicle for thunder, wait at least 30 minutes after last thunder and recheck. Do not pivot to another exposed trail."
+        },
+        "trail_note": "Sunny daytime forecasts do not establish safe footing. Check roots, leaves, bridges and posted access before setting off; no water contact. Saturday sunny, high near 53; Sunday partly sunny, high near 61; Sunday-night showers after 7 p.m. (90%)."
+      },
+      "forecast_sources": [
+        {
+          "kind": "forecast",
+          "label": "National Weather Service — weekend forecast and active alerts",
+          "url": "https://api.weather.gov/gridpoints/RAH/70,62/forecast",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "headline_condition": "Saturday daylight, after a fresh check",
+      "condition_level": "normal"
+    },
+    {
+      "edition_id": "2026-W50-thu",
+      "replaced_at": "2026-12-10T13:13:09.275Z",
+      "conditions": {
+        "kind": "forecast",
+        "as_of": "2026-12-10T05:52:34-05:00",
+        "checked_at": "2026-12-10T13:05:56.089Z",
+        "source": {
+          "label": "National Weather Service",
+          "url": "https://api.weather.gov/gridpoints/ILM/69,88/forecast",
+          "issued_at": "2026-12-10T10:52:34.000Z",
+          "retrieved_at": "2026-12-10T13:05:56.089Z"
+        },
+        "days": [
+          {
+            "day": "Saturday",
+            "forecast": "Sunny, with a high near 57. Northeast wind around 2 mph."
+          },
+          {
+            "day": "Sunday",
+            "forecast": "Mostly cloudy, with a high near 69."
+          }
+        ],
+        "summary": "Saturday: Sunny, with a high near 57. Northeast wind around 2 mph. Sunday: Mostly cloudy, with a high near 69. Saturday night: Partly cloudy, with a low around 34. Sunday night: Showers and thunderstorms after 7pm. Cloudy, with a low around 58. Chance of precipitation is 90%.",
+        "alerts": [],
+        "alerts_checked_at": "2026-12-10T13:05:56.089Z",
+        "pivot": {
+          "if": "Thunder, heavy rain, rising water, unstable limbs, unsafe footing or official closure",
+          "note": "Postpone the outing. Seek a substantial building or enclosed vehicle for thunder, wait at least 30 minutes after last thunder and recheck. Do not pivot to another exposed trail."
+        },
+        "trail_note": "Sunny daytime forecasts do not establish safe footing. Check roots, leaves, bridges and posted access before setting off; no water contact. Saturday sunny, high near 57; Sunday mostly cloudy, high near 69; Sunday-night showers and thunderstorms after 7 p.m. (90%)."
+      },
+      "forecast_sources": [
+        {
+          "kind": "forecast",
+          "label": "National Weather Service — weekend forecast and active alerts",
+          "url": "https://api.weather.gov/gridpoints/ILM/69,88/forecast",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "headline_condition": "Saturday daylight, after a fresh check",
+      "condition_level": "normal"
     }
   ]
 }

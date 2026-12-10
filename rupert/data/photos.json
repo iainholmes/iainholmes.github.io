@@ -564,6 +564,58 @@
         "composition_key": "ochre-woodland-frontal-stepdown-stones-roots-depth@1"
       },
       "plate_no": 21
+    },
+    {
+      "id": "atlas-plate-d29cb3e44367",
+      "file": "atlas-plate-d29cb3e44367",
+      "kind": "plate",
+      "provenance": "editorial",
+      "width": 1122,
+      "height": 1402,
+      "widths": [
+        800,
+        1122
+      ],
+      "alt": "Engraved woodland print of Rupert sitting in profile beside a quiet path, wearing his mustard collar.",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "caption": "TRA Plate No. 022",
+      "source_note": "Original native ChatGPT editorial image generated and directly visually reviewed December 10, 2026 against approved Rupert engraved-print references. No documentary location claim.",
+      "generation": {
+        "owner": "2026-W50-thu/flagship",
+        "created_at": "2026-12-10",
+        "style_version": "atlas-engraved-3",
+        "composition_key": "olive-clearing-side-seated-left-negative-depth@1"
+      },
+      "plate_no": 22
+    },
+    {
+      "id": "atlas-plate-6122f997f41a",
+      "file": "atlas-plate-6122f997f41a",
+      "kind": "plate",
+      "provenance": "editorial",
+      "width": 1122,
+      "height": 1402,
+      "widths": [
+        800,
+        1122
+      ],
+      "alt": "Engraved print of Rupert resting his chin between his forepaws, mustard collar against an oxblood field.",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "caption": "TRA Plate No. 023",
+      "source_note": "Original native ChatGPT editorial image generated and directly visually reviewed December 10, 2026 against approved Rupert engraved-print references. No documentary location claim.",
+      "generation": {
+        "owner": "2026-W50-tue/flagship",
+        "created_at": "2026-12-10",
+        "style_version": "atlas-engraved-3",
+        "composition_key": "oxblood-low-frontal-chin-forepaws-symmetry@1"
+      },
+      "plate_no": 23
     }
   ]
 }
