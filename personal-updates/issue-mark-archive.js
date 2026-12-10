@@ -3270,5 +3270,48 @@
       "recentWindow": 3
     },
     "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 071: Productivity / capacity &amp; comparison\"><title>Field Brief · 071 · Productivity / capacity &amp; comparison</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 115) scale(3.15)\"><path d=\"M8 30H92V90H8Z\" fill=\"#221a14\"/><path d=\"M20 42H80M20 56H80M20 70H80\" stroke=\"#f1e6d0\" stroke-width=\"5\"/><path d=\"M40 5H60V25H40Z\" fill=\"#8a2a36\"/></g><g transform=\"translate(412 365) scale(1.2)\"><circle cx=\"50\" cy=\"50\" r=\"44\" fill=\"#221a14\"/><circle cx=\"50\" cy=\"50\" r=\"33\" fill=\"#c5ad88\"/><path d=\"M50 23V50L75 66\" fill=\"none\" stroke=\"#8a2a36\" stroke-width=\"9\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 071 / 2026-12-08</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Productivity / capacity &amp; comparison</text></g></svg>"
+  },
+  "fb:2026-12-10": {
+    "key": "fb",
+    "date": "2026-12-10",
+    "no": "072",
+    "identity": "Field Brief",
+    "theme": "change",
+    "framing": "The Federal Reserve raises rates, the FCC signals more technology-import restrictions, November sets a global temperature record, the House advances a stopgap funding bill and North Carolina directs new money to western housing recovery. Five separate tests of policy capacity These developments do not share one governing thesis. They concern monetary restraint, communications-supply-chain controls, climate measurement, federal appropriations and disaster-housing delivery. Each is best judged by a different next result: inflation and employment data, specific Covered List additions, the persistence of global temperature anomalies, Senate action before the funding deadline, and completed homes in western North Carolina.",
+    "version": 6,
+    "subject": "risk",
+    "composition": "spread-facing-measures-backup-island-aperture-frame",
+    "signature": "issue:spread-facing-measures-backup-island-aperture-frame",
+    "phrase": "Rates / capability limits",
+    "seed": 3224151337,
+    "geometry": "<g transform=\"translate(60 175) scale(2.4)\"><path d=\"M8 22H92V78H8Z\" fill=\"none\" stroke=\"$ink\" stroke-width=\"9\"/><path d=\"M8 50H35M65 50H92\" stroke=\"$support\" stroke-width=\"8\"/><circle cx=\"50\" cy=\"50\" r=\"17\" fill=\"$accent\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M5 7H95V93H5ZM27 29V72H73V29Z\" fill=\"$ink\" fill-rule=\"evenodd\"/><path d=\"M40 15V85M60 15V85\" stroke=\"$accent\" stroke-width=\"7\"/></g><path d=\"M315 100V500\" stroke=\"$support\" stroke-width=\"5\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "risk",
+        "storyNumbers": [],
+        "score": 14
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "labor",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 71,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 072: Rates / capability limits\"><title>Field Brief · 072 · Rates / capability limits</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(60 175) scale(2.4)\"><path d=\"M8 22H92V78H8Z\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><path d=\"M8 50H35M65 50H92\" stroke=\"#c5ad88\" stroke-width=\"8\"/><circle cx=\"50\" cy=\"50\" r=\"17\" fill=\"#8a2a36\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M5 7H95V93H5ZM27 29V72H73V29Z\" fill=\"#221a14\" fill-rule=\"evenodd\"/><path d=\"M40 15V85M60 15V85\" stroke=\"#8a2a36\" stroke-width=\"7\"/></g><path d=\"M315 100V500\" stroke=\"#c5ad88\" stroke-width=\"5\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 072 / 2026-12-10</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Rates / capability limits</text></g></svg>"
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.PeriodicalsMarkArchive=archive;})(typeof window==='object'?window:{});

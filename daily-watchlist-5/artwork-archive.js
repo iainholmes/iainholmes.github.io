@@ -4200,6 +4200,68 @@
         "seed": 318700242,
         "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Municipal purchasing card, receipts and an inspection ledger\"><title>Cary reviews procurement controls following state audit</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-08-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-08-05)\"><path d=\"M79 119Q79 104 95 104H402Q419 104 419 119V295H79Z\" fill=\"#1b4a6b\"/><path d=\"M97 154H401\" stroke=\"#2c241d\" stroke-width=\"32\"/><rect x=\"117\" y=\"205\" width=\"74\" height=\"48\" fill=\"#c98a12\"/><path d=\"M107 349H270V533L243 514L216 533L189 514L162 533L135 514L107 533Z\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"11\"/><path d=\"M134 390H243M134 432H243M134 474H211\" stroke=\"#7c5a3e\" stroke-width=\"11\"/><path d=\"M455 151H704V537H455Z\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"18\"/><path d=\"M493 226H665M493 315H665M493 404H665\" stroke=\"#1d5f47\" stroke-width=\"16\"/><path d=\"M500 207L519 227L552 191M500 296L519 316L552 280\" fill=\"none\" stroke=\"#c4452c\" stroke-width=\"14\"/></g></svg>"
       }
+    },
+    "2026-12-10": {
+      "01": {
+        "version": 2,
+        "date": "2026-12-10",
+        "number": "01",
+        "category": "Economy · monetary policy",
+        "topic": "finance",
+        "title": "Federal Reserve raises rates and projects more tightening in 2027",
+        "composition": "monetary-policy-rate-path",
+        "signature": "plate:monetary-policy-rate-path",
+        "seed": 716305806,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A Federal Reserve rate step rises beside a conditional 2027 projection path\"><title>Federal Reserve raises rates and projects more tightening in 2027</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-10-01\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-10-01)\"><path d=\"M65 510V430H190V510M190 430V330H320V510M320 330V215H455V510\" fill=\"#1b4a6b\"/><path d=\"M55 545H500M55 120V545\" stroke=\"#2c241d\" stroke-width=\"19\"/><circle cx=\"455\" cy=\"215\" r=\"38\" fill=\"#c98a12\"/><path d=\"M490 215Q585 155 700 125\" fill=\"none\" stroke=\"#7a1f33\" stroke-width=\"25\" stroke-dasharray=\"30 18\"/><path d=\"M660 108L706 124L678 164\" fill=\"none\" stroke=\"#7a1f33\" stroke-width=\"15\"/><path d=\"M535 470H730V535H535Z\" fill=\"#1d5f47\"/><path d=\"M575 503H690\" stroke=\"#f4ead7\" stroke-width=\"17\"/></g></svg>"
+      },
+      "02": {
+        "version": 2,
+        "date": "2026-12-10",
+        "number": "02",
+        "category": "Technology · communications supply chains",
+        "topic": "infrastructure",
+        "title": "FCC plans further national-security restrictions on technology imports",
+        "composition": "covered-list-import-gates",
+        "signature": "plate:covered-list-import-gates",
+        "seed": 3906117292,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Technology imports pass through a Covered List gate toward conditional domestic production\"><title>FCC plans further national-security restrictions on technology imports</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-10-02\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-10-02)\"><path d=\"M55 105H220V210H55ZM55 245H220V350H55ZM55 385H220V490H55Z\" fill=\"#1b4a6b\"/><path d=\"M90 155H185M90 295H185M90 435H185\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M220 155L355 255M220 295H355M220 435L355 355\" fill=\"none\" stroke=\"#c98a12\" stroke-width=\"27\"/><path d=\"M355 75H510V555H355Z\" fill=\"#2c241d\"/><path d=\"M400 145H465M400 225H465M400 305H465M400 385H465M400 465H465\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M510 315H610\" stroke=\"#c4452c\" stroke-width=\"31\"/><path d=\"M610 145H745V495H610Z\" fill=\"#1d5f47\"/><path d=\"M645 215H710M645 295H710M645 375H710M645 455H690\" stroke=\"#f4ead7\" stroke-width=\"18\"/></g></svg>"
+      },
+      "03": {
+        "version": 2,
+        "date": "2026-12-10",
+        "number": "03",
+        "category": "Environment · climate measurement",
+        "topic": "climate",
+        "title": "November becomes the first month measured above 2°C over the preindustrial baseline",
+        "composition": "temperature-threshold-record",
+        "signature": "plate:temperature-threshold-record",
+        "seed": 1566324430,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A measured global temperature line crosses the two-degree band above an ocean record\"><title>November becomes the first month measured above 2°C over the preindustrial baseline</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-10-03\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-10-03)\"><path d=\"M65 515H735M65 105V515\" stroke=\"#2c241d\" stroke-width=\"18\"/><path d=\"M65 345H735\" stroke=\"#c98a12\" stroke-width=\"25\"/><path d=\"M65 205H735\" stroke=\"#7a1f33\" stroke-width=\"31\"/><path d=\"M95 455L185 430L275 385L365 315L455 250L545 180L635 145L710 125\" fill=\"none\" stroke=\"#c4452c\" stroke-width=\"24\"/><circle cx=\"710\" cy=\"125\" r=\"34\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"12\"/><path d=\"M95 565Q220 515 345 565T595 565T735 550\" fill=\"none\" stroke=\"#1b4a6b\" stroke-width=\"33\"/><path d=\"M565 405Q635 355 705 405V500H565Z\" fill=\"#1d5f47\"/></g></svg>"
+      },
+      "04": {
+        "version": 2,
+        "date": "2026-12-10",
+        "number": "04",
+        "category": "U.S. policy · federal funding",
+        "topic": "government",
+        "title": "House passes a stopgap funding bill while the Senate remains unsettled",
+        "composition": "federal-funding-stopgap",
+        "signature": "plate:federal-funding-stopgap",
+        "seed": 1897398267,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A House funding measure reaches a divided Senate gate before a deadline clock\"><title>House passes a stopgap funding bill while the Senate remains unsettled</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-10-04\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-10-04)\"><path d=\"M55 105H300V535H55Z\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"20\"/><path d=\"M95 175H260M95 255H260M95 335H220M95 415H260\" stroke=\"#1b4a6b\" stroke-width=\"18\"/><path d=\"M300 320H410\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M410 80H535V560H410Z\" fill=\"#7a1f33\"/><path d=\"M450 150H495M450 230H495M450 310H495M450 390H495M450 470H495\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M535 235H620M535 405H620\" stroke=\"#c4452c\" stroke-width=\"28\"/><circle cx=\"685\" cy=\"320\" r=\"88\" fill=\"#2c241d\"/><circle cx=\"685\" cy=\"320\" r=\"55\" fill=\"#f4ead7\"/><path d=\"M685 320V278M685 320L720 346\" stroke=\"#1d5f47\" stroke-width=\"16\"/></g></svg>"
+      },
+      "05": {
+        "version": 2,
+        "date": "2026-12-10",
+        "number": "05",
+        "category": "North Carolina · disaster recovery",
+        "topic": "government",
+        "title": "North Carolina directs $34 million to nonprofit housing recovery in the west",
+        "composition": "nc-housing-recovery-grants",
+        "signature": "plate:nc-housing-recovery-grants",
+        "seed": 2435861983,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"North Carolina recovery grants branch from a public ledger into western home rebuilding\"><title>North Carolina directs $34 million to nonprofit housing recovery in the west</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-10-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-10-05)\"><path d=\"M55 90H270V535H55Z\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"19\"/><path d=\"M95 160H230M95 230H230M95 300H190M95 370H230\" stroke=\"#1b4a6b\" stroke-width=\"18\"/><path d=\"M155 455H230\" stroke=\"#7a1f33\" stroke-width=\"29\"/><path d=\"M270 315H390M390 315V180M390 315V450\" fill=\"none\" stroke=\"#c98a12\" stroke-width=\"29\"/><path d=\"M445 210L535 135L625 210V335H445ZM540 430L630 355L720 430V555H540Z\" fill=\"#1d5f47\"/><path d=\"M485 335V250H535V335M580 555V470H630V555\" fill=\"#f4ead7\"/><path d=\"M405 525L475 405L535 470L595 375L750 555\" fill=\"none\" stroke=\"#7c5a3e\" stroke-width=\"24\"/></g></svg>"
+      }
     }
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.FieldBriefArtworkArchive=archive;})(typeof window==='object'?window:{});
