@@ -1456,6 +1456,291 @@
         "reviewedAt": "2026-12-04",
         "scope": "Complete PDF inspected"
       }
+    },
+    "nber-36091": {
+      "url": "https://www.nber.org/system/files/working_papers/w36091/w36091.pdf",
+      "title": "Climate Risk in Dynamic Spatial Equilibrium",
+      "version": "NBER Working Paper 36091, December 2026 PDF",
+      "publicationStatus": "preliminary working paper",
+      "sha256": "87822c4e1cec59b6a67b78dc02e7d7b96df02b53302ac1e32f290b253f7d9d69",
+      "passages": {
+        "design": {
+          "locator": "Introduction and Sections 3–5, pp. 1–44",
+          "support": "Dynamic county model, identification targets, hazard functions and calibration",
+          "facts": {
+            "design": {
+              "kind": "modeled",
+              "performed": true
+            },
+            "storm": {
+              "kind": "modeled",
+              "value": 26,
+              "unit": "percent",
+              "denominator": "capital depreciation shock",
+              "performed": true
+            }
+          }
+        },
+        "results": {
+          "locator": "Introduction, Section 6 and conclusion, pp. 3–6 and 45–69",
+          "support": "Risk premia, diversification and 2100 welfare counterfactuals",
+          "facts": {
+            "capital": {
+              "kind": "modeled",
+              "value": -7,
+              "unit": "percent",
+              "denominator": "capital stock by 2100",
+              "performed": true
+            },
+            "workers": {
+              "kind": "modeled",
+              "value": -3.5,
+              "unit": "percent",
+              "denominator": "lifetime consumption",
+              "performed": true
+            },
+            "risk": {
+              "kind": "modeled",
+              "value": -0.1,
+              "unit": "percentage point",
+              "denominator": "diversified capitalist welfare",
+              "performed": true
+            }
+          }
+        }
+      },
+      "access": {
+        "httpStatus": 200,
+        "downloadedAt": "2026-12-11",
+        "fullTextReviewed": true,
+        "reviewedAt": "2026-12-11",
+        "scope": "Complete 132-page PDF inspected"
+      }
+    },
+    "cepr-22267": {
+      "url": "https://www.crctr224.de/research/discussion-papers/archive/dp806",
+      "aliases": [
+        "https://cepr.org/publications/dp22267"
+      ],
+      "title": "Electricity Generation, Carbon Pricing, and Air Quality: Evidence from the EU ETS",
+      "version": "CRC TR 224 Discussion Paper 806 / CEPR DP22267, December 2026 PDF",
+      "publicationStatus": "preliminary discussion paper",
+      "sha256": "69cc50a182c20196d4edab681da140653aa9d7397224f587634a7197a45699d8",
+      "passages": {
+        "design": {
+          "locator": "Introduction and Sections 2–4, pp. 1–36",
+          "support": "Dispatch prediction, emissions, chemical transport, exposure and mortality framework",
+          "facts": {
+            "design": {
+              "kind": "causal",
+              "performed": true
+            },
+            "sample": {
+              "kind": "descriptive",
+              "value": 732,
+              "unit": "generating units",
+              "denominator": "13 European countries",
+              "performed": true
+            }
+          }
+        },
+        "results": {
+          "locator": "Introduction, Sections 5–7 and conclusion, pp. 2–4 and 37–69",
+          "support": "CO2, mortality, co-benefit, sorting and price-floor counterfactuals",
+          "facts": {
+            "co2": {
+              "kind": "causal",
+              "value": -5.7,
+              "unit": "percent",
+              "denominator": "CO2 emissions under observed carbon prices",
+              "performed": true
+            },
+            "mortality": {
+              "kind": "causal",
+              "value": -8.9,
+              "unit": "percent",
+              "denominator": "PM2.5-related mortality",
+              "performed": true
+            },
+            "floor": {
+              "kind": "modeled",
+              "value": -20.4,
+              "unit": "percent",
+              "denominator": "mortality with €50 permit-price floor",
+              "performed": true
+            }
+          }
+        }
+      },
+      "access": {
+        "httpStatus": 200,
+        "downloadedAt": "2026-12-11",
+        "fullTextReviewed": true,
+        "reviewedAt": "2026-12-11",
+        "scope": "Complete 86-page PDF inspected"
+      }
+    },
+    "aer-elliott": {
+      "url": "https://jonathantelliott.com/files/elliott_jmp.pdf",
+      "aliases": [
+        "https://www.aeaweb.org/articles?id=10.1257/aer.20240168"
+      ],
+      "title": "Investment, Emissions, and Reliability in Electricity Markets",
+      "version": "Author working-paper PDF corresponding to American Economic Review 116(12), December 2026",
+      "publicationStatus": "peer-reviewed article; analysis from lawful complete author version",
+      "sha256": "1598d65a66124a8ac153b78cdcdaa4d6d2ce1f3480484777ec19b8e592534822",
+      "passages": {
+        "design": {
+          "locator": "Introduction and Sections 2–4, pp. 1–35",
+          "support": "Western Australia institutions, dynamic oligopoly model, estimation and identification",
+          "facts": {
+            "model": {
+              "kind": "modeled",
+              "performed": true
+            }
+          }
+        },
+        "results": {
+          "locator": "Introduction and Section 5, pp. 3–5 and 36–48",
+          "support": "Carbon tax, capacity payment, subsidy and storage counterfactuals",
+          "facts": {
+            "blackouts": {
+              "kind": "modeled",
+              "value": -97.1,
+              "unit": "percent",
+              "denominator": "blackouts relative to no policy",
+              "performed": true
+            },
+            "emissions": {
+              "kind": "modeled",
+              "value": -38.6,
+              "unit": "percent",
+              "denominator": "emissions relative to no policy",
+              "performed": true
+            },
+            "tax": {
+              "kind": "modeled",
+              "value": 230,
+              "unit": "A$ per tonne of carbon",
+              "denominator": "central combined policy",
+              "performed": true
+            }
+          }
+        }
+      },
+      "access": {
+        "httpStatus": 200,
+        "downloadedAt": "2026-12-11",
+        "fullTextReviewed": true,
+        "reviewedAt": "2026-12-11",
+        "scope": "Complete author PDF inspected"
+      }
+    },
+    "ere-schopf": {
+      "url": "https://link.springer.com/content/pdf/10.1007/s10640-026-01136-8.pdf",
+      "aliases": [
+        "https://link.springer.com/article/10.1007/s10640-026-01136-8"
+      ],
+      "title": "On Damage Sensitivity and Stability in International Environmental Agreements",
+      "version": "Environmental and Resource Economics 89, article 85, version of record 7 December 2026",
+      "publicationStatus": "peer-reviewed open-access article",
+      "sha256": "e2debf601463ef6860ec3aeebef9a9876dbe32200dd5f57555d9f1f39253604b",
+      "passages": {
+        "model": {
+          "locator": "Sections 2–4, pp. 4–27",
+          "support": "Nash and Stackelberg coalition games, isoelastic damages and stability conditions",
+          "facts": {
+            "nash": {
+              "kind": "modeled",
+              "value": 2,
+              "unit": "countries",
+              "denominator": "maximum stable Nash coalition under stated forms",
+              "performed": true
+            }
+          }
+        },
+        "results": {
+          "locator": "Sections 3–6 and appendices, pp. 12–36",
+          "support": "High-precision simulations, corrected prior calculations and closing-the-gap bounds",
+          "facts": {
+            "gap": {
+              "kind": "modeled",
+              "performed": true
+            },
+            "correction": {
+              "kind": "modeled",
+              "performed": true
+            }
+          }
+        }
+      },
+      "access": {
+        "httpStatus": 200,
+        "downloadedAt": "2026-12-11",
+        "fullTextReviewed": true,
+        "reviewedAt": "2026-12-11",
+        "scope": "Complete 36-page published PDF inspected"
+      }
+    },
+    "nber-35994": {
+      "url": "https://www.nber.org/system/files/working_papers/w35994/w35994.pdf",
+      "title": "The Impact of Climate Change on Fisheries",
+      "version": "NBER Working Paper 35994, November 2026 PDF; featured 7 December 2026",
+      "publicationStatus": "preliminary working paper",
+      "sha256": "a3e2e6be9d159c512164c0afc60c971f73609c695c2d78d7d1d1fda0b9814684",
+      "passages": {
+        "design": {
+          "locator": "Introduction and Sections 2–4, pp. 1–24",
+          "support": "Marine Degree Days, vessel-revenue data, fixed effects and bioeconomic mechanism",
+          "facts": {
+            "observations": {
+              "kind": "descriptive",
+              "value": 2.5,
+              "unit": "million observations",
+              "denominator": "European vessel revenue, 2013–2022",
+              "performed": true
+            },
+            "design": {
+              "kind": "causal",
+              "performed": true
+            }
+          }
+        },
+        "results": {
+          "locator": "Introduction and Sections 5–7, pp. 2–5 and 25–48",
+          "support": "Heat and cold semi-elasticities, heterogeneity, robustness and 2100 projections",
+          "facts": {
+            "heat": {
+              "kind": "causal",
+              "value": -15,
+              "unit": "percent",
+              "denominator": "revenue from 15% more heat exposure",
+              "performed": true
+            },
+            "cold": {
+              "kind": "causal",
+              "value": -4.7,
+              "unit": "percent",
+              "denominator": "revenue from 15% more cold exposure",
+              "performed": true
+            },
+            "projection": {
+              "kind": "modeled",
+              "value": -560,
+              "unit": "€ million per year",
+              "denominator": "warmest 2100 scenario",
+              "performed": true
+            }
+          }
+        }
+      },
+      "access": {
+        "httpStatus": 200,
+        "downloadedAt": "2026-12-11",
+        "fullTextReviewed": true,
+        "reviewedAt": "2026-12-11",
+        "scope": "Complete working-paper PDF inspected"
+      }
     }
   },
   "readings": {
@@ -13023,7 +13308,1347 @@
           }
         }
       ]
+    },
+    "2026-12-11-climate-risk": {
+      "edition": "2026-12-11",
+      "title": "Climate Risk Is Local Before It Is Aggregate",
+      "sourceStatus": "preliminary working paper",
+      "components": [
+        {
+          "id": "entry-head",
+          "sha256": "bc029dd4f60e58a99f126d198916455a4acd77cc0f7a74452ca825407958bc9f",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36091",
+              "passage": "design",
+              "sha256": "87822c4e1cec59b6a67b78dc02e7d7b96df02b53302ac1e32f290b253f7d9d69"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural welfare results depend on calibrated damage, mobility and diversification assumptions"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "reading-deck",
+          "sha256": "ffc9387c1160af1b1245dde80c11aaab69e66d759c866f394e6196faeb036590",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36091",
+              "passage": "results",
+              "sha256": "87822c4e1cec59b6a67b78dc02e7d7b96df02b53302ac1e32f290b253f7d9d69"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural welfare results depend on calibrated damage, mobility and diversification assumptions"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "finding",
+          "sha256": "ffc9387c1160af1b1245dde80c11aaab69e66d759c866f394e6196faeb036590",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36091",
+              "passage": "results",
+              "sha256": "87822c4e1cec59b6a67b78dc02e7d7b96df02b53302ac1e32f290b253f7d9d69"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural welfare results depend on calibrated damage, mobility and diversification assumptions"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "analysis-01",
+          "sha256": "05debf55f1f728bb367007557cb3b4be379f5bb41b656efa894e6ccdfbeedf81",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36091",
+              "passage": "results",
+              "sha256": "87822c4e1cec59b6a67b78dc02e7d7b96df02b53302ac1e32f290b253f7d9d69"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural welfare results depend on calibrated damage, mobility and diversification assumptions"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "ll-argument",
+          "sha256": "e145d3b77aad2fe1844751e193ee90d7e6c8dcdaea784cadac5a016ba88ae215",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36091",
+              "passage": "results",
+              "sha256": "87822c4e1cec59b6a67b78dc02e7d7b96df02b53302ac1e32f290b253f7d9d69"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural welfare results depend on calibrated damage, mobility and diversification assumptions"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "long-view",
+          "sha256": "312f764f676efd291455c1254398c0b6f5d1187a698e61fa289dd7c4d3e1e91d",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36091",
+              "passage": "results",
+              "sha256": "87822c4e1cec59b6a67b78dc02e7d7b96df02b53302ac1e32f290b253f7d9d69"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural welfare results depend on calibrated damage, mobility and diversification assumptions"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "decision-margin",
+          "sha256": "d82ca30fc2a46bc7bd12776e3391316a8df11c9f262f4014261c1c5a4bd29b85",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36091",
+              "passage": "results",
+              "sha256": "87822c4e1cec59b6a67b78dc02e7d7b96df02b53302ac1e32f290b253f7d9d69"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural welfare results depend on calibrated damage, mobility and diversification assumptions"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "analysis-02",
+          "sha256": "8f2b4c2f7ea954dcd7dea11771fef23e5ed89f4b94d6281574d0374828e01931",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36091",
+              "passage": "design",
+              "sha256": "87822c4e1cec59b6a67b78dc02e7d7b96df02b53302ac1e32f290b253f7d9d69"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural welfare results depend on calibrated damage, mobility and diversification assumptions"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "research-note",
+          "sha256": "e029d05152a5e7f0c99b927eed51f8de2cd1044a2529b6c3fbe75318e01c5229",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36091",
+              "passage": "results",
+              "sha256": "87822c4e1cec59b6a67b78dc02e7d7b96df02b53302ac1e32f290b253f7d9d69"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural welfare results depend on calibrated damage, mobility and diversification assumptions"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "analysis-03",
+          "sha256": "9a327def4876426eb1e132f01dbd5a0d5852e9c0649116e79b9417761578efcf",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36091",
+              "passage": "results",
+              "sha256": "87822c4e1cec59b6a67b78dc02e7d7b96df02b53302ac1e32f290b253f7d9d69"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural welfare results depend on calibrated damage, mobility and diversification assumptions"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "heron-h-2026-12-11-risk-objects",
+          "sha256": "0892eebb28861b653a9876f506bcafbe89690077e0f2561ed2c0c2f8f1992429",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36091",
+              "passage": "results",
+              "sha256": "87822c4e1cec59b6a67b78dc02e7d7b96df02b53302ac1e32f290b253f7d9d69"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural welfare results depend on calibrated damage, mobility and diversification assumptions"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        }
+      ]
+    },
+    "2026-12-11-eu-ets-air": {
+      "edition": "2026-12-11",
+      "title": "Carbon Pricing Cut Both Carbon and Downwind Mortality",
+      "sourceStatus": "preliminary discussion paper",
+      "components": [
+        {
+          "id": "entry-head",
+          "sha256": "977ce9bd7d11a9a635fdee004ead49d86a035da67eec05fd1ba6a87570778d5b",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "cepr-22267",
+              "passage": "design",
+              "sha256": "69cc50a182c20196d4edab681da140653aa9d7397224f587634a7197a45699d8"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Short-run dispatch counterfactual holds demand and the plant fleet fixed"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "reading-deck",
+          "sha256": "12cca3a70924afe918cd939fb0299ad57ad57fd0e481577a907de0d46e455cd8",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "cepr-22267",
+              "passage": "results",
+              "sha256": "69cc50a182c20196d4edab681da140653aa9d7397224f587634a7197a45699d8"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Short-run dispatch counterfactual holds demand and the plant fleet fixed"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "finding",
+          "sha256": "12cca3a70924afe918cd939fb0299ad57ad57fd0e481577a907de0d46e455cd8",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "cepr-22267",
+              "passage": "results",
+              "sha256": "69cc50a182c20196d4edab681da140653aa9d7397224f587634a7197a45699d8"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Short-run dispatch counterfactual holds demand and the plant fleet fixed"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "analysis-01",
+          "sha256": "f1b8a171994406f1f8703db4ead609486cd3a11787de71605c4b4d02b24c1bbd",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "cepr-22267",
+              "passage": "results",
+              "sha256": "69cc50a182c20196d4edab681da140653aa9d7397224f587634a7197a45699d8"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Short-run dispatch counterfactual holds demand and the plant fleet fixed"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "ll-argument",
+          "sha256": "7880ef6ded80cfa4245dc129e2d38777b01980f1bc0b54101b76d3ecce8fbf66",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "cepr-22267",
+              "passage": "results",
+              "sha256": "69cc50a182c20196d4edab681da140653aa9d7397224f587634a7197a45699d8"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Short-run dispatch counterfactual holds demand and the plant fleet fixed"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "analysis-02",
+          "sha256": "93bfcee8471085db43787068fd669b0136bbb60fd82a98eade35b2a0a3f8a0ca",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "cepr-22267",
+              "passage": "design",
+              "sha256": "69cc50a182c20196d4edab681da140653aa9d7397224f587634a7197a45699d8"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Short-run dispatch counterfactual holds demand and the plant fleet fixed"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "incidence-ledger",
+          "sha256": "63d01651a087db34e50a00a4119acf2a19f569b45cdbfe0180b44121aa6a7f8e",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "cepr-22267",
+              "passage": "results",
+              "sha256": "69cc50a182c20196d4edab681da140653aa9d7397224f587634a7197a45699d8"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Short-run dispatch counterfactual holds demand and the plant fleet fixed"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "decision-margin",
+          "sha256": "81ce4fe4e0aaf8843925ca58a0e54488e823ae3f0774e60901a35c0132063976",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "cepr-22267",
+              "passage": "results",
+              "sha256": "69cc50a182c20196d4edab681da140653aa9d7397224f587634a7197a45699d8"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Short-run dispatch counterfactual holds demand and the plant fleet fixed"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "analysis-03",
+          "sha256": "f9fa2e1df3856012d1d0ac8038d0ab63930a1a569cd65870b3bf2dbe112b5414",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "cepr-22267",
+              "passage": "results",
+              "sha256": "69cc50a182c20196d4edab681da140653aa9d7397224f587634a7197a45699d8"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Short-run dispatch counterfactual holds demand and the plant fleet fixed"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "research-note",
+          "sha256": "58b8468c80d2eaf34308d2e4585b71d3a2862177545066df040e3e16555d3515",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "cepr-22267",
+              "passage": "results",
+              "sha256": "69cc50a182c20196d4edab681da140653aa9d7397224f587634a7197a45699d8"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Short-run dispatch counterfactual holds demand and the plant fleet fixed"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        }
+      ]
+    },
+    "2026-12-11-reliability": {
+      "edition": "2026-12-11",
+      "title": "Clean Power Needs a Reliability Instrument Too",
+      "sourceStatus": "peer-reviewed article; analysis from lawful complete author version",
+      "components": [
+        {
+          "id": "entry-head",
+          "sha256": "e0437b3770db794d3efb4a789f0545fd893fc7ee9efda7ac3ac0097e46932592",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "aer-elliott",
+              "passage": "design",
+              "sha256": "1598d65a66124a8ac153b78cdcdaa4d6d2ce1f3480484777ec19b8e592534822"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural counterfactuals are specific to Western Australia"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "reading-deck",
+          "sha256": "394f4715a174eb26e8c9309ab6be205582e56e73e1c1bc8ea35d9b8ce3f9cb25",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "aer-elliott",
+              "passage": "results",
+              "sha256": "1598d65a66124a8ac153b78cdcdaa4d6d2ce1f3480484777ec19b8e592534822"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural counterfactuals are specific to Western Australia"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "finding",
+          "sha256": "394f4715a174eb26e8c9309ab6be205582e56e73e1c1bc8ea35d9b8ce3f9cb25",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "aer-elliott",
+              "passage": "results",
+              "sha256": "1598d65a66124a8ac153b78cdcdaa4d6d2ce1f3480484777ec19b8e592534822"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural counterfactuals are specific to Western Australia"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "analysis-01",
+          "sha256": "c29b907535445bd667a56ae6298feb47eaa5f7abdc65609696734ce954104c09",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "aer-elliott",
+              "passage": "results",
+              "sha256": "1598d65a66124a8ac153b78cdcdaa4d6d2ce1f3480484777ec19b8e592534822"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural counterfactuals are specific to Western Australia"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "ll-argument",
+          "sha256": "5e59c86104b7da79f5f27876afe47301ef4b753e6d55132986a6a69955abe17f",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "aer-elliott",
+              "passage": "results",
+              "sha256": "1598d65a66124a8ac153b78cdcdaa4d6d2ce1f3480484777ec19b8e592534822"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural counterfactuals are specific to Western Australia"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "decision-margin",
+          "sha256": "feae0023a3e31372b11889878efc481d1ba8056e8d6e8884320caf1e10e59d20",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "aer-elliott",
+              "passage": "results",
+              "sha256": "1598d65a66124a8ac153b78cdcdaa4d6d2ce1f3480484777ec19b8e592534822"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural counterfactuals are specific to Western Australia"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "analysis-02",
+          "sha256": "59de5229032bcd036eaf4c122cabd404b02175781b75560fc3f1edb431286e61",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "aer-elliott",
+              "passage": "design",
+              "sha256": "1598d65a66124a8ac153b78cdcdaa4d6d2ce1f3480484777ec19b8e592534822"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural counterfactuals are specific to Western Australia"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "estimation-desk",
+          "sha256": "ce7ce6584b6f6ff265f2836a47de28397cef4458be8921c768beae0f19cd09c9",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-reconstruction",
+          "evidence": [
+            {
+              "document": "aer-elliott",
+              "passage": "results",
+              "sha256": "1598d65a66124a8ac153b78cdcdaa4d6d2ce1f3480484777ec19b8e592534822"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural counterfactuals are specific to Western Australia"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          },
+          "mathematics": {
+            "derivation": "Editorially reconstructed the paper’s welfare accounting to place climate damages and blackout losses in one objective.",
+            "omissions": [
+              "Suppresses the full dynamic equilibrium and institutional detail displayed elsewhere in the paper."
+            ],
+            "notation": [
+              {
+                "symbol": "W",
+                "meaning": "economic welfare objective",
+                "sourceSymbol": null,
+                "sourceMeaning": null
+              }
+            ],
+            "sourceTokens": null
+          }
+        },
+        {
+          "id": "research-note",
+          "sha256": "3afca56cccda4e5cb38849cdd2c7993a213cd59f9740fdb019f22234a5525960",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "aer-elliott",
+              "passage": "results",
+              "sha256": "1598d65a66124a8ac153b78cdcdaa4d6d2ce1f3480484777ec19b8e592534822"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural counterfactuals are specific to Western Australia"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "analysis-03",
+          "sha256": "13deeb1a78e8c0b14080cd5becad54a9c12af3379230e6cd3464d4e3ffb657f6",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "aer-elliott",
+              "passage": "results",
+              "sha256": "1598d65a66124a8ac153b78cdcdaa4d6d2ce1f3480484777ec19b8e592534822"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Structural counterfactuals are specific to Western Australia"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        }
+      ]
+    },
+    "2026-12-11-coalitions": {
+      "edition": "2026-12-11",
+      "title": "Severe Damages Do Not Solve the Coalition Problem",
+      "sourceStatus": "peer-reviewed open-access article",
+      "components": [
+        {
+          "id": "entry-head",
+          "sha256": "1a07abac7405e6926577ba6ebf1ed14dadd65fa42e532e75fec162a96037d06b",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "ere-schopf",
+              "passage": "model",
+              "sha256": "e2debf601463ef6860ec3aeebef9a9876dbe32200dd5f57555d9f1f39253604b"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Symmetric-country theory and functional-form limits retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "reading-deck",
+          "sha256": "d2666179aaef8d264ec955774d412fcd40578520dea285052c30e61e271bc3d4",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "ere-schopf",
+              "passage": "results",
+              "sha256": "e2debf601463ef6860ec3aeebef9a9876dbe32200dd5f57555d9f1f39253604b"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Symmetric-country theory and functional-form limits retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "finding",
+          "sha256": "d2666179aaef8d264ec955774d412fcd40578520dea285052c30e61e271bc3d4",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "ere-schopf",
+              "passage": "results",
+              "sha256": "e2debf601463ef6860ec3aeebef9a9876dbe32200dd5f57555d9f1f39253604b"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Symmetric-country theory and functional-form limits retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "analysis-01",
+          "sha256": "49f92b20f7c9e3bdd31361665d22fbb2145d037a1bae8a7c17041e4d614b1223",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "ere-schopf",
+              "passage": "results",
+              "sha256": "e2debf601463ef6860ec3aeebef9a9876dbe32200dd5f57555d9f1f39253604b"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Symmetric-country theory and functional-form limits retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "ll-argument",
+          "sha256": "6f255ae70fb5c0c6bc9969b538df3b640b43a1f6f21d85be2c82226658311e9b",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "ere-schopf",
+              "passage": "results",
+              "sha256": "e2debf601463ef6860ec3aeebef9a9876dbe32200dd5f57555d9f1f39253604b"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Symmetric-country theory and functional-form limits retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "analysis-02",
+          "sha256": "e2b4c359a7fb246580cd5f53749002ab4d7f7260ac2422d76063c84cc991a39e",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "ere-schopf",
+              "passage": "model",
+              "sha256": "e2debf601463ef6860ec3aeebef9a9876dbe32200dd5f57555d9f1f39253604b"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Symmetric-country theory and functional-form limits retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "estimation-desk",
+          "sha256": "b5b3452db303df4c84c31d1ddd7262a1862841c537016c3c6342b097a6053872",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-reconstruction",
+          "evidence": [
+            {
+              "document": "ere-schopf",
+              "passage": "results",
+              "sha256": "e2debf601463ef6860ec3aeebef9a9876dbe32200dd5f57555d9f1f39253604b"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Symmetric-country theory and functional-form limits retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          },
+          "mathematics": {
+            "derivation": "Adapted the published closing-the-gap definition while preserving the numerator, denominator and equilibrium labels.",
+            "omissions": [
+              "Suppresses the full dynamic equilibrium and institutional detail displayed elsewhere in the paper."
+            ],
+            "notation": [
+              {
+                "symbol": "CGI_Q",
+                "meaning": "emissions closing-the-gap index",
+                "sourceSymbol": null,
+                "sourceMeaning": null
+              }
+            ],
+            "sourceTokens": null
+          }
+        },
+        {
+          "id": "assumption-test",
+          "sha256": "5aa4569fc7b90c633a5bba92af3f8cda7d8be4eb8636709da8f15219a401f046",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "ere-schopf",
+              "passage": "results",
+              "sha256": "e2debf601463ef6860ec3aeebef9a9876dbe32200dd5f57555d9f1f39253604b"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Symmetric-country theory and functional-form limits retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "research-note",
+          "sha256": "22bd930c6f1127627679ac6bf3f6f6b561e123a89e3c15d61f2686e98b4d05d0",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "ere-schopf",
+              "passage": "results",
+              "sha256": "e2debf601463ef6860ec3aeebef9a9876dbe32200dd5f57555d9f1f39253604b"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Symmetric-country theory and functional-form limits retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "analysis-03",
+          "sha256": "5ddcf102dfe345d5ad3de8cf9323ca8e0ab6bf6e337e550484a434285d2af222",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "ere-schopf",
+              "passage": "results",
+              "sha256": "e2debf601463ef6860ec3aeebef9a9876dbe32200dd5f57555d9f1f39253604b"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Symmetric-country theory and functional-form limits retained"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        }
+      ]
+    },
+    "2026-12-11-fisheries": {
+      "edition": "2026-12-11",
+      "title": "Ocean Heat Moves Fishing Revenue Across Species and Space",
+      "sourceStatus": "preliminary working paper",
+      "components": [
+        {
+          "id": "entry-head",
+          "sha256": "8df2e9490bb7a7a85fb83a31dd140fe7aaa5e95e6b4e4af8a09600c4ab1a5e97",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-35994",
+              "passage": "design",
+              "sha256": "a3e2e6be9d159c512164c0afc60c971f73609c695c2d78d7d1d1fda0b9814684"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Historical causal estimates and long-run climate projections are distinct"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "reading-deck",
+          "sha256": "d1b4c7eafe613ff0a4f67f0dd2e5241a9bc24bdb5df21ba2d8c83bd3790e5833",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-35994",
+              "passage": "results",
+              "sha256": "a3e2e6be9d159c512164c0afc60c971f73609c695c2d78d7d1d1fda0b9814684"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Historical causal estimates and long-run climate projections are distinct"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "finding",
+          "sha256": "d1b4c7eafe613ff0a4f67f0dd2e5241a9bc24bdb5df21ba2d8c83bd3790e5833",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-35994",
+              "passage": "results",
+              "sha256": "a3e2e6be9d159c512164c0afc60c971f73609c695c2d78d7d1d1fda0b9814684"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Historical causal estimates and long-run climate projections are distinct"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "mechanism-map",
+          "sha256": "171a9cf9c2b6ca4be84cf27a16c8daed4bf2b795c8b7f61659abc054e39e9d01",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-35994",
+              "passage": "results",
+              "sha256": "a3e2e6be9d159c512164c0afc60c971f73609c695c2d78d7d1d1fda0b9814684"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Historical causal estimates and long-run climate projections are distinct"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "analysis-01",
+          "sha256": "24004e7bd14ac8aeb18f71c9232a398a6ecb756e46e2ef14ae37d48d912f3c1d",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-35994",
+              "passage": "results",
+              "sha256": "a3e2e6be9d159c512164c0afc60c971f73609c695c2d78d7d1d1fda0b9814684"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Historical causal estimates and long-run climate projections are distinct"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "ll-argument",
+          "sha256": "6201f8c48f72a534647364b6f22fe5d51fe233b2880d6b94b6e415edadc27919",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-35994",
+              "passage": "results",
+              "sha256": "a3e2e6be9d159c512164c0afc60c971f73609c695c2d78d7d1d1fda0b9814684"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Historical causal estimates and long-run climate projections are distinct"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "analysis-02",
+          "sha256": "5358620069bc3c265e26ab720583d1cac6bec7509fc3689a845ceb8a0f614fb0",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-35994",
+              "passage": "design",
+              "sha256": "a3e2e6be9d159c512164c0afc60c971f73609c695c2d78d7d1d1fda0b9814684"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Historical causal estimates and long-run climate projections are distinct"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "incidence-ledger",
+          "sha256": "c642aa28f547dafad3f64ffd56c775ccf08a6fffce2d28b8c0ff6fa624cbc7b9",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-35994",
+              "passage": "results",
+              "sha256": "a3e2e6be9d159c512164c0afc60c971f73609c695c2d78d7d1d1fda0b9814684"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Historical causal estimates and long-run climate projections are distinct"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "analysis-03",
+          "sha256": "e0ba32bf3c5363d391a0ac90a820e3f66377aa098724cb24a7be7f8f15652127",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-35994",
+              "passage": "results",
+              "sha256": "a3e2e6be9d159c512164c0afc60c971f73609c695c2d78d7d1d1fda0b9814684"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Historical causal estimates and long-run climate projections are distinct"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        },
+        {
+          "id": "research-note",
+          "sha256": "ff37cfd7ba9bac7c07ff25ae361a2a10075a1e291375e6f92b6517e5180b66ad",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-35994",
+              "passage": "results",
+              "sha256": "a3e2e6be9d159c512164c0afc60c971f73609c695c2d78d7d1d1fda0b9814684"
+            }
+          ],
+          "mapping": "The complete cited version was checked against this component; source-reported estimates or propositions, modeled counterfactuals and editorial interpretation are labeled separately.",
+          "claims": [],
+          "qualifications": [
+            "Historical causal estimates and long-run climate projections are distinct"
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-11",
+            "method": "source-and-analysis",
+            "reasoning": "Read the complete full text across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked every public numerical statement and preserved the source-status boundary."
+          }
+        }
+      ]
     }
   },
-  "reviewed": "2026-12-04"
+  "reviewed": "2026-12-11"
 }

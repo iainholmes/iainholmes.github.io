@@ -334,26 +334,86 @@
         {
           "concept": "contract incompleteness",
           "reading": "2026-12-04-power-contracts",
-        "reason": "The paper supplies a distinct reusable mechanism: a hedge can span price but not quantity and thereby alter market power.",
-        "decision": "add",
-        "sourceUrl": "https://www.nber.org/system/files/working_papers/w36073/w36073.pdf"
+          "reason": "The paper supplies a distinct reusable mechanism: a hedge can span price but not quantity and thereby alter market power.",
+          "decision": "add",
+          "sourceUrl": "https://www.nber.org/system/files/working_papers/w36073/w36073.pdf"
         },
         {
           "concept": "dynamic incidence",
           "reading": "2026-12-04-household-energy",
-        "reason": "Existing incidence already accommodates behavioral adjustment and unequal burdens; the reading substantively revisits it.",
-        "decision": "covered",
-        "sourceUrl": "https://ceepr.mit.edu/wp-content/uploads/2025/04/MIT-CEEPR-WP-2025-08.pdf"
+          "reason": "Existing incidence already accommodates behavioral adjustment and unequal burdens; the reading substantively revisits it.",
+          "decision": "covered",
+          "sourceUrl": "https://ceepr.mit.edu/wp-content/uploads/2025/04/MIT-CEEPR-WP-2025-08.pdf"
         },
         {
           "concept": "ecosystem-service capitalization",
           "reading": "2026-12-04-urban-trees",
-        "reason": "Existing hedonic prices and private returns versus social value cover bundled capitalization and omitted benefits.",
-        "decision": "covered",
-        "sourceUrl": "https://www.nber.org/system/files/working_papers/w32063/w32063.pdf"
+          "reason": "Existing hedonic prices and private returns versus social value cover bundled capitalization and omitted benefits.",
+          "decision": "covered",
+          "sourceUrl": "https://www.nber.org/system/files/working_papers/w32063/w32063.pdf"
         }
       ],
       "note": "Reviewed all five readings and the synthesis. Added contract incompleteness as a distinct reusable concept; existing entries cover dynamic incidence, identification, hedonic capitalization, counterfactual substitution and private versus social value."
+    },
+    "2026-12-11": {
+      "reviewedOn": "2026-12-11",
+      "readings": [
+        "2026-12-11-climate-risk",
+        "2026-12-11-eu-ets-air",
+        "2026-12-11-reliability",
+        "2026-12-11-coalitions",
+        "2026-12-11-fisheries"
+      ],
+      "synthesis": "2026-12-11-connections",
+      "revisited": [
+        "identification",
+        "incidence",
+        "leakage-spillovers",
+        "spatial-equilibrium-migration",
+        "counterfactual-reasoning",
+        "interacting-distortions"
+      ],
+      "added": [
+        "damage-sorting"
+      ],
+      "candidates": [
+        {
+          "concept": "risk-sharing-through-asset-prices",
+          "reading": "2026-12-11-climate-risk",
+          "decision": "covered",
+          "reason": "Spatial-equilibrium and incidence entries already organize mobility, capital flows and unequal burden; the asset-price hedge is a source-specific application.",
+          "sourceUrl": "https://www.nber.org/system/files/working_papers/w36091/w36091.pdf"
+        },
+        {
+          "concept": "damage-sorting",
+          "reading": "2026-12-11-eu-ets-air",
+          "decision": "add",
+          "reason": "The EU ETS paper separately identifies scale, fuel-mix, pollution-intensity, damage and joint sorting. This supports a reusable welfare distinction not fully captured by incidence or generic leakage: a policy can lower aggregate emissions while reallocating activity toward sources whose remaining emissions cause greater marginal harm.",
+          "sourceUrl": "https://www.crctr224.de/research/discussion-papers/archive/dp806"
+        },
+        {
+          "concept": "instrument-by-margin design",
+          "reading": "2026-12-11-reliability",
+          "decision": "covered",
+          "reason": "Interacting distortions already captures why pricing one wedge depends on other distorted margins.",
+          "sourceUrl": "https://jonathantelliott.com/files/elliott_jmp.pdf"
+        },
+        {
+          "concept": "coalition effectiveness gap",
+          "reading": "2026-12-11-coalitions",
+          "decision": "covered",
+          "reason": "Leakage and counterfactual reasoning already distinguish participation from the allocation it induces.",
+          "sourceUrl": "https://link.springer.com/content/pdf/10.1007/s10640-026-01136-8.pdf"
+        },
+        {
+          "concept": "biologically normalized exposure",
+          "reading": "2026-12-11-fisheries",
+          "decision": "covered",
+          "reason": "Identification already requires defining treatment using the economically relevant comparison; Marine Degree Days is an application.",
+          "sourceUrl": "https://www.nber.org/system/files/working_papers/w35994/w35994.pdf"
+        }
+      ],
+      "note": "Reviewed all five readings and the synthesis. Added damage sorting as a distinct reusable concept: policy-induced reallocation can change marginal harm even when total emissions fall. The issue also revisits identification, incidence, leakage, spatial equilibrium, counterfactual reasoning and interacting distortions."
     }
   }
 }
