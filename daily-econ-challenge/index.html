@@ -3717,6 +3717,144 @@ confetti or gamified copy. Verify desktop and ~390px mobile before one coherent 
           "refs": "Campbell & Kenny (1999), A Primer on Regression Artifacts; Shadish, Cook & Campbell (2002), Experimental and Quasi-Experimental Designs."
         }
       ]
+    },
+    {
+      "no": 20,
+      "date": "2026-12-11",
+      "minutes": 30,
+      "questions": [
+        {
+          "id": "q1",
+          "field": "Econometrics",
+          "kind": "multi",
+          "stem": "<p>A panel contains many regions observed over time. Productivity is driven by unobserved national shocks whose effects differ across regions, and a region's investment is correlated with those shocks. The researcher considers a common-correlated-effects (CCE) approach. Which statements are defensible?</p>",
+          "options": [
+            "Time fixed effects necessarily remove the confounding from every common shock even when regional loadings differ.",
+            "Under suitable large-panel conditions, cross-sectional averages of outcomes and regressors can proxy the space spanned by latent common factors.",
+            "Clustering standard errors by region alone makes a slope estimator consistent despite an omitted interactive factor correlated with investment.",
+            "A mean-group CCE estimator can allow the investment slope as well as the factor loadings to differ across regions."
+          ],
+          "correct": [1, 3],
+          "concepts": ["Common correlated effects", "Interactive factor structure", "Cross-sectional dependence"],
+          "assistance": "<p>Write the unobserved component as a time-varying factor multiplied by a region-specific loading. A full set of time indicators represents one coefficient for each date, not a distinct response to that date's shock for every region.</p><p>Then ask what information cross-sectional averages contain when many units load on the same latent factors, and keep estimator consistency separate from correcting an estimated variance.</p>",
+          "explanation": "<p><b>(B) and (D) are correct.</b> With heterogeneous factor loadings, additive time effects need not absorb an interactive common component. CCE augments each unit equation with cross-sectional averages that can span the latent factor space under rank and large-panel conditions, reducing omitted-factor bias. The mean-group version estimates unit-specific slopes before averaging and therefore permits heterogeneous slopes and loadings. Region clustering changes inference for a given estimator; it does not remove an omitted factor correlated with investment, so (C) is false. For the same reason, (A) overstates what time fixed effects accomplish.</p>",
+          "refs": "Pesaran (2006), Econometrica; Chudik & Pesaran (2015), Journal of Econometrics."
+        },
+        {
+          "id": "q2",
+          "field": "Microeconomics",
+          "kind": "multi",
+          "stem": "<p>A digital platform connects readers and advertisers. More readers raise advertisers' willingness to pay, while excessive advertising lowers reader participation. Which statements are consistent with two-sided-platform pricing?</p>",
+          "options": [
+            "Charging readers a zero price can be profit maximizing when their participation creates sufficiently valuable demand on the advertiser side.",
+            "Because advertisers pay the platform, reader demand can be analyzed without considering advertiser participation or advertising intensity.",
+            "The allocation can depend on the price structure across the two sides, not only on the sum of the two prices.",
+            "A conventional one-sided market definition or price-increase test can be misleading if it ignores cross-group feedback and a zero-price side."
+          ],
+          "correct": [0, 2, 3],
+          "concepts": ["Two-sided platforms", "Cross-group network effects", "Price structure"],
+          "assistance": "<p>Trace how one additional participant on each side changes the value or cost experienced on the other side. The platform internalizes some of these cross-group effects when choosing both prices.</p><p>Distinguish the total amount collected from how that amount is divided between sides. With feedback, moving one price can change participation, quality, and willingness to pay on the other side.</p>",
+          "explanation": "<p><b>(A), (C), and (D) are correct.</b> A platform may subsidize readers—even to a zero or negative monetary price—because reader scale raises advertiser demand. Since advertising can also reduce reader utility, the platform jointly chooses participation and intensity on both sides. The division of charges matters because each side's participation creates cross-group effects, so equal total prices can induce different allocations. Ignoring those feedback loops makes (B) false and can also distort conventional market-definition or price-increase exercises, especially when one observed price is zero.</p>",
+          "refs": "Rochet & Tirole (2003), Journal of the European Economic Association; Armstrong (2006), RAND Journal of Economics."
+        },
+        {
+          "id": "q3",
+          "field": "Macroeconomics",
+          "kind": "single",
+          "stem": "<p>A small economy maintains a credible fixed exchange rate and allows capital to move freely. Its central bank tries to hold its policy interest rate persistently below the anchor country's rate without imposing capital controls. What is the most likely implication of the open-economy policy trilemma?</p>",
+          "options": [
+            "The central bank can preserve the peg indefinitely without intervention because credibility eliminates interest parity.",
+            "Capital outflow and depreciation pressure force reserve sales or an interest-rate reversal; a durable peg with mobile capital sacrifices independent monetary policy.",
+            "The lower interest rate automatically appreciates the currency and expands foreign reserves.",
+            "Fiscal policy becomes impossible, which is the third vertex of the trilemma."
+          ],
+          "correct": [1],
+          "concepts": ["Open-economy trilemma", "Fixed exchange rates", "Monetary-policy autonomy"],
+          "assistance": "<p>Compare returns on otherwise similar domestic and foreign assets when the exchange rate is credibly fixed. A persistent interest differential creates a portfolio incentive rather than disappearing because the peg is announced.</p><p>Follow the balance-sheet action needed for the central bank to meet excess demand for foreign currency at the fixed rate, and identify which of the three policy objectives must give way.</p>",
+          "explanation": "<p><b>(B) is correct.</b> With a credible peg and high capital mobility, expected depreciation is near zero, so a persistent domestic interest rate below the anchor rate induces capital outflow. Defending the fixed price of foreign currency requires the central bank to sell reserves and contract domestic liquidity or to raise its interest rate back toward the anchor. Finite reserves make the combination unsustainable. Credibility does not repeal interest parity, lower rates do not mechanically appreciate the currency, and the trilemma concerns exchange-rate stability, capital mobility, and monetary autonomy—not the existence of fiscal policy—so (A), (C), and (D) fail.</p>",
+          "refs": "Obstfeld, Shambaugh & Taylor (2005), Review of Economics and Statistics; Krugman, Obstfeld & Melitz (2022), International Economics."
+        },
+        {
+          "id": "q4",
+          "field": "Environmental economics",
+          "kind": "multi",
+          "stem": "<p>A cap-and-trade program adds a price floor through an auction reserve price and a ceiling through a reserve that releases extra allowances when the market price reaches a trigger. Which statements about this price collar are defensible?</p>",
+          "options": [
+            "A binding floor can sustain a minimum marginal emissions incentive when allowance demand is unexpectedly weak.",
+            "Releasing extra allowances at the ceiling contains compliance cost but permits emissions above the original hard cap.",
+            "The collar fixes both the allowance price and aggregate emissions with certainty in every state of the world.",
+            "A collar can be attractive when abatement-cost uncertainty is important and marginal damages are relatively smooth over the relevant emissions range."
+          ],
+          "correct": [0, 1, 3],
+          "concepts": ["Allowance price collars", "Cost containment", "Emissions uncertainty"],
+          "assistance": "<p>Treat the floor and ceiling as state-contingent changes to allowance supply. At the floor, ask what happens to allowances that would otherwise sell more cheaply; at the ceiling, ask where the additional usable allowances come from.</p><p>A hybrid instrument trades some quantity certainty for price bounds. Relate that trade-off to the relative slopes of marginal abatement cost and marginal damage.</p>",
+          "explanation": "<p><b>(A), (B), and (D) are correct.</b> An auction reserve price withholds allowances rather than selling below the floor, preserving a minimum marginal incentive when demand is weak. A cost-containment reserve that issues extra allowances at the ceiling limits high compliance prices, but those allowances relax the original quantity limit. The collar therefore bounds prices only when its reserves and rules are adequate; it does not simultaneously fix price and emissions in every state, so (C) is false. The hybrid is especially useful when uncertain abatement costs make price spikes costly and marginal damages change gradually enough that modest emissions variation is tolerable.</p>",
+          "refs": "Roberts & Spence (1976), Journal of Public Economics; Pizer (2002), Journal of Public Economics."
+        },
+        {
+          "id": "q5",
+          "field": "Causal inference",
+          "kind": "single",
+          "stem": "<p>A benefit has long been assigned at an income cutoff. A new counseling service is introduced only for cutoff-eligible applicants in 2027. The outcome discontinuity at the same cutoff is 1 percentage point in 2026 and 5 points in 2027. Under a difference-in-discontinuities design, when can the 4-point change be interpreted as the local effect of counseling?</p>",
+          "options": [
+            "Always, because subtracting two discontinuities removes every source of bias.",
+            "When potential outcomes remain smooth at the cutoff within each period and no other cutoff-linked policy, sorting change, or compositional shift changes discontinuously between 2026 and 2027.",
+            "Only when income has no measurement error anywhere in the sample.",
+            "Only when counseling has the same effect for every income level."
+          ],
+          "correct": [1],
+          "concepts": ["Difference-in-discontinuities", "Cutoff-specific confounding", "Local policy effects"],
+          "assistance": "<p>The first difference compares observations just on either side of the cutoff in a given year. The second difference removes a pre-existing jump only if the non-counseling determinants of that jump would have evolved smoothly across years.</p><p>Focus on local identification near the cutoff. Global effect homogeneity is unnecessary, but changes in manipulation, eligibility composition, or other threshold rules can mimic the new policy.</p>",
+          "explanation": "<p><b>(B) is correct.</b> The design subtracts the pre-policy cutoff jump from the post-policy jump, so the 4-point contrast identifies a local counseling effect only if the counterfactual discontinuity would otherwise have remained stable. Smooth potential outcomes within each period, no coincident cutoff-linked intervention, and stable sorting and composition support that claim. Differencing does not automatically remove time-varying threshold confounding, making (A) false. Measurement error need not be zero everywhere if the local assignment and continuity assumptions remain credible, and the estimand is local rather than requiring a constant effect at every income, ruling out (C) and (D).</p>",
+          "refs": "Grembi, Nannicini & Troiano (2016), American Economic Journal: Applied Economics; Cattaneo, Idrobo & Titiunik (2020), A Practical Introduction to Regression Discontinuity Designs."
+        },
+        {
+          "id": "q6",
+          "field": "Statistics & inference",
+          "kind": "multi",
+          "stem": "<p>Hospitals report risk-adjusted complication rates based on samples of very different sizes. An empirical-Bayes model partially pools each hospital's estimate toward a common distribution. Which statements are defensible?</p>",
+          "options": [
+            "All else equal, a hospital with a less precise direct estimate is typically shrunk more strongly toward the model's common mean.",
+            "Ranking hospitals by the largest raw estimated rates tends to select positive sampling noise, so partial pooling can reduce winner's-curse distortion.",
+            "Shrinkage guarantees an unbiased estimate of every individual hospital's true rate, regardless of whether the hierarchical model is misspecified.",
+            "If hyperparameters are estimated from the same hospitals, interval estimates should account for that uncertainty rather than treating the estimated prior as known."
+          ],
+          "correct": [0, 1, 3],
+          "concepts": ["Empirical Bayes shrinkage", "Partial pooling", "Reliability adjustment"],
+          "assistance": "<p>In a normal-normal sketch, the posterior or empirical-Bayes estimate is a precision-weighted average of the direct estimate and the group mean. Consider how the weight changes as a hospital's sampling variance rises.</p><p>Separate average risk reduction under a hierarchical model from a guarantee about every unit. Also ask whether learning the group distribution introduces an additional layer of uncertainty.</p>",
+          "explanation": "<p><b>(A), (B), and (D) are correct.</b> Partial pooling gives noisier hospital estimates less weight and draws them farther toward the common mean, while large, precise samples retain more of their direct signal. Extreme raw rankings disproportionately contain favorable or unfavorable noise, so shrinkage can reduce that selection distortion and improve average squared-error performance under the model. It cannot guarantee unit-by-unit unbiasedness, especially under misspecified exchangeability or prior structure, making (C) false. Because empirical Bayes estimates the hyperparameters, uncertainty statements that condition on them as fixed can be too narrow unless the estimation uncertainty is negligible or otherwise incorporated.</p>",
+          "refs": "Efron & Morris (1973), Journal of the American Statistical Association; Morris (1983), Journal of the American Statistical Association."
+        },
+        {
+          "id": "q7",
+          "field": "Resource economics",
+          "kind": "single",
+          "stem": "<p>A forest stand has no salvage value after fire. Fire arrives with a constant independent hazard, and an owner chooses when to harvest and immediately replant if the stand survives. Which statement best describes the hazard's role in the rotation decision?</p>",
+          "options": [
+            "Fire risk is irrelevant because the stand's biological growth curve is unchanged.",
+            "The survival probability discounts future harvest in addition to ordinary time discounting, making delay less attractive; the exact optimal rotation still depends on growth, prices, replanting cost, and the renewal structure.",
+            "Any positive fire hazard implies immediate harvest regardless of timber growth.",
+            "The hazard affects only the variance of returns and cannot change expected land value."
+          ],
+          "correct": [1],
+          "concepts": ["Stochastic forest rotation", "Catastrophic hazard", "Effective discounting"],
+          "assistance": "<p>With a constant Poisson hazard λ, survival to age <i>T</i> contributes a factor exp(−λ<i>T</i>) to the probability of receiving the planned harvest payoff. Combine that factor with ordinary discounting.</p><p>Do not stop at a single-cycle payoff: fire or harvest restarts the land-use problem. The hazard changes the value of waiting, but the optimum still balances that cost against biological and price growth.</p>",
+          "explanation": "<p><b>(B) is correct.</b> A planned harvest at age <i>T</i> is received only if the stand survives, so its expected discounted value contains exp[−(<i>r</i> + λ)<i>T</i>] under the stated constant independent hazard. Fire also changes the timing of renewal and replanting in the land-expectation-value equation. Thus risk generally makes long waits less attractive, but it does not mechanically imply immediate harvest; growth, timber value, establishment costs, and renewal terms determine the optimum. Because the probability of losing the stand changes expected cash flow and land value, (A), (C), and (D) are false.</p>",
+          "refs": "Reed (1984), Journal of Environmental Economics and Management; Amacher, Ollikainen & Koskela (2009), Economics of Forest Resources."
+        },
+        {
+          "id": "q8",
+          "field": "Empirical research design",
+          "kind": "tf",
+          "stem": "<p>A cohort measures a cheap error-prone exposure for everyone, then obtains a gold-standard exposure measure in a phase-two subsample selected with known probabilities that vary by outcome and the cheap measure. True or false: if every relevant stratum has positive phase-two probability, analyses that correctly use the known sampling probabilities can recover population relationships even though the validation subsample is not a simple random sample.</p>",
+          "options": ["True", "False"],
+          "correct": [0],
+          "concepts": ["Two-phase sampling", "Outcome-dependent validation", "Inverse-probability weighting"],
+          "assistance": "<p>Selection into phase two is informative if analyzed naively, but it was generated by a known design. Think of each validated observation as representing the inverse of its selection probability within the phase-one strata.</p><p>Positivity matters because no weighting or likelihood correction can reconstruct a stratum that had zero chance of validation. Correct measurement and sampling models remain part of the identification claim.</p>",
+          "explanation": "<p><b>True.</b> Outcome-dependent or exposure-dependent phase-two sampling can be efficient because it concentrates expensive validation where it is informative. It does not make the validation data representative without adjustment. When the design probabilities are known, positive, and correctly incorporated through inverse-probability weighting, a design-based likelihood, or an equivalent calibrated method, the analysis can target population relationships. The result still relies on positivity, correct linkage and measurement, and appropriate use of the sampling design; treating the validated subsample as an ordinary random sample would generally be biased.</p>",
+          "refs": "Breslow & Chatterjee (1999), Applied Statistics; Lumley (2010), Complex Surveys."
+        }
+      ]
     }
   ]
 }
