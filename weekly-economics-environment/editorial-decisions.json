@@ -1,6 +1,6 @@
 {
   "version": 9,
-  "reviewed": "2026-12-04",
+  "reviewed": "2026-12-11",
   "policy": "Aim for at least two substantive, nonredundant features; document exceptions; diversity is a tie-breaker after evidence and reader value.",
   "readings": {
     "electrification": {
@@ -8789,6 +8789,670 @@
         "reason": "First publication of this reading.",
         "selectionReview": "Two nonredundant source-specific features selected after source-and-analysis review."
       }
+    },
+    "2026-12-11-climate-risk": {
+      "title": "Climate Risk Is Local Before It Is Aggregate",
+      "subjects": [
+        "Climate risk",
+        "Spatial equilibrium"
+      ],
+      "composition": "map-led",
+      "argument": "Mobility, capital prices and portfolio diversification transform physical exposure into unequal welfare risk",
+      "additionalFeatureJustification": "The two selected features perform distinct functions: one defines the mechanism or policy margin and the other organizes the evidence, horizon or formal object.",
+      "features": [
+        {
+          "type": "long-view",
+          "title": "Four steps from hazard to welfare",
+          "status": "Structural sequence · complete NBER working paper",
+          "stages": [
+            [
+              "Hazard",
+              "Warming changes county storm and heat probabilities.",
+              "Physical exposure"
+            ],
+            [
+              "Damage",
+              "Events alter depreciation, productivity and amenities.",
+              "Calibrated impulse responses"
+            ],
+            [
+              "Adjustment",
+              "Workers migrate and capital is reallocated at different speeds.",
+              "Spatial equilibrium"
+            ],
+            [
+              "Welfare",
+              "Asset prices and portfolio diversification redistribute risk.",
+              "Conditional model result"
+            ]
+          ],
+          "note": "The sequence separates a physical shock from the equilibrium incidence that produces the paper’s welfare results.",
+          "provenance": [
+            "https://www.nber.org/system/files/working_papers/w36091/w36091.pdf"
+          ],
+          "rationale": "Four steps from hazard to welfare",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific economic or identification margin rather than repeating the headline.",
+            "evidentiarySupport": "Structural sequence · complete NBER working paper",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "The sequence separates a physical shock from the equilibrium incidence that produces the paper’s welfare results.",
+            "presentationSuitability": "long-view",
+            "informationBurden": "A bounded feature using only reviewed quantities and explicit qualifications."
+          }
+        },
+        {
+          "type": "decision-margin",
+          "title": "Which climate object is being valued?",
+          "status": "Editorial comparison grounded in the model counterfactuals",
+          "question": "Does the estimate price expected warming damage or uncertainty around that path?",
+          "options": [
+            [
+              "Deterministic trend",
+              "Compare the warming path with a no-warming baseline, including expected local damages and reallocation."
+            ],
+            [
+              "Climate risk",
+              "Hold the mean path and value local event volatility or uncertainty about aggregate warming."
+            ]
+          ],
+          "rule": "State the random object, who can diversify it and which adjustment margins are available.",
+          "note": "The paper finds the mean trend dominates risk costs in its calibrated U.S. model; that ranking is not a universal physical law.",
+          "provenance": [
+            "https://www.nber.org/system/files/working_papers/w36091/w36091.pdf"
+          ],
+          "rationale": "Which climate object is being valued?",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific economic or identification margin rather than repeating the headline.",
+            "evidentiarySupport": "Editorial comparison grounded in the model counterfactuals",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "The paper finds the mean trend dominates risk costs in its calibrated U.S. model; that ranking is not a universal physical law.",
+            "presentationSuitability": "decision-margin",
+            "informationBurden": "A bounded feature using only reviewed quantities and explicit qualifications."
+          }
+        }
+      ],
+      "rejected": [
+        [
+          "long-view",
+          "A time-sequence panel would add burden without improving the source-specific comparison."
+        ]
+      ],
+      "rankedSelection": [
+        {
+          "rank": 1,
+          "feature": "long-view",
+          "reason": "Four steps from hazard to welfare"
+        },
+        {
+          "rank": 2,
+          "feature": "decision-margin",
+          "reason": "Which climate object is being valued?"
+        }
+      ],
+      "layout": {
+        "id": "climate-risk",
+        "palette": "estuary",
+        "colorBasis": "Mobility, capital prices and portfolio diversification transform physical exposure into unequal welfare risk",
+        "rationale": "A source-specific native-flow arrangement keeps evidence, interpretation and limits distinct.",
+        "docking": {
+          "note": [
+            "notebook"
+          ],
+          "heron": [
+            "opening",
+            "notebook"
+          ]
+        },
+        "variants": {}
+      },
+      "figureAssessment": "Graphical opportunity assessed; reported quantities are labeled by evidentiary status.",
+      "modelAssessment": "Causal, descriptive, theoretical and structural counterfactual claims are kept distinct.",
+      "minimumTargetReview": {
+        "substantiveFeatures": 2,
+        "heronExcluded": true,
+        "exception": false
+      },
+      "reviewed": "2026-12-11",
+      "evidenceReview": {
+        "basis": "The exact cited full-text version was inspected across question, design, estimates or propositions, robustness or qualifications, limitations and interpretation.",
+        "access": "Lawful complete working paper or published version; provenance recorded in source-evidence.json."
+      },
+      "changeRecord": {
+        "previous": [],
+        "reviewed": "2026-12-11",
+        "reason": "First publication of this reading.",
+        "selectionReview": "Two nonredundant source-specific features selected after source-and-analysis review."
+      }
+    },
+    "2026-12-11-eu-ets-air": {
+      "title": "Carbon Pricing Cut Both Carbon and Downwind Mortality",
+      "subjects": [
+        "Carbon pricing",
+        "Air pollution"
+      ],
+      "composition": "evidence-led",
+      "argument": "Fuel switching changes both the quantity and the geography of pollution, so co-benefits depend on who is downwind",
+      "additionalFeatureJustification": "The two selected features perform distinct functions: one defines the mechanism or policy margin and the other organizes the evidence, horizon or formal object.",
+      "features": [
+        {
+          "type": "incidence-ledger",
+          "title": "Four margins from carbon price to mortality",
+          "status": "Integrated empirical and atmospheric-model framework",
+          "rows": [
+            [
+              "Scale",
+              "Carbon pricing reduces CO₂ per unit of fossil generation."
+            ],
+            [
+              "Fuel mix",
+              "Coal-to-gas substitution lowers co-pollution per tonne of CO₂."
+            ],
+            [
+              "Intensity sorting",
+              "Output shifts toward more efficient generators."
+            ],
+            [
+              "Damage sorting",
+              "Generation can move toward locations where co-pollution causes greater harm."
+            ]
+          ],
+          "note": "Adverse damage and joint sorting offset about one-third of the maximum mortality reduction available if all margins aligned.",
+          "provenance": [
+            "https://www.crctr224.de/research/discussion-papers/archive/dp806"
+          ],
+          "rationale": "Four margins from carbon price to mortality",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific economic or identification margin rather than repeating the headline.",
+            "evidentiarySupport": "Integrated empirical and atmospheric-model framework",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "Adverse damage and joint sorting offset about one-third of the maximum mortality reduction available if all margins aligned.",
+            "presentationSuitability": "incidence-ledger",
+            "informationBurden": "A bounded feature using only reviewed quantities and explicit qualifications."
+          }
+        },
+        {
+          "type": "decision-margin",
+          "title": "Uniform carbon price or source-specific damage price?",
+          "status": "Counterfactual policy comparison in the complete discussion paper",
+          "question": "Which instrument targets the spatial heterogeneity of air-pollution damages?",
+          "options": [
+            [
+              "EU ETS carbon price",
+              "Reduces carbon and co-pollution through scale, fuel mix and efficiency, but does not vary with downwind harm."
+            ],
+            [
+              "Pigouvian air-pollution tax",
+              "Varies by pollutant, source location and month to target marginal mortality damages."
+            ]
+          ],
+          "rule": "Compare net co-benefits after abatement cost and preserve the fixed-demand, fixed-fleet boundary.",
+          "note": "Observed carbon prices reach about 60% of the mortality reduction feasible under the paper’s differentiated air-pollution tax counterfactual.",
+          "provenance": [
+            "https://www.crctr224.de/research/discussion-papers/archive/dp806"
+          ],
+          "rationale": "Uniform carbon price or source-specific damage price?",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific economic or identification margin rather than repeating the headline.",
+            "evidentiarySupport": "Counterfactual policy comparison in the complete discussion paper",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "Observed carbon prices reach about 60% of the mortality reduction feasible under the paper’s differentiated air-pollution tax counterfactual.",
+            "presentationSuitability": "decision-margin",
+            "informationBurden": "A bounded feature using only reviewed quantities and explicit qualifications."
+          }
+        }
+      ],
+      "rejected": [
+        [
+          "long-view",
+          "A time-sequence panel would add burden without improving the source-specific comparison."
+        ]
+      ],
+      "rankedSelection": [
+        {
+          "rank": 1,
+          "feature": "incidence-ledger",
+          "reason": "Four margins from carbon price to mortality"
+        },
+        {
+          "rank": 2,
+          "feature": "decision-margin",
+          "reason": "Uniform carbon price or source-specific damage price?"
+        }
+      ],
+      "layout": {
+        "id": "eu-ets-air",
+        "palette": "copper",
+        "colorBasis": "Fuel switching changes both the quantity and the geography of pollution, so co-benefits depend on who is downwind",
+        "rationale": "A source-specific native-flow arrangement keeps evidence, interpretation and limits distinct.",
+        "docking": {
+          "note": [
+            "notebook"
+          ],
+          "heron": [
+            "opening",
+            "notebook"
+          ]
+        },
+        "variants": {}
+      },
+      "figureAssessment": "Graphical opportunity assessed; reported quantities are labeled by evidentiary status.",
+      "modelAssessment": "Causal, descriptive, theoretical and structural counterfactual claims are kept distinct.",
+      "minimumTargetReview": {
+        "substantiveFeatures": 2,
+        "heronExcluded": true,
+        "exception": false
+      },
+      "reviewed": "2026-12-11",
+      "evidenceReview": {
+        "basis": "The exact cited full-text version was inspected across question, design, estimates or propositions, robustness or qualifications, limitations and interpretation.",
+        "access": "Lawful complete working paper or published version; provenance recorded in source-evidence.json."
+      },
+      "changeRecord": {
+        "previous": [],
+        "reviewed": "2026-12-11",
+        "reason": "First publication of this reading.",
+        "selectionReview": "Two nonredundant source-specific features selected after source-and-analysis review."
+      }
+    },
+    "2026-12-11-reliability": {
+      "title": "Clean Power Needs a Reliability Instrument Too",
+      "subjects": [
+        "Electricity markets",
+        "Market design"
+      ],
+      "composition": "decision-led",
+      "argument": "Carbon prices target dispatch while capacity payments target investment, so one instrument cannot generally secure both margins",
+      "additionalFeatureJustification": "The two selected features perform distinct functions: one defines the mechanism or policy margin and the other organizes the evidence, horizon or formal object.",
+      "features": [
+        {
+          "type": "decision-margin",
+          "title": "Which margin is the instrument trying to move?",
+          "status": "Policy comparison from estimated structural counterfactuals",
+          "question": "Can a single instrument lower emissions without increasing scarcity?",
+          "options": [
+            [
+              "Carbon tax alone",
+              "Discourages dirty output and investment but can hasten reliable-capacity retirement."
+            ],
+            [
+              "Carbon tax plus capacity payment",
+              "Prices emissions while separately supporting the fixed cost of dependable capacity."
+            ]
+          ],
+          "rule": "Match the instrument to the production and investment margins, then count consumer rationing and fiscal transfers.",
+          "note": "The numerical optimum is specific to the Western Australian model and sample.",
+          "provenance": [
+            "https://jonathantelliott.com/files/elliott_jmp.pdf"
+          ],
+          "rationale": "Which margin is the instrument trying to move?",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific economic or identification margin rather than repeating the headline.",
+            "evidentiarySupport": "Policy comparison from estimated structural counterfactuals",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "The numerical optimum is specific to the Western Australian model and sample.",
+            "presentationSuitability": "decision-margin",
+            "informationBurden": "A bounded feature using only reviewed quantities and explicit qualifications."
+          }
+        },
+        {
+          "type": "estimation-desk",
+          "title": "Keep the two welfare losses in the same objective",
+          "status": "Reconstructed editorial welfare accounting · not a source equation",
+          "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>W</mi><mo>=</mo><mi>CS</mi><mo>+</mo><mi>PS</mi><mo>−</mo><mi>D</mi><mo>(</mo><mi>E</mi><mo>)</mo><mo>−</mo><mi>VOLL</mi><mo>×</mo><mi>B</mi></mrow></math>",
+          "terms": [
+            [
+              "D(E)",
+              "Climate damage from emissions E"
+            ],
+            [
+              "VOLL × B",
+              "Value of lost load times involuntary blackout quantity"
+            ]
+          ],
+          "interpretation": "A carbon policy changes dispatch emissions while reliability policy changes available capacity and blackout risk; both enter welfare alongside consumer and producer surplus.",
+          "assumption": "This compact reconstruction is explanatory. The paper’s full structural model contains dynamic investment, price caps, government revenue and technology-specific costs.",
+          "mathLayout": {
+            "compact": [
+              6,
+              12
+            ]
+          },
+          "note": "",
+          "readerGuide": {
+            "title": "Reliability is a welfare term, not a side constraint",
+            "text": "The policy comparison counts both environmental damage and involuntary rationing. Keeping the two losses in one objective shows why a carbon tax alone and a capacity payment alone can move welfare in opposing directions."
+          },
+          "provenance": [
+            "https://jonathantelliott.com/files/elliott_jmp.pdf"
+          ],
+          "rationale": "Keep the two welfare losses in the same objective",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific economic or identification margin rather than repeating the headline.",
+            "evidentiarySupport": "Editorial reconstruction of the paper’s policy objective",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "A carbon policy changes dispatch emissions while reliability policy changes available capacity and blackout risk; both enter welfare alongside consumer and producer surplus.",
+            "presentationSuitability": "estimation-desk",
+            "informationBurden": "A bounded feature using only reviewed quantities and explicit qualifications."
+          }
+        }
+      ],
+      "rejected": [
+        [
+          "long-view",
+          "A time-sequence panel would add burden without improving the source-specific comparison."
+        ]
+      ],
+      "rankedSelection": [
+        {
+          "rank": 1,
+          "feature": "decision-margin",
+          "reason": "Which margin is the instrument trying to move?"
+        },
+        {
+          "rank": 2,
+          "feature": "estimation-desk",
+          "reason": "Keep the two welfare losses in the same objective"
+        }
+      ],
+      "layout": {
+        "id": "reliability",
+        "palette": "pollen",
+        "colorBasis": "Carbon prices target dispatch while capacity payments target investment, so one instrument cannot generally secure both margins",
+        "rationale": "A source-specific native-flow arrangement keeps evidence, interpretation and limits distinct.",
+        "docking": {
+          "note": [
+            "notebook"
+          ],
+          "heron": [
+            "opening",
+            "notebook"
+          ]
+        },
+        "variants": {}
+      },
+      "figureAssessment": "Graphical opportunity assessed; reported quantities are labeled by evidentiary status.",
+      "modelAssessment": "Causal, descriptive, theoretical and structural counterfactual claims are kept distinct.",
+      "minimumTargetReview": {
+        "substantiveFeatures": 2,
+        "heronExcluded": true,
+        "exception": false
+      },
+      "reviewed": "2026-12-11",
+      "evidenceReview": {
+        "basis": "The exact cited full-text version was inspected across question, design, estimates or propositions, robustness or qualifications, limitations and interpretation.",
+        "access": "Lawful complete working paper or published version; provenance recorded in source-evidence.json."
+      },
+      "changeRecord": {
+        "previous": [],
+        "reviewed": "2026-12-11",
+        "reason": "First publication of this reading.",
+        "selectionReview": "Two nonredundant source-specific features selected after source-and-analysis review."
+      }
+    },
+    "2026-12-11-coalitions": {
+      "title": "Severe Damages Do Not Solve the Coalition Problem",
+      "subjects": [
+        "Climate cooperation",
+        "Coalition theory"
+      ],
+      "composition": "model-led",
+      "argument": "More convex damages can change coalition size without making a self-enforcing agreement effective",
+      "additionalFeatureJustification": "The two selected features perform distinct functions: one defines the mechanism or policy margin and the other organizes the evidence, horizon or formal object.",
+      "features": [
+        {
+          "type": "estimation-desk",
+          "title": "Measure how much of the cooperative gap closes",
+          "status": "Reported closing-the-gap definition · notation adapted from the published article",
+          "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>CGI</mi><mi>Q</mi></msub><mo>=</mo><mfrac><mrow><mi>N</mi><msub><mi>q</mi><mi>nc</mi></msub><mo>−</mo><mi>Q</mi><mo>(</mo><mi>n</mi><mo>)</mo></mrow><mrow><mi>N</mi><msub><mi>q</mi><mi>nc</mi></msub><mo>−</mo><mi>N</mi><msub><mi>q</mi><mi>c</mi></msub></mrow></mfrac></mrow></math>",
+          "terms": [
+            [
+              "Q(n)",
+              "Global emissions with coalition size n"
+            ],
+            [
+              "qnc, qc",
+              "Per-country noncooperative and cooperative emissions"
+            ]
+          ],
+          "interpretation": "The index is zero at the noncooperative allocation and one at the cooperative allocation, so membership can be compared with environmental effectiveness.",
+          "assumption": "The index inherits the symmetric-country model and its equilibrium emissions; it is not an empirical treaty score.",
+          "mathLayout": {
+            "compact": [
+              2
+            ]
+          },
+          "readerGuide": {
+            "title": "Membership and effectiveness need separate denominators",
+            "text": "A coalition can be large while closing little of the emissions gap. The index compares the modeled coalition outcome with both noncooperative and fully cooperative benchmarks."
+          },
+          "provenance": [
+            "https://link.springer.com/content/pdf/10.1007/s10640-026-01136-8.pdf"
+          ],
+          "rationale": "Measure how much of the cooperative gap closes",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific economic or identification margin rather than repeating the headline.",
+            "evidentiarySupport": "Reported closing-the-gap definition · notation adapted from the published article",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "The index is zero at the noncooperative allocation and one at the cooperative allocation, so membership can be compared with environmental effectiveness.",
+            "presentationSuitability": "estimation-desk",
+            "informationBurden": "A bounded feature using only reviewed quantities and explicit qualifications."
+          }
+        },
+        {
+          "type": "assumption-test",
+          "title": "Does coalition size measure effectiveness?",
+          "status": "Editorial diagnostic grounded in closing-the-gap results",
+          "premise": "A larger stable coalition moves emissions and welfare toward the cooperative allocation.",
+          "threat": "In the Stackelberg game, the threshold coalition can implement the noncooperative allocation even when membership is large.",
+          "check": "Report both membership and the fraction of the cooperative emissions and welfare gaps actually closed.",
+          "consequence": "Treating membership as success overstates environmental effectiveness and can hide strategic leakage.",
+          "provenance": [
+            "https://link.springer.com/content/pdf/10.1007/s10640-026-01136-8.pdf"
+          ],
+          "rationale": "Does coalition size measure effectiveness?",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific economic or identification margin rather than repeating the headline.",
+            "evidentiarySupport": "Editorial diagnostic grounded in closing-the-gap results",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "Treating membership as success overstates environmental effectiveness and can hide strategic leakage.",
+            "presentationSuitability": "assumption-test",
+            "informationBurden": "A bounded feature using only reviewed quantities and explicit qualifications."
+          }
+        }
+      ],
+      "rejected": [
+        [
+          "long-view",
+          "A time-sequence panel would add burden without improving the source-specific comparison."
+        ]
+      ],
+      "rankedSelection": [
+        {
+          "rank": 1,
+          "feature": "estimation-desk",
+          "reason": "Measure how much of the cooperative gap closes"
+        },
+        {
+          "rank": 2,
+          "feature": "assumption-test",
+          "reason": "Does coalition size measure effectiveness?"
+        }
+      ],
+      "layout": {
+        "id": "coalitions",
+        "palette": "lichen",
+        "colorBasis": "More convex damages can change coalition size without making a self-enforcing agreement effective",
+        "rationale": "A source-specific native-flow arrangement keeps evidence, interpretation and limits distinct.",
+        "docking": {
+          "note": [
+            "notebook"
+          ],
+          "heron": [
+            "opening",
+            "notebook"
+          ]
+        },
+        "variants": {}
+      },
+      "figureAssessment": "Graphical opportunity assessed; reported quantities are labeled by evidentiary status.",
+      "modelAssessment": "Causal, descriptive, theoretical and structural counterfactual claims are kept distinct.",
+      "minimumTargetReview": {
+        "substantiveFeatures": 2,
+        "heronExcluded": true,
+        "exception": false
+      },
+      "reviewed": "2026-12-11",
+      "evidenceReview": {
+        "basis": "The exact cited full-text version was inspected across question, design, estimates or propositions, robustness or qualifications, limitations and interpretation.",
+        "access": "Lawful complete working paper or published version; provenance recorded in source-evidence.json."
+      },
+      "changeRecord": {
+        "previous": [],
+        "reviewed": "2026-12-11",
+        "reason": "First publication of this reading.",
+        "selectionReview": "Two nonredundant source-specific features selected after source-and-analysis review."
+      }
+    },
+    "2026-12-11-fisheries": {
+      "title": "Ocean Heat Moves Fishing Revenue Across Species and Space",
+      "subjects": [
+        "Fisheries",
+        "Climate adaptation"
+      ],
+      "composition": "mechanism-led",
+      "argument": "Species-specific thermal exposure changes revenue through biology, mobility and management, with losses concentrated in warmer lower-income places",
+      "additionalFeatureJustification": "The two selected features perform distinct functions: one defines the mechanism or policy margin and the other organizes the evidence, horizon or formal object.",
+      "features": [
+        {
+          "type": "mechanism-map",
+          "title": "From ocean temperature to realized revenue",
+          "status": "Causal design and bioeconomic mechanism · complete working paper",
+          "nodes": [
+            "Temperature crosses a species tolerance range",
+            "Carrying capacity and biomass respond",
+            "Catch opportunities shift across cells and species",
+            "Vessel revenue reflects biological and behavioral adjustment"
+          ],
+          "edges": [
+            [
+              0,
+              1,
+              "Marine Degree Days"
+            ],
+            [
+              1,
+              2,
+              "population dynamics"
+            ],
+            [
+              2,
+              3,
+              "effort and management"
+            ]
+          ],
+          "note": "The realized-data estimate embeds historical behavior and regulation; the 2100 projection cannot hold all of those margins fixed with certainty.",
+          "provenance": [
+            "https://www.nber.org/system/files/working_papers/w35994/w35994.pdf"
+          ],
+          "rationale": "From ocean temperature to realized revenue",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific economic or identification margin rather than repeating the headline.",
+            "evidentiarySupport": "Causal design and bioeconomic mechanism · complete working paper",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "The realized-data estimate embeds historical behavior and regulation; the 2100 projection cannot hold all of those margins fixed with certainty.",
+            "presentationSuitability": "mechanism-map",
+            "informationBurden": "A bounded feature using only reviewed quantities and explicit qualifications."
+          }
+        },
+        {
+          "type": "incidence-ledger",
+          "title": "Where marine climate damages concentrate",
+          "status": "Causal estimates, heterogeneity and conditional 2100 projections",
+          "rows": [
+            [
+              "Thermal direction",
+              "Exposure above preferred ranges is about three times as damaging as comparable cold exposure."
+            ],
+            [
+              "Biological mobility",
+              "Species able to move vertically can adjust differently to surface warming."
+            ],
+            [
+              "Geography",
+              "Already warm, lower-income areas bear larger projected losses while some colder regions gain."
+            ],
+            [
+              "Time horizon",
+              "Historical estimates embed observed adaptation; century projections cannot hold institutions and behavior fixed with certainty."
+            ]
+          ],
+          "note": "The ledger separates estimated historical response from distributional projections under climate scenarios.",
+          "provenance": [
+            "https://www.nber.org/system/files/working_papers/w35994/w35994.pdf"
+          ],
+          "rationale": "Where marine climate damages concentrate",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific economic or identification margin rather than repeating the headline.",
+            "evidentiarySupport": "Causal estimates, heterogeneity and conditional 2100 projections",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "The ledger separates estimated historical response from distributional projections under climate scenarios.",
+            "presentationSuitability": "incidence-ledger",
+            "informationBurden": "A bounded feature using only reviewed quantities and explicit qualifications."
+          }
+        }
+      ],
+      "rejected": [
+        [
+          "long-view",
+          "A time-sequence panel would add burden without improving the source-specific comparison."
+        ]
+      ],
+      "rankedSelection": [
+        {
+          "rank": 1,
+          "feature": "mechanism-map",
+          "reason": "From ocean temperature to realized revenue"
+        },
+        {
+          "rank": 2,
+          "feature": "incidence-ledger",
+          "reason": "Where marine climate damages concentrate"
+        }
+      ],
+      "layout": {
+        "id": "fisheries",
+        "palette": "tidal",
+        "colorBasis": "Species-specific thermal exposure changes revenue through biology, mobility and management, with losses concentrated in warmer lower-income places",
+        "rationale": "A source-specific native-flow arrangement keeps evidence, interpretation and limits distinct.",
+        "docking": {
+          "note": [
+            "notebook"
+          ],
+          "heron": [
+            "opening",
+            "notebook"
+          ]
+        },
+        "variants": {}
+      },
+      "figureAssessment": "Graphical opportunity assessed; reported quantities are labeled by evidentiary status.",
+      "modelAssessment": "Causal, descriptive, theoretical and structural counterfactual claims are kept distinct.",
+      "minimumTargetReview": {
+        "substantiveFeatures": 2,
+        "heronExcluded": true,
+        "exception": false
+      },
+      "reviewed": "2026-12-11",
+      "evidenceReview": {
+        "basis": "The exact cited full-text version was inspected across question, design, estimates or propositions, robustness or qualifications, limitations and interpretation.",
+        "access": "Lawful complete working paper or published version; provenance recorded in source-evidence.json."
+      },
+      "changeRecord": {
+        "previous": [],
+        "reviewed": "2026-12-11",
+        "reason": "First publication of this reading.",
+        "selectionReview": "Two nonredundant source-specific features selected after source-and-analysis review."
+      }
     }
   },
   "coverageTarget": "Aim for broadly balanced presence of all eight families after research-based selection. Retained source figures and selective Heron appearances are counted explicitly; evidence and analytical value take precedence over exact quotas.",
@@ -8926,6 +9590,49 @@
           "decision": "Omit a note to avoid repeating the descriptive-versus-causal distinction.",
           "addedValue": "No additional intervention warranted.",
           "evidenceUrl": "https://www.nber.org/system/files/working_papers/w36062/w36062.pdf"
+        }
+      }
+    },
+    "2026-12-11": {
+      "reviewer": "Loblolly & Logit editorial review",
+      "reviewedOn": "2026-12-11",
+      "completed": true,
+      "readings": {
+        "2026-12-11-climate-risk": {
+          "method": "Mean climate damages and climate risk are distinct welfare objects.",
+          "existingCoverage": "The reading separates the two objects but benefits from a compact companion definition.",
+          "decision": "Select a definition note distinguishing local volatility from warming-path uncertainty.",
+          "addedValue": "Prevents readers from treating all climate uncertainty as one estimand.",
+          "evidenceUrl": "https://www.nber.org/system/files/working_papers/w36091/w36091.pdf",
+          "noteId": "h-2026-12-11-risk-objects"
+        },
+        "2026-12-11-eu-ets-air": {
+          "method": "Short-run dispatch effects do not include long-run fleet adjustment.",
+          "existingCoverage": "The co-benefit chain and limitation already explain the fixed-fleet short-run counterfactual.",
+          "decision": "Omit a second intervention because it would repeat the counterfactual boundary beside the reported estimates.",
+          "addedValue": "No extra note: the feature already links dispatch prediction to the plant-fleet constraint.",
+          "evidenceUrl": "https://www.crctr224.de/research/discussion-papers/archive/dp806"
+        },
+        "2026-12-11-reliability": {
+          "method": "Production and investment margins require different instruments.",
+          "existingCoverage": "The Decision Margin directly contrasts production and investment responses under the two instruments.",
+          "decision": "Omit a Heron note because the selected decision panel already makes the two-margin comparison at the point of use.",
+          "addedValue": "No extra note: the main analytical feature supplies the exact clarification.",
+          "evidenceUrl": "https://jonathantelliott.com/files/elliott_jmp.pdf"
+        },
+        "2026-12-11-coalitions": {
+          "method": "Coalition membership and effectiveness are distinct model outcomes.",
+          "existingCoverage": "The assumption test separates coalition membership from closing the cooperative emissions and welfare gaps.",
+          "decision": "Omit a companion note because the reading already gives this theorem-specific diagnostic and its symmetry caveat.",
+          "addedValue": "No extra note: another membership warning would duplicate the closing feature.",
+          "evidenceUrl": "https://link.springer.com/content/pdf/10.1007/s10640-026-01136-8.pdf"
+        },
+        "2026-12-11-fisheries": {
+          "method": "Species-specific thermal tolerance defines exposure.",
+          "existingCoverage": "The mechanism map defines Marine Degree Days as species-specific exposure and the limitation separates estimates from projections.",
+          "decision": "Omit a companion intervention because the exposure denominator is already defined in both design and mechanism panels.",
+          "addedValue": "No extra note: the adjacent feature is more precise than a floating definition.",
+          "evidenceUrl": "https://www.nber.org/system/files/working_papers/w35994/w35994.pdf"
         }
       }
     }
