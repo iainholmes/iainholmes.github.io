@@ -4262,6 +4262,68 @@
         "seed": 2435861983,
         "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"North Carolina recovery grants branch from a public ledger into western home rebuilding\"><title>North Carolina directs $34 million to nonprofit housing recovery in the west</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-10-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-10-05)\"><path d=\"M55 90H270V535H55Z\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"19\"/><path d=\"M95 160H230M95 230H230M95 300H190M95 370H230\" stroke=\"#1b4a6b\" stroke-width=\"18\"/><path d=\"M155 455H230\" stroke=\"#7a1f33\" stroke-width=\"29\"/><path d=\"M270 315H390M390 315V180M390 315V450\" fill=\"none\" stroke=\"#c98a12\" stroke-width=\"29\"/><path d=\"M445 210L535 135L625 210V335H445ZM540 430L630 355L720 430V555H540Z\" fill=\"#1d5f47\"/><path d=\"M485 335V250H535V335M580 555V470H630V555\" fill=\"#f4ead7\"/><path d=\"M405 525L475 405L535 470L595 375L750 555\" fill=\"none\" stroke=\"#7c5a3e\" stroke-width=\"24\"/></g></svg>"
       }
+    },
+    "2026-12-12": {
+      "01": {
+        "version": 2,
+        "date": "2026-12-12",
+        "number": "01",
+        "category": "Technology · cybersecurity",
+        "topic": "infrastructure",
+        "title": "White House orders a federal cyber inventory and AI-assisted vulnerability review",
+        "composition": "federal-cyber-inventory-radar",
+        "signature": "plate:federal-cyber-inventory-radar",
+        "seed": 3280465617,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A federal asset inventory scans exposed systems around a protected control core\"><title>White House orders a federal cyber inventory and AI-assisted vulnerability review</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-12-01\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-12-01)\"><circle cx=\"400\" cy=\"320\" r=\"125\" fill=\"#2c241d\"/><circle cx=\"400\" cy=\"320\" r=\"78\" fill=\"#1b4a6b\"/><path d=\"M400 242L452 278V350Q400 405 348 350V278Z\" fill=\"#f4ead7\"/><path d=\"M376 321L398 343L430 300\" fill=\"none\" stroke=\"#1d5f47\" stroke-width=\"17\"/><path d=\"M400 195V85M525 320H710M400 445V555M275 320H90\" stroke=\"#c98a12\" stroke-width=\"25\"/><path d=\"M335 110H465V180H335ZM590 250H735V390H590ZM335 475H465V565H335ZM65 250H210V390H65Z\" fill=\"#7a1f33\"/><path d=\"M365 145H435M625 295H700M625 345H680M365 520H435M100 295H175M100 345H155\" stroke=\"#f4ead7\" stroke-width=\"16\"/></g></svg>"
+      },
+      "02": {
+        "version": 2,
+        "date": "2026-12-12",
+        "number": "02",
+        "category": "U.S. policy · federal funding",
+        "topic": "government",
+        "title": "Congress sends a stopgap to the President after an 82–14 Senate vote",
+        "composition": "federal-funding-deadline-bridge",
+        "signature": "plate:federal-funding-deadline-bridge",
+        "seed": 1874841521,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A temporary federal funding bridge spans the House and Senate toward a deadline\"><title>Congress sends a stopgap to the President after an 82–14 Senate vote</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-12-02\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-12-02)\"><path d=\"M55 205H235V500H55Z\" fill=\"#1b4a6b\"/><path d=\"M95 270H195M95 345H195M95 420H165\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M565 205H745V500H565Z\" fill=\"#7a1f33\"/><path d=\"M605 270H705M605 345H705M605 420H675\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M235 380Q400 225 565 380\" fill=\"none\" stroke=\"#c98a12\" stroke-width=\"34\"/><path d=\"M235 420H565\" stroke=\"#2c241d\" stroke-width=\"20\"/><circle cx=\"400\" cy=\"145\" r=\"82\" fill=\"#2c241d\"/><circle cx=\"400\" cy=\"145\" r=\"52\" fill=\"#f4ead7\"/><path d=\"M400 145V105M400 145L435 165\" stroke=\"#1d5f47\" stroke-width=\"15\"/></g></svg>"
+      },
+      "03": {
+        "version": 2,
+        "date": "2026-12-12",
+        "number": "03",
+        "category": "Environment · carbon markets",
+        "topic": "climate",
+        "title": "EU ministers fail to agree on the next emissions-trading overhaul",
+        "composition": "ets-council-impasse",
+        "signature": "plate:ets-council-impasse",
+        "seed": 1170979339,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Carbon allowances approach a divided Council gate without a common mandate\"><title>EU ministers fail to agree on the next emissions-trading overhaul</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-12-03\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-12-03)\"><path d=\"M55 105H245V535H55Z\" fill=\"#1d5f47\"/><path d=\"M95 175H205M95 255H205M95 335H165M95 415H205\" stroke=\"#f4ead7\" stroke-width=\"18\"/><circle cx=\"330\" cy=\"210\" r=\"48\" fill=\"#c98a12\"/><circle cx=\"330\" cy=\"430\" r=\"48\" fill=\"#1b4a6b\"/><path d=\"M245 285L385 285M245 355L385 355\" stroke=\"#2c241d\" stroke-width=\"27\"/><path d=\"M385 85H510V555H385Z\" fill=\"#7a1f33\"/><path d=\"M425 155H470M425 235H470M425 315H470M425 395H470M425 475H470\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M510 250H625M510 390H625\" stroke=\"#c4452c\" stroke-width=\"28\" stroke-dasharray=\"27 16\"/><path d=\"M625 150H745V490H625Z\" fill=\"#2c241d\"/><path d=\"M660 215H710M660 295H710M660 375H690\" stroke=\"#f4ead7\" stroke-width=\"18\"/></g></svg>"
+      },
+      "04": {
+        "version": 2,
+        "date": "2026-12-12",
+        "number": "04",
+        "category": "U.S. policy · early childhood",
+        "topic": "government",
+        "title": "HHS replaces the 2024 Head Start standards with a lighter federal rulebook",
+        "composition": "head-start-local-standards",
+        "signature": "plate:head-start-local-standards",
+        "seed": 2538813039,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A federal Head Start rulebook opens into local service paths while statutory safeguards remain\"><title>HHS replaces the 2024 Head Start standards with a lighter federal rulebook</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-12-04\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-12-04)\"><path d=\"M55 105H315V535H55Z\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"20\"/><path d=\"M95 175H275M95 250H275M95 325H225\" stroke=\"#1b4a6b\" stroke-width=\"18\"/><path d=\"M135 425H235\" stroke=\"#7a1f33\" stroke-width=\"28\"/><path d=\"M315 320H405\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M405 165L465 120L525 165V285Q465 345 405 285Z\" fill=\"#1d5f47\"/><path d=\"M435 225L458 248L495 205\" fill=\"none\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M525 225H615V125H745M525 285H745M525 345H615V505H745\" fill=\"none\" stroke=\"#c4452c\" stroke-width=\"26\"/><circle cx=\"680\" cy=\"125\" r=\"42\" fill=\"#1b4a6b\"/><circle cx=\"680\" cy=\"285\" r=\"42\" fill=\"#c98a12\"/><circle cx=\"680\" cy=\"505\" r=\"42\" fill=\"#7c5a3e\"/></g></svg>"
+      },
+      "05": {
+        "version": 2,
+        "date": "2026-12-12",
+        "number": "05",
+        "category": "North Carolina · digital government",
+        "topic": "infrastructure",
+        "title": "North Carolina sets a spring 2027 launch for optional mobile IDs",
+        "composition": "nc-mobile-id-selective-share",
+        "signature": "plate:nc-mobile-id-selective-share",
+        "seed": 1595036941,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A North Carolina mobile credential shares selected attributes with a compatible reader\"><title>North Carolina sets a spring 2027 launch for optional mobile IDs</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-12-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-12-05)\"><path d=\"M70 85Q70 65 90 65H345Q365 65 365 85V555Q365 575 345 575H90Q70 575 70 555Z\" fill=\"#2c241d\"/><path d=\"M105 125H330V495H105Z\" fill=\"#1b4a6b\"/><circle cx=\"217\" cy=\"225\" r=\"55\" fill=\"#f4ead7\"/><path d=\"M145 360H290M145 415H250\" stroke=\"#f4ead7\" stroke-width=\"19\"/><path d=\"M365 260H485\" stroke=\"#c98a12\" stroke-width=\"30\"/><path d=\"M455 225L495 260L455 295\" fill=\"none\" stroke=\"#c98a12\" stroke-width=\"18\"/><path d=\"M500 120H735V500H500Z\" fill=\"#f4ead7\" stroke=\"#7a1f33\" stroke-width=\"22\"/><path d=\"M545 200H690M545 280H690M545 360H640\" stroke=\"#7c5a3e\" stroke-width=\"20\"/><path d=\"M555 440L580 465L625 415\" fill=\"none\" stroke=\"#1d5f47\" stroke-width=\"22\"/></g></svg>"
+      }
     }
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.FieldBriefArtworkArchive=archive;})(typeof window==='object'?window:{});
