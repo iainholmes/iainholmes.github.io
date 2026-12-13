@@ -3359,5 +3359,56 @@
       "recentWindow": 3
     },
     "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 073: Cyber defenses / commitments &amp; use\"><title>Field Brief · 073 · Cyber defenses / commitments &amp; use</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(70 110) scale(1.75)\"><path d=\"M15 90V15H90M15 50H70V90M50 15V35\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"10\"/><circle cx=\"70\" cy=\"90\" r=\"9\" fill=\"#8a2a36\"/></g><g transform=\"translate(265 270) scale(2.75)\"><path d=\"M5 10H40V90H5ZM60 10H95V90H60Z\" fill=\"#221a14\"/><path d=\"M40 32H60M40 68H60\" stroke=\"#8a2a36\" stroke-width=\"10\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 073 / 2026-12-12</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Cyber defenses / commitments &amp; use</text></g></svg>"
+  },
+  "fb:2026-12-13": {
+    "key": "fb",
+    "date": "2026-12-13",
+    "no": "074",
+    "identity": "Field Brief",
+    "theme": "institutions",
+    "framing": "A bankruptcy review tests safeguards for young users' chat data, a UN assessment connects land degradation to water and food risk, the Labor Department raises skilled-visa wage benchmarks, a judge pauses HUD's mixed-status rule and an appeals court preserves an injunction in Chatham County. Five separate tests of data, resource and legal authority These developments do not form a single policy story. Each instead identifies a boundary under active review: which chat records may be transferred, where land and water losses threaten food output, how skilled-worker wages should be benchmarked, whether an agency may displace statutory housing options, and how federal religious-land-use law reaches a county rezoning process. The immediate outcomes also differ. Two reports frame choices still ahead, a labor rule has a dated effective path, and two court orders preserve current conditions while merits disputes continue.",
+    "version": 6,
+    "subject": "evidence",
+    "composition": "study-offset-frames-revision-trace-task-handoff-comment-window",
+    "signature": "issue:study-offset-frames-revision-trace-task-handoff-comment-window",
+    "phrase": "Data rights / overlapping constraints",
+    "seed": 1980372297,
+    "geometry": "<g transform=\"translate(65 105) scale(1.7)\"><path d=\"M8 82L28 62L47 70L68 35L92 18\" fill=\"none\" stroke=\"$support\" stroke-width=\"7\"/><path d=\"M8 67L28 55L47 58L68 28L92 27\" fill=\"none\" stroke=\"$ink\" stroke-width=\"8\"/><circle cx=\"68\" cy=\"28\" r=\"9\" fill=\"$accent\"/></g><g transform=\"translate(350 310) scale(1.8)\"><path d=\"M5 60H35V90H5ZM65 10H95V40H65Z\" fill=\"$ink\"/><path d=\"M35 75H50V25H65\" fill=\"none\" stroke=\"$accent\" stroke-width=\"8\"/></g><g transform=\"translate(250 130) scale(1.35)\"><path d=\"M8 10H92V70H8Z\" fill=\"none\" stroke=\"$ink\" stroke-width=\"8\"/><path d=\"M22 28H78M22 47H64\" stroke=\"$support\" stroke-width=\"6\"/><path d=\"M65 70L82 91V70\" fill=\"$accent\"/></g><path d=\"M55 300V490H260M340 85H550V265\" fill=\"none\" stroke=\"$support\" stroke-width=\"9\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "evidence",
+        "storyNumbers": [
+          "01"
+        ],
+        "score": 25
+      },
+      {
+        "concept": "labor",
+        "storyNumbers": [
+          "03"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "enforcement",
+        "storyNumbers": [
+          "05"
+        ],
+        "score": 3
+      },
+      {
+        "concept": "risk",
+        "storyNumbers": [
+          "02"
+        ],
+        "score": 3
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 73,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 074: Data rights / overlapping constraints\"><title>Field Brief · 074 · Data rights / overlapping constraints</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 105) scale(1.7)\"><path d=\"M8 82L28 62L47 70L68 35L92 18\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"7\"/><path d=\"M8 67L28 55L47 58L68 28L92 27\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"8\"/><circle cx=\"68\" cy=\"28\" r=\"9\" fill=\"#8a2a36\"/></g><g transform=\"translate(350 310) scale(1.8)\"><path d=\"M5 60H35V90H5ZM65 10H95V40H65Z\" fill=\"#221a14\"/><path d=\"M35 75H50V25H65\" fill=\"none\" stroke=\"#8a2a36\" stroke-width=\"8\"/></g><g transform=\"translate(250 130) scale(1.35)\"><path d=\"M8 10H92V70H8Z\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"8\"/><path d=\"M22 28H78M22 47H64\" stroke=\"#c5ad88\" stroke-width=\"6\"/><path d=\"M65 70L82 91V70\" fill=\"#8a2a36\"/></g><path d=\"M55 300V490H260M340 85H550V265\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"9\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 074 / 2026-12-13</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Data rights / overlapping constraints</text></g></svg>"
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.PeriodicalsMarkArchive=archive;})(typeof window==='object'?window:{});

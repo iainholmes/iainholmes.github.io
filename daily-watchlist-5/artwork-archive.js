@@ -4324,6 +4324,68 @@
         "seed": 1595036941,
         "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A North Carolina mobile credential shares selected attributes with a compatible reader\"><title>North Carolina sets a spring 2027 launch for optional mobile IDs</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-12-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-12-05)\"><path d=\"M70 85Q70 65 90 65H345Q365 65 365 85V555Q365 575 345 575H90Q70 575 70 555Z\" fill=\"#2c241d\"/><path d=\"M105 125H330V495H105Z\" fill=\"#1b4a6b\"/><circle cx=\"217\" cy=\"225\" r=\"55\" fill=\"#f4ead7\"/><path d=\"M145 360H290M145 415H250\" stroke=\"#f4ead7\" stroke-width=\"19\"/><path d=\"M365 260H485\" stroke=\"#c98a12\" stroke-width=\"30\"/><path d=\"M455 225L495 260L455 295\" fill=\"none\" stroke=\"#c98a12\" stroke-width=\"18\"/><path d=\"M500 120H735V500H500Z\" fill=\"#f4ead7\" stroke=\"#7a1f33\" stroke-width=\"22\"/><path d=\"M545 200H690M545 280H690M545 360H640\" stroke=\"#7c5a3e\" stroke-width=\"20\"/><path d=\"M555 440L580 465L625 415\" fill=\"none\" stroke=\"#1d5f47\" stroke-width=\"22\"/></g></svg>"
       }
+    },
+    "2026-12-13": {
+      "01": {
+        "version": 2,
+        "date": "2026-12-13",
+        "number": "01",
+        "category": "Technology · data privacy",
+        "topic": "infrastructure",
+        "title": "Character.AI sale review exposes unresolved safeguards for young users' chat data",
+        "composition": "unknown-age-data-vault",
+        "signature": "plate:unknown-age-data-vault",
+        "seed": 3807522657,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Unknown-age and youth-linked chat records are diverted into a protected data vault\"><title>Character.AI sale review exposes unresolved safeguards for young users&#39; chat data</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-13-01\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-13-01)\"><path d=\"M55 105H285V535H55Z\" fill=\"#1b4a6b\"/><path d=\"M95 165H245M95 235H245M95 305H205M95 375H245\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M285 320H405\" stroke=\"#c98a12\" stroke-width=\"30\" stroke-dasharray=\"24 15\"/><path d=\"M405 135H745V505H405Z\" fill=\"#2c241d\"/><circle cx=\"575\" cy=\"320\" r=\"110\" fill=\"#7a1f33\"/><circle cx=\"575\" cy=\"320\" r=\"70\" fill=\"#f4ead7\"/><path d=\"M535 290V245Q575 205 615 245V290M525 290H625V400H525Z\" fill=\"#1d5f47\"/><circle cx=\"575\" cy=\"340\" r=\"14\" fill=\"#2c241d\"/><path d=\"M575 354V380\" stroke=\"#2c241d\" stroke-width=\"12\"/><path d=\"M455 180H520M630 180H695M455 460H520M630 460H695\" stroke=\"#c4452c\" stroke-width=\"18\"/></g></svg>"
+      },
+      "02": {
+        "version": 2,
+        "date": "2026-12-13",
+        "number": "02",
+        "category": "Environment · land and water",
+        "topic": "climate",
+        "title": "UN land outlook links falling water storage to food production risk",
+        "composition": "aquifer-cropland-decline",
+        "signature": "plate:aquifer-cropland-decline",
+        "seed": 410601924,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"An aquifer level falls beneath productive cropland as water storage becomes unreliable\"><title>UN land outlook links falling water storage to food production risk</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-13-02\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-13-02)\"><path d=\"M55 95H745V320H55Z\" fill=\"#c98a12\"/><path d=\"M55 260Q150 190 245 260T435 260T625 260T745 260V320H55Z\" fill=\"#1d5f47\"/><path d=\"M95 250V145M170 250V175M245 250V130M320 250V165\" stroke=\"#7c5a3e\" stroke-width=\"17\"/><path d=\"M55 320H745V545H55Z\" fill=\"#1b4a6b\"/><path d=\"M55 400H745M55 480H745\" stroke=\"#f4ead7\" stroke-width=\"18\" stroke-dasharray=\"28 17\"/><path d=\"M610 335V505\" stroke=\"#c4452c\" stroke-width=\"29\"/><path d=\"M575 475L610 520L645 475\" fill=\"none\" stroke=\"#c4452c\" stroke-width=\"18\"/><path d=\"M420 105H700V210H420Z\" fill=\"#2c241d\"/><path d=\"M455 155H665\" stroke=\"#f4ead7\" stroke-width=\"18\"/></g></svg>"
+      },
+      "03": {
+        "version": 2,
+        "date": "2026-12-13",
+        "number": "03",
+        "category": "U.S. policy · labor",
+        "topic": "labor",
+        "title": "Labor Department raises prevailing-wage benchmarks for skilled visa programs",
+        "composition": "visa-wage-distribution",
+        "signature": "plate:visa-wage-distribution",
+        "seed": 2087260795,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Skilled-visa wage levels move across an occupational distribution under a new methodology\"><title>Labor Department raises prevailing-wage benchmarks for skilled visa programs</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-13-03\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-13-03)\"><path d=\"M55 105H745V535H55Z\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"20\"/><path d=\"M95 475Q155 160 245 350T400 300T555 210T705 125\" fill=\"none\" stroke=\"#1b4a6b\" stroke-width=\"30\"/><path d=\"M160 465V295M330 465V250M500 465V185M670 465V105\" stroke=\"#7a1f33\" stroke-width=\"22\"/><circle cx=\"160\" cy=\"295\" r=\"25\" fill=\"#c98a12\"/><circle cx=\"330\" cy=\"250\" r=\"25\" fill=\"#1d5f47\"/><circle cx=\"500\" cy=\"185\" r=\"25\" fill=\"#c4452c\"/><circle cx=\"670\" cy=\"105\" r=\"25\" fill=\"#7c5a3e\"/><path d=\"M95 465H705\" stroke=\"#2c241d\" stroke-width=\"18\"/></g></svg>"
+      },
+      "04": {
+        "version": 2,
+        "date": "2026-12-13",
+        "number": "04",
+        "category": "U.S. policy · housing",
+        "topic": "government",
+        "title": "Judge postpones HUD's mixed-status housing rule nationwide",
+        "composition": "housing-rule-stay",
+        "signature": "plate:housing-rule-stay",
+        "seed": 2510933181,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A federal court pause stands between a housing rule and mixed-status families\"><title>Judge postpones HUD&#39;s mixed-status housing rule nationwide</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-13-04\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-13-04)\"><path d=\"M55 105H285V535H55Z\" fill=\"#7a1f33\"/><path d=\"M95 175H245M95 250H245M95 325H205M95 400H245\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M285 320H400\" stroke=\"#c98a12\" stroke-width=\"29\"/><path d=\"M400 85H510V555H400Z\" fill=\"#2c241d\"/><path d=\"M438 155H472M438 235H472M438 315H472M438 395H472M438 475H472\" stroke=\"#f4ead7\" stroke-width=\"16\"/><path d=\"M510 320H600\" stroke=\"#c4452c\" stroke-width=\"29\" stroke-dasharray=\"24 15\"/><path d=\"M565 235L655 160L745 235V500H565Z\" fill=\"#1b4a6b\"/><path d=\"M610 500V365H665V500\" fill=\"#f4ead7\"/><circle cx=\"690\" cy=\"305\" r=\"32\" fill=\"#c98a12\"/></g></svg>"
+      },
+      "05": {
+        "version": 2,
+        "date": "2026-12-13",
+        "number": "05",
+        "category": "North Carolina · land use",
+        "topic": "government",
+        "title": "Appeals court preserves an injunction in Chatham County's church-zoning dispute",
+        "composition": "rluipa-land-use-review",
+        "signature": "plate:rluipa-land-use-review",
+        "seed": 1960760561,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"An individualized county rezoning table proceeds under federal religious-land-use review\"><title>Appeals court preserves an injunction in Chatham County&#39;s church-zoning dispute</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-13-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-13-05)\"><path d=\"M55 105H330V535H55Z\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"20\"/><path d=\"M95 170H290M95 245H290M95 320H240M95 395H290\" stroke=\"#1b4a6b\" stroke-width=\"18\"/><circle cx=\"250\" cy=\"475\" r=\"34\" fill=\"#c98a12\"/><path d=\"M330 320H450\" stroke=\"#c4452c\" stroke-width=\"29\"/><path d=\"M450 105H745V535H450Z\" fill=\"#2c241d\"/><path d=\"M505 240L595 165L685 240V430H505Z\" fill=\"#7a1f33\"/><path d=\"M555 430V335H610V430\" fill=\"#f4ead7\"/><path d=\"M595 165V105\" stroke=\"#c98a12\" stroke-width=\"20\"/><path d=\"M560 135H630\" stroke=\"#c98a12\" stroke-width=\"20\"/></g></svg>"
+      }
     }
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.FieldBriefArtworkArchive=archive;})(typeof window==='object'?window:{});
