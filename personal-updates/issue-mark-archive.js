@@ -3410,5 +3410,53 @@
       "recentWindow": 3
     },
     "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 074: Data rights / overlapping constraints\"><title>Field Brief · 074 · Data rights / overlapping constraints</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 105) scale(1.7)\"><path d=\"M8 82L28 62L47 70L68 35L92 18\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"7\"/><path d=\"M8 67L28 55L47 58L68 28L92 27\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"8\"/><circle cx=\"68\" cy=\"28\" r=\"9\" fill=\"#8a2a36\"/></g><g transform=\"translate(350 310) scale(1.8)\"><path d=\"M5 60H35V90H5ZM65 10H95V40H65Z\" fill=\"#221a14\"/><path d=\"M35 75H50V25H65\" fill=\"none\" stroke=\"#8a2a36\" stroke-width=\"8\"/></g><g transform=\"translate(250 130) scale(1.35)\"><path d=\"M8 10H92V70H8Z\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"8\"/><path d=\"M22 28H78M22 47H64\" stroke=\"#c5ad88\" stroke-width=\"6\"/><path d=\"M65 70L82 91V70\" fill=\"#8a2a36\"/></g><path d=\"M55 300V490H260M340 85H550V265\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"9\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 074 / 2026-12-13</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Data rights / overlapping constraints</text></g></svg>"
+  },
+  "fb:2026-12-14": {
+    "key": "fb",
+    "date": "2026-12-14",
+    "no": "075",
+    "identity": "Field Brief",
+    "theme": "institutions",
+    "framing": "A newly disclosed IIS flaw reaches public agencies, attacks keep Gulf oil supply exposed despite an expected surplus, the SEC proposes a recordkeeping safe harbor, a White House panel tests the removal standard for a Fed governor and North Carolina district enrollment falls again. Different systems confront the same problem of delayed adjustment These five developments are separate in substance, but each reveals a timing problem. Attackers move faster than public patch cycles, physical disruption can outrun annual oil balances, communications technology has surpassed legacy recordkeeping rules, a removal process is testing an institutional safeguard, and school finance must follow families across changing enrollment patterns. The appropriate response is not uniform. Cyber and energy systems need faster operational resilience; the SEC and White House disputes require credible procedure; North Carolina needs a fiscal adjustment that distinguishes demographic change from shifts among district, charter and virtual schools.",
+    "version": 6,
+    "subject": "capacity",
+    "composition": "spread-unequal-dialogue-staffed-bench-interchange-ring",
+    "signature": "issue:spread-unequal-dialogue-staffed-bench-interchange-ring",
+    "phrase": "Cyber exposure / capacity & comparison",
+    "seed": 3449027609,
+    "geometry": "<g transform=\"translate(65 115) scale(3.15)\"><path d=\"M5 57H95V68H5ZM16 68V96M84 68V96\" fill=\"$ink\" stroke=\"$ink\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"22\" r=\"16\" fill=\"$accent\"/><path d=\"M31 54V44Q50 29 69 44V54Z\" fill=\"$support\"/></g><g transform=\"translate(412 365) scale(1.2)\"><circle cx=\"50\" cy=\"50\" r=\"38\" fill=\"none\" stroke=\"$ink\" stroke-width=\"9\"/><path d=\"M50 12V88M12 50H88\" stroke=\"$support\" stroke-width=\"7\"/><circle cx=\"50\" cy=\"50\" r=\"13\" fill=\"$accent\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 14
+      },
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "01",
+          "02"
+        ],
+        "score": 14
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "risk",
+        "storyNumbers": [
+          "02"
+        ],
+        "score": 1
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 74,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 075: Cyber exposure / capacity &amp; comparison\"><title>Field Brief · 075 · Cyber exposure / capacity &amp; comparison</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 115) scale(3.15)\"><path d=\"M5 57H95V68H5ZM16 68V96M84 68V96\" fill=\"#221a14\" stroke=\"#221a14\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"22\" r=\"16\" fill=\"#8a2a36\"/><path d=\"M31 54V44Q50 29 69 44V54Z\" fill=\"#c5ad88\"/></g><g transform=\"translate(412 365) scale(1.2)\"><circle cx=\"50\" cy=\"50\" r=\"38\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><path d=\"M50 12V88M12 50H88\" stroke=\"#c5ad88\" stroke-width=\"7\"/><circle cx=\"50\" cy=\"50\" r=\"13\" fill=\"#8a2a36\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 075 / 2026-12-14</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Cyber exposure / capacity &amp; comparison</text></g></svg>"
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.PeriodicalsMarkArchive=archive;})(typeof window==='object'?window:{});

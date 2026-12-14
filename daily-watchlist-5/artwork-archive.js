@@ -4386,6 +4386,68 @@
         "seed": 1960760561,
         "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"An individualized county rezoning table proceeds under federal religious-land-use review\"><title>Appeals court preserves an injunction in Chatham County&#39;s church-zoning dispute</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-13-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-13-05)\"><path d=\"M55 105H330V535H55Z\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"20\"/><path d=\"M95 170H290M95 245H290M95 320H240M95 395H290\" stroke=\"#1b4a6b\" stroke-width=\"18\"/><circle cx=\"250\" cy=\"475\" r=\"34\" fill=\"#c98a12\"/><path d=\"M330 320H450\" stroke=\"#c4452c\" stroke-width=\"29\"/><path d=\"M450 105H745V535H450Z\" fill=\"#2c241d\"/><path d=\"M505 240L595 165L685 240V430H505Z\" fill=\"#7a1f33\"/><path d=\"M555 430V335H610V430\" fill=\"#f4ead7\"/><path d=\"M595 165V105\" stroke=\"#c98a12\" stroke-width=\"20\"/><path d=\"M560 135H630\" stroke=\"#c98a12\" stroke-width=\"20\"/></g></svg>"
       }
+    },
+    "2026-12-14": {
+      "01": {
+        "version": 2,
+        "date": "2026-12-14",
+        "number": "01",
+        "category": "Technology · cybersecurity",
+        "topic": "infrastructure",
+        "title": "AI-enabled IIS exploitation reaches NASA, Energy and dozens of public agencies",
+        "composition": "cyber-coordination-hub",
+        "signature": "plate:cyber-coordination-hub",
+        "seed": 1391036182,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A national cyber office coordinates separate infrastructure networks\"><title>AI-enabled IIS exploitation reaches NASA, Energy and dozens of public agencies</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-14-01\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-14-01)\"><circle cx=\"400\" cy=\"315\" r=\"105\" fill=\"#7a1f33\"/><path d=\"M400 210V95M505 315H705M400 420V545M295 315H95\" stroke=\"#2c241d\" stroke-width=\"28\"/><path d=\"M348 315L382 349L455 265\" fill=\"none\" stroke=\"#f4ead7\" stroke-width=\"25\"/><rect x=\"330\" y=\"55\" width=\"140\" height=\"90\" fill=\"#1b4a6b\"/><path d=\"M575 250H720V380H575Z\" fill=\"#1d5f47\"/><path d=\"M330 500H470V570H330Z\" fill=\"#c98a12\"/><path d=\"M65 250H215V380H65Z\" fill=\"#7c5a3e\"/></g></svg>"
+      },
+      "02": {
+        "version": 2,
+        "date": "2026-12-14",
+        "number": "02",
+        "category": "Energy · oil markets",
+        "topic": "energy",
+        "title": "Attacks on Gulf oil infrastructure keep supply risk above an expected 2027 surplus",
+        "composition": "gulf-oil-disruption-balance",
+        "signature": "plate:gulf-oil-disruption-balance",
+        "seed": 3490120181,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A tanker and pipeline face attack marks beside a projected oil surplus\"><title>Attacks on Gulf oil infrastructure keep supply risk above an expected 2027 surplus</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-14-02\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-14-02)\"><path d=\"M55 430H430L380 505H105Z\" fill=\"#1b4a6b\"/><path d=\"M145 330H345V430H145Z\" fill=\"#2c241d\"/><path d=\"M190 265H300V330H190Z\" fill=\"#7c5a3e\"/><path d=\"M245 265V205\" stroke=\"#2c241d\" stroke-width=\"20\"/><path d=\"M315 145L360 205M360 145L315 205\" stroke=\"#c4452c\" stroke-width=\"24\"/><path d=\"M430 320H540V470H745\" fill=\"none\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M500 280L535 320L500 360\" fill=\"none\" stroke=\"#c4452c\" stroke-width=\"18\"/><path d=\"M540 105H735V245H540Z\" fill=\"#1d5f47\"/><path d=\"M575 145H700M575 195H660\" stroke=\"#f4ead7\" stroke-width=\"18\"/></g></svg>"
+      },
+      "03": {
+        "version": 2,
+        "date": "2026-12-14",
+        "number": "03",
+        "category": "U.S. policy · financial regulation",
+        "topic": "finance",
+        "title": "SEC proposes a conditional safe harbor for off-channel communications",
+        "composition": "recordkeeping-control-review",
+        "signature": "plate:recordkeeping-control-review",
+        "seed": 1832034627,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Policies, annual review and remediation form a recorded compliance loop\"><title>SEC proposes a conditional safe harbor for off-channel communications</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-14-03\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-14-03)\"><path d=\"M55 105H300V535H55Z\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"20\"/><path d=\"M95 175H260M95 250H260M95 325H220M95 400H260\" stroke=\"#1b4a6b\" stroke-width=\"18\"/><path d=\"M300 320H395\" stroke=\"#c98a12\" stroke-width=\"30\"/><circle cx=\"545\" cy=\"320\" r=\"145\" fill=\"none\" stroke=\"#7a1f33\" stroke-width=\"35\"/><path d=\"M545 175L590 205L545 235\" fill=\"none\" stroke=\"#c4452c\" stroke-width=\"18\"/><path d=\"M690 320L660 365L630 320\" fill=\"none\" stroke=\"#c4452c\" stroke-width=\"18\"/><path d=\"M545 465L500 435L545 405\" fill=\"none\" stroke=\"#c4452c\" stroke-width=\"18\"/><path d=\"M400 320L430 275L460 320\" fill=\"none\" stroke=\"#c4452c\" stroke-width=\"18\"/><circle cx=\"545\" cy=\"320\" r=\"58\" fill=\"#1d5f47\"/><path d=\"M520 320L540 340L575 295\" fill=\"none\" stroke=\"#f4ead7\" stroke-width=\"17\"/></g></svg>"
+      },
+      "04": {
+        "version": 2,
+        "date": "2026-12-14",
+        "number": "04",
+        "category": "U.S. policy · central banking",
+        "topic": "government",
+        "title": "White House panel proceeds with Lisa Cook hearing without an active criminal inquiry",
+        "composition": "for-cause-process",
+        "signature": "plate:for-cause-process",
+        "seed": 814118934,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Notice, hearing and recommendation advance toward a protected institutional boundary\"><title>White House panel proceeds with Lisa Cook hearing without an active criminal inquiry</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-14-04\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-14-04)\"><path d=\"M55 120H225V260H55ZM55 330H225V470H55Z\" fill=\"#1b4a6b\"/><path d=\"M95 175H185M95 385H185\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M225 190H360V400H225\" fill=\"none\" stroke=\"#c98a12\" stroke-width=\"29\"/><circle cx=\"400\" cy=\"400\" r=\"55\" fill=\"#7a1f33\"/><path d=\"M455 400H535\" stroke=\"#c4452c\" stroke-width=\"29\"/><path d=\"M535 125L640 80L745 125V400Q640 505 535 400Z\" fill=\"#2c241d\"/><path d=\"M585 285L625 325L695 245\" fill=\"none\" stroke=\"#1d5f47\" stroke-width=\"24\"/><path d=\"M560 520H720\" stroke=\"#7c5a3e\" stroke-width=\"22\"/></g></svg>"
+      },
+      "05": {
+        "version": 2,
+        "date": "2026-12-14",
+        "number": "05",
+        "category": "North Carolina · education",
+        "topic": "government",
+        "title": "North Carolina district-school enrollment falls to its lowest level since 2004",
+        "composition": "nc-enrollment-shift",
+        "signature": "plate:nc-enrollment-shift",
+        "seed": 3980353715,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"North Carolina district enrollment steps down as charter and remote enrollment rises\"><title>North Carolina district-school enrollment falls to its lowest level since 2004</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-14-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-14-05)\"><path d=\"M55 105V535H745\" stroke=\"#2c241d\" stroke-width=\"20\"/><path d=\"M105 165H285V535H105ZM305 245H485V535H305ZM505 325H685V535H505Z\" fill=\"#1b4a6b\"/><path d=\"M105 125H285M305 205H485M505 285H685\" stroke=\"#7a1f33\" stroke-width=\"25\"/><path d=\"M170 105L170 55M370 185L370 135M570 265L570 215\" stroke=\"#c4452c\" stroke-width=\"20\"/><path d=\"M625 475L680 420L725 465\" fill=\"none\" stroke=\"#1d5f47\" stroke-width=\"24\"/><circle cx=\"725\" cy=\"465\" r=\"18\" fill=\"#c98a12\"/></g></svg>"
+      }
     }
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.FieldBriefArtworkArchive=archive;})(typeof window==='object'?window:{});
