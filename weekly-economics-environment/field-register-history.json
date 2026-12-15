@@ -188,6 +188,26 @@
     "47": {
       "issue": "2026-12-04",
       "sha256": "7cb56f78accea2e709379fbb162779f688d460d5489865b9fafcc2be3885f905"
+    },
+    "48": {
+      "issue": "2026-12-11",
+      "sha256": "dc0887bcdbb3b1b6c4c155309a81d628ff2648466a2745c5c6f3ec21d0db3285"
+    },
+    "49": {
+      "issue": "2026-12-11",
+      "sha256": "50c3c3b6970f92a5871120c03a6545252bdb234d729ae2a99843e9b42ed1aff0"
+    },
+    "50": {
+      "issue": "2026-12-11",
+      "sha256": "75f752429b0915568fccf14dabdb0f332fcb371bbcd702af2f8b65577526b17e"
+    },
+    "51": {
+      "issue": "2026-12-11",
+      "sha256": "c906daca0a3208cff1490d253f036ee9e1cc69faaa0e1b6e83cc4ca38ca03ba7"
+    },
+    "52": {
+      "issue": "2026-12-11",
+      "sha256": "dacf2043476a5fa9f7c9ffce8b2dd8a01a134e56ada33724c8f3234996cdd394"
     }
   }
 }
