@@ -24,6 +24,13 @@ function validate({journal,notebook,folioCss,notebookCss}={}){
   const html=journal.match(new RegExp('<article class="entry"[^>]*id="'+r.id+'"[\\s\\S]*?<\\/article>'))?.[0];
   if(!html?.includes('data-editorial-system="7"'))throw Error('L&L publication: legacy reading system '+r.id);
   const ns=nodes(html);
+  // Match the browser audit before preparation can write any shared artifacts.
+  for(const ledger of ns.filter(n=>n.classes.includes('ll-ledger'))){
+   const cells=ledger.children;
+   if(cells.length!==3||cells.some(cell=>cell.tag!=='li')){
+    throw Error('L&L publication: '+r.id+' Incidence Ledger requires exactly 3 list items (found '+cells.length+' children). Review grouped findings in editorial-decisions.json and retain all evidence and qualifications.');
+   }
+  }
   for(const cls of ['finding','ll-argument','ll-editorial','research-note','reading-sources','ll-reading-shell'])if(!ns.some(n=>n.classes.includes(cls)))throw Error('L&L publication: missing '+cls+' '+r.id);
   const grid=ns.find(n=>n.classes.includes('article-grid'));
   if(!grid||ns.filter(n=>n.classes.includes('ll-heron-dock')&&n.start>=grid.open&&n.end<=grid.close).length!==1)throw Error('L&L publication: expected one Heron dock '+r.id);

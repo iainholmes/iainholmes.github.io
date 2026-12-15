@@ -27,6 +27,14 @@ for(const [winter,summer,keys] of [
  equal(wd.due(summer).every(x=>x.date==='2026-07-10'),true);
 }
 equal(wd.due('2026-11-07T15:47:00Z').map(x=>x.key),['fb']);
+const targets=instant=>wd.targetsForRun(instant).map(x=>x.key+':'+x.date);
+const friday=['fb:2026-12-11','cp:2026-12-11','sp:2026-12-11'];
+equal(targets('2026-12-12T06:45:54Z'),friday);
+equal(targets('2026-12-12T16:06:32Z'),['fb:2026-12-12',...friday]);
+equal(targets('2026-12-11T13:45:00Z'),['fb:2026-12-11','cp:2026-12-11','fb:2026-12-10']);
+equal(targets('2026-03-09T04:05:00Z'),['fb:2026-03-08']);
+equal(targets('2026-11-02T04:55:00Z'),['fb:2026-11-01','fb:2026-10-31']);
+equal(targets('2027-01-01T05:01:00Z'),['fb:2026-12-31']);
 equal(wd.editionHTML('<main><section class="edition" data-edition="2026-11-06"><article class="entry"></article></main>','2026-11-06').includes('article class="entry"'),true);
 equal(wd.editionHTML('<main><section class="edition" data-edition="2026-10-30"></section></main>','2026-11-06'),null);
 equal(wd.parseJSON('<script type="application/json" id="briefing-data">{"editions":[]}</script>','briefing-data').editions.length,0);

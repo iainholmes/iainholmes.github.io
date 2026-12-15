@@ -8,6 +8,13 @@ function ok(v,m){assert(v,m);n++}function eq(a,b,m){assert.deepEqual(a,b,m);n++}
 const indexOf=source=>JSON.parse(source.match(/id="ll-reading-index-data">([\s\S]*?)<\/script>/)[1]);
 const published=indexOf(journal).editions;
 const result=validate(input);eq(result.editions,published.length,'all archival editions');eq(result.readings,published.length*5,'all archival readings');eq(compose(journal),journal,'composer is idempotent');
+// Reproduce both an incomplete Ledger and the four-cell layout that blocked Issue 012.
+const ledgerArticle=journal.match(/<article class="entry"[^>]*id="([^"]+)"(?:(?!<\/article>)[\s\S])*?<ol class="ll-ledger">([\s\S]*?)<\/ol>/);
+ok(ledgerArticle,'archive includes an Incidence Ledger');
+for(const size of [2,4]){
+ const invalid=journal.replace(ledgerArticle[0],()=>ledgerArticle[0].replace(ledgerArticle[2],'<li>Private fixture</li>'.repeat(size)));
+ assert.throws(()=>validate({...input,journal:invalid}),err=>err.message.includes(ledgerArticle[1]+' Incidence Ledger requires exactly 3 list items (found '+size+' children)'));n++;
+}
 const dataBlock=/(id="companion-data">)([\s\S]*?)(<\/script>)/;
 const companion=JSON.parse(journal.match(dataBlock)[2]);
 const withCompanion=(source,data)=>source.replace(dataBlock,(_,open,_data,close)=>open+JSON.stringify(data)+close);

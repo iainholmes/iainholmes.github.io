@@ -6,7 +6,7 @@ const common=['test_publishing.cjs','test_hub_metadata.cjs','test_periodicals.cj
 const publications={
  workbook:['test_workbook_learning.cjs','test_workbook_marks.cjs','test_workbook_cadence.cjs'],
  loblolly:['test_ll_source_evidence.cjs','test_ll_publication_layout.cjs','test_reading_exhibits.cjs','test_editorial_folio.cjs','test_notebook.cjs','test_methods_directory.cjs','test_field_register.cjs','test_ll_editorial_recovery.cjs'],
- 'field-brief':['test_field_brief_operations.cjs','test_field_brief_order.cjs','test_field_brief_relevance.cjs','test_field_brief_editorial_cover.cjs']
+ 'field-brief':['test_field_brief_operations.cjs','test_field_brief_live_verification.cjs','test_field_brief_cover_originality.cjs','test_field_brief_order.cjs','test_field_brief_relevance.cjs','test_field_brief_editorial_cover.cjs']
 };
 function run(publication){
  if(!Object.hasOwn(publications,publication)&&publication!=='all')throw Error('Usage: node scripts/check_periodicals_release.cjs workbook|loblolly|field-brief|all');

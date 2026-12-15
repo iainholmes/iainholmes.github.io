@@ -26,6 +26,15 @@ function due(instant,definitions=DEFINITIONS){
  const x=eastern(instant);
  return definitions.filter(d=>(!d.weekday||d.weekday===x.weekday)&&x.minute>=d.hour*60+d.minute+d.grace).map(d=>({...d,date:x.date}));
 }
+// Delayed checks can cross midnight before a missing release has an incident.
+// Subtract a calendar day, not 24 elapsed hours across an Eastern DST boundary.
+function targetsForRun(instant){
+ const day=new Date(eastern(instant).date+'T12:00:00Z');
+ day.setUTCDate(day.getUTCDate()-1);
+ // 23:00 UTC is always past the final grace window on that Eastern date.
+ day.setUTCHours(23);
+ return [...due(instant),...due(day)];
+}
 function parseJSON(html,id){
  const m=html.match(new RegExp('<script[^>]*id="'+id+'"[^>]*>([\\s\\S]*?)<\\/script>'));
  if(!m)throw Error('Missing embedded '+id+' registry');
@@ -142,7 +151,7 @@ async function reconcileIssue(d,result,stamp){
 }
 async function main(){
  const now=process.env.WATCHDOG_NOW||new Date().toISOString();
- const targets=due(now);
+ const targets=targetsForRun(now);
  // Recheck prior outstanding incidents after their due date. Recovering a dated
  // issue tomorrow must close yesterday's incident once archive and Pages agree.
  if(process.env.GITHUB_TOKEN&&!process.argv.includes('--local-only')&&!process.argv.includes('--no-issues')){
@@ -180,5 +189,5 @@ async function main(){
  if(results.some(x=>(x.errors||[]).some(e=>e.startsWith('Incident notification failed:')))&&!process.argv.includes('--local-only'))process.exitCode=1;
  else if(results.some(x=>!['published','not_due'].includes(x.state)))console.log('::warning::One or more publication incidents remain open; see GitHub Issues and the run summary.');
 }
-module.exports={eastern,due,parseJSON,editionHTML,audit,verifyPages,DEFINITIONS,issueTitle};
+module.exports={eastern,due,targetsForRun,parseJSON,editionHTML,audit,verifyPages,DEFINITIONS,issueTitle};
 if(require.main===module)main().catch(e=>{console.error('Watchdog infrastructure failure:',e);process.exitCode=1});
