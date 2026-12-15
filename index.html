@@ -879,6 +879,11 @@
       #research .research-list > article:first-child { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); column-gap:2rem; align-items:start; justify-items:start; }
       #research .research-list > article :is(.research-type,h3) { grid-column:1/-1; }
       #research .research-list > article:first-child button { grid-column:1/-1; }
+      .contact-affil-cards { min-height: 0; }
+      .contact-grid > div:last-child { align-self: stretch; display:flex; }
+      .contact-grid > div:last-child > div { flex:1; display:flex; flex-direction:column; }
+      .contact-affil-cards { flex:1; }
+      .contact-affil-card { flex:1; }
     }
     .cv-entry-header { gap: .35rem; }
     .cv-entry-date { color: #485d73; white-space: normal; }
@@ -926,6 +931,13 @@
       .edu-block .edu-content { max-width:85%; }
       section { padding:2rem 5vw; }
       footer { flex-wrap:wrap; gap:.6rem; }
+    }
+    @media(max-width:520px) {
+      .studies .btn, #research [data-note], #tools .hero-cta > * { width:100%; padding-inline:.45rem; }
+      .research-type { text-wrap:balance; }
+      .section-title { font-size:clamp(1.8rem,8vw,2.2rem); }
+      #tools .hero-cta { display:grid; grid-template-columns:minmax(0,1fr); }
+      .advisor-shot-label { font-size:.57rem; }
     }
     @media(prefers-reduced-motion:reduce) {
       html { scroll-behavior:auto; }
@@ -997,8 +1009,8 @@
     <article class="research-item">
       <p class="research-type">Master’s thesis · In progress · NC State</p>
       <h3 class="research-title">Recreational fishing after the Cape Fear River PFAS advisory</h3>
-      <p class="research-abstract">When anglers learn that eating fish from a river may pose a health risk, do they fish less, switch locations or stop fishing altogether? I’m investigating how North Carolina’s July 13, 2023 fish-consumption advisory may have changed participation and fishing effort along the Cape Fear River.</p>
-      <p class="research-abstract">I’m evaluating whether agency surveys cover enough locations and years to distinguish trips anglers gave up from trips they moved elsewhere. That distinction matters for estimating potential welfare losses.</p>
+      <p class="research-abstract">Did anglers fish less, switch locations or stop fishing after North Carolina issued its July 13, 2023 fish-consumption advisory for the Cape Fear River? My thesis examines how the advisory may have affected participation and fishing effort.</p>
+      <p class="research-abstract">I’m evaluating whether agency surveys cover enough sites and years to distinguish canceled trips from trips anglers moved elsewhere. Those choices have different implications for the value anglers may have lost.</p>
       <button class="btn btn-primary" data-note="thesis">Explore the research design</button>
     </article>
     <div class="studies">
@@ -1021,7 +1033,7 @@
       <p class="research-type">Acknowledged research assistant · CRC Press · © 2027</p>
       <h3 class="research-title">Assessing Natural Resource Damages: An Economic Perspective</h3>
       <p class="research-abstract">Richard Dunford acknowledged me as one of two research assistants for this book. I reviewed economic methods and case studies for technical accuracy. In related consulting work, I updated regression models for past damages assessments used in litigation and expert testimony.</p>
-      <a href="https://www.routledge.com/Assessing-Natural-Resource-Damages-An-Economic-Perspective/Dunford/p/book/9781032879994">Publisher’s listing · Published November 29, 2026 ↗</a>
+      <a href="https://www.routledge.com/Assessing-Natural-Resource-Damages-An-Economic-Perspective/Dunford/p/book/9781032879994">CRC Press · November 29, 2026 ↗</a>
     </article>
   </div>
 </section>
@@ -1052,13 +1064,13 @@
           <span class="advisor-shot-label">Audit trail</span>
         </button>
       </div>
-      <div class="hero-cta"><a class="btn btn-primary" href="/econometric-advisor/">Open Econometric Advisor</a><button class="btn btn-secondary" id="tour">Start walkthrough</button></div>
+      <div class="hero-cta"><a class="btn btn-primary" href="/econometric-advisor/">Open Advisor</a><button class="btn btn-secondary" id="tour">Walkthrough</button></div>
     </article>
     <article class="research-item advisor-card-quant">
       <img class="tool-logo" src="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='10' cy='16' r='3.5' fill='%232e7d32'/%3E%3Ccircle cx='19' cy='10' r='3.5' fill='%232e52c2'/%3E%3Ccircle cx='19' cy='22' r='3.5' fill='%235b8fb9'/%3E%3Cline x1='13.4' y1='14.3' x2='15.7' y2='11.4' stroke='%23555' stroke-width='1.2'/%3E%3Cline x1='13.4' y1='17.7' x2='15.7' y2='20.6' stroke='%23555' stroke-width='1.2'/%3E%3C/svg%3E" alt="" aria-hidden="true" />
       <p class="research-type">16 Python · 18 R · 15 Stata</p>
       <h3 class="research-title">Quant Skills Trainer</h3>
-      <p class="research-abstract">Practice applied econometrics in 49 modules across three language tracks. Each lesson pairs an explanation with an exercise you run locally, from organizing data to estimating instrumental variables and difference-in-differences models. The Advisor can link directly to relevant practice.</p>
+      <p class="research-abstract">Practice applied econometrics in 49 modules across three languages. Run exercises locally, from preparing data to fitting instrumental variables and difference-in-differences models. The Advisor links to relevant lessons.</p>
       <div class="advisor-gallery" aria-label="Quant Skills Trainer screenshots">
         <button class="advisor-shot" data-detail="Choose a language track. The current curriculum has 16 Python, 18 R and 15 Stata modules." aria-haspopup="dialog">
           <img src="files/quant-1.jpg" alt="" loading="lazy">
@@ -1077,7 +1089,7 @@
           <span class="advisor-shot-label">Practice</span>
         </button>
       </div>
-      <div class="hero-cta"><a class="btn btn-primary" href="/quant-skills-trainer/">Open Quant Skills Trainer</a></div>
+      <div class="hero-cta"><a class="btn btn-primary" href="/quant-skills-trainer/">Open Trainer</a></div>
     </article>
   </div>
 </section>
