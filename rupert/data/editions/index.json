@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_by": "rupert/_tools/rupert.mjs",
-  "revision": "6c1e03af01ccef4c",
+  "revision": "314711a2084e2582",
   "editions": [
     {
       "id": "2026-W40-tue",
@@ -1156,6 +1156,56 @@
       ],
       "photo_id": "atlas-plate-6122f997f41a",
       "path": "data/editions/2026-W50-tue.json"
+    },
+    {
+      "id": "2026-W51-tue",
+      "slot": "tuesday",
+      "status": "published",
+      "published_at": "2026-12-15T13:34:38-05:00",
+      "weekend": {
+        "start": "2026-12-19",
+        "end": "2026-12-20"
+      },
+      "title": "Long Leaf, by the white diamonds",
+      "place_id": "goose-creek-long-leaf",
+      "experience_key": "goose-creek-long-leaf-walk",
+      "options": [
+        {
+          "role": "flagship",
+          "title": "Long Leaf, by the white diamonds",
+          "place_id": "goose-creek-long-leaf",
+          "seasons": [
+            "spring",
+            "autumn",
+            "winter"
+          ],
+          "experiences": [
+            "woodland",
+            "short-walk"
+          ],
+          "crowd": {
+            "typical_level": null,
+            "low_crowd_window": null,
+            "peak_period": null,
+            "weekend_vs_weekday": null,
+            "foot_traffic": null,
+            "dog_density": null,
+            "attendance": null,
+            "perceived_crowding": null
+          }
+        }
+      ],
+      "place_ids": [
+        "goose-creek-long-leaf"
+      ],
+      "place_roles": [
+        {
+          "place_id": "goose-creek-long-leaf",
+          "role": "flagship"
+        }
+      ],
+      "photo_id": "atlas-plate-be3b7e188ffd",
+      "path": "data/editions/2026-W51-tue.json"
     }
   ]
 }

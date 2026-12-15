@@ -381,6 +381,15 @@
       "official_url": "https://www.ncparks.gov/state-parks/singletary-lake-state-park",
       "discrepancy": false,
       "note": "Read current official home/trails/news and directly inspected park map: Hiking Trail OPEN. CCC Loop is one-mile easy hiking loop, orange triangles, trailhead near Education Building; natural surface with paved/gravel portions and two footbridges. Home lists public access GPS 34.5831,-78.4496 and 6707 N.C. 53 E., Kelly. Map locates road, parking and trail separately from reserved camps. Year-round 8 a.m.–5 p.m.; free ordinary day use; public hiking allowed. Attended leash at most six feet, yield to other users, no buildings/cabins, pick up waste. Swimming restricted to group campers, so no water contact or paddling in this plan. Actual NWS read: Saturday sunny, high near 57; Sunday mostly cloudy, high near 69; Sunday-night showers and thunderstorms after 7 p.m. (90%). No active alerts returned at 2026-12-10T13:05:56.089Z. Conditions remain provisional, not a guarantee of safe footing. Re-fetched official home, trails, news and map immediately before release review; home is byte-identical to directly reviewed report. Current publication-day review retains all access-specific restrictions."
+    },
+    {
+      "place_id": "goose-creek-long-leaf",
+      "status": "open",
+      "checked": "2026-12-15",
+      "checked_at": "2026-12-15T18:33:45.199Z",
+      "official_url": "https://www.ncparks.gov/state-parks/goose-creek-state-park",
+      "discrepancy": false,
+      "note": "Hiking trails listed open. Long Leaf is an easy 1.3-mile loop marked with white diamonds. Follow the signed N.C. 92/Whitepost detour around the Camp Leach Road bridge closure to the visitor-center parking area. December main gates open 8 a.m.–6 p.m., other day-use gates close at 5 p.m. Keep dogs on an attended leash of six feet or less and outside buildings and cabins."
     }
   ],
   "official_hosts": [

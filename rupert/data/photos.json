@@ -616,6 +616,32 @@
         "composition_key": "oxblood-low-frontal-chin-forepaws-symmetry@1"
       },
       "plate_no": 23
+    },
+    {
+      "id": "atlas-plate-be3b7e188ffd",
+      "file": "atlas-plate-be3b7e188ffd",
+      "kind": "plate",
+      "provenance": "editorial",
+      "width": 1122,
+      "height": 1402,
+      "widths": [
+        800,
+        1122
+      ],
+      "alt": "Rupert trots left through golden grass with a twig in his mouth, his mustard collar against a blue field.",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "caption": "TRA Plate No. 024",
+      "source_note": "Original native editorial print generated and visually reviewed 15 December 2026. Independent of the destination.",
+      "generation": {
+        "owner": "2026-W51-tue/flagship",
+        "style_version": "atlas-engraved-3",
+        "created_at": "2026-12-15",
+        "composition_key": "blue-left-stride-twig-grass@1"
+      },
+      "plate_no": 24
     }
   ]
 }

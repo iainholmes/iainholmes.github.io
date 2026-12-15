@@ -905,6 +905,25 @@
       ],
       "headline_condition": "Saturday daylight, after a fresh check",
       "condition_level": "normal"
+    },
+    {
+      "edition_id": "2026-W51-tue",
+      "replaced_at": "2026-12-15T18:33:07.027Z",
+      "conditions": {
+        "kind": "unavailable",
+        "as_of": "2026-12-15T07:07:56-05:00",
+        "checked_at": "2026-12-15T12:07:56.940Z",
+        "summary": "Current weekend forecast unavailable. Check the National Weather Service before leaving; no weather clearance is implied.",
+        "unavailable_reason": "NWS source unavailable (403).",
+        "pivot": {
+          "if": "Weather remains unavailable, thunder, heavy rain, unsafe footing or official closure",
+          "note": "Withhold release and postpone the outing. Do not switch to another exposed trail. Require successful current NWS forecast/alerts and fresh editorial review."
+        },
+        "trail_note": "Current weather unknown; neither safe footing nor a safe weekend window is established. Access restrictions and day-of checks remain mandatory."
+      },
+      "forecast_sources": [],
+      "headline_condition": "Weather unavailable; no approved window",
+      "condition_level": "adverse"
     }
   ]
 }

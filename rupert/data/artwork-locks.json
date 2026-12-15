@@ -209,6 +209,15 @@
         "atlas-plate-6122f997f41a-800.jpg": "7d92f95a3f7bdb75ed6ff2ce0f733747b10b2f103dc93ed30527c498ac56ad2a",
         "atlas-plate-6122f997f41a-1122.jpg": "e342b34ba6caeee1d613ad990f5d4cdedfea8e4c7be72523dbaf7a0a7f928918"
       }
+    },
+    "2026-W51-tue": {
+      "image_id": "atlas-plate-be3b7e188ffd",
+      "association": "e845ecb385ebf2e9ad01c67c250b357826b4f404cd629d2f109cd4d662d4dbd2",
+      "record": "39788e829fab2c49f11b34f975d6eb8cfedc2f22ed2f1fee01085ce9fb90d310",
+      "files": {
+        "atlas-plate-be3b7e188ffd-800.jpg": "5d130bde88367c34d28d17652845d2950d6270ca1dde13336e31676a338b0595",
+        "atlas-plate-be3b7e188ffd-1122.jpg": "f5330e2dc3bbcd2426543bbfe300cbd3955bb6568cbfc1ccc68170b00ef9cb3e"
+      }
     }
   }
 }

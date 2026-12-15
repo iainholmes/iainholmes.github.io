@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "id": "2026-W51-tue",
+  "slot": "tuesday",
+  "status": "published",
+  "published_at": "2026-12-15T13:34:38-05:00",
+  "weekend": {
+    "start": "2026-12-19",
+    "end": "2026-12-20"
+  },
+  "flagship": {
+    "place_id": "goose-creek-long-leaf",
+    "title": "Long Leaf, by the white diamonds",
+    "standfirst": "A short woodland loop in Goose Creek’s northern tract, with an active road detour to plan around.",
+    "why_this_week": "The current official trail table lists Long Leaf as an easy 1.3-mile hiking loop marked by white diamonds. The park map places it in the northern tract near the visitor-center and developed camping area; stay on the public trail rather than crossing pitches or adding Ivey Gut or Palmetto Boardwalk. Give Rupert unhurried sniffing stops on the trail and carry his drinking water. This is a deliberately longer journey for a short walk: the public Chapel Hill reference route is about three hours each way before stops, traffic or the required road detour. The official main-entry notice closes the usual Camp Leach Road approach at Upper Goose Creek bridge and directs visitors via N.C. 92/Whitepost and local detour signs. Do not follow routing onto the closed bridge or invent a shortcut. Saturday’s sunshine makes it the better pick before a chance of evening showers.",
+    "headline_condition": "Sunny Saturday, with a road detour",
+    "condition_level": "normal",
+    "snapshot": {
+      "as_of": "2026-12-15",
+      "route": {
+        "route_id": "goose-creek-long-leaf-route@1",
+        "distance_mi": 1.3,
+        "shape": "loop",
+        "difficulty": "easy",
+        "surface": "Natural woodland surface; roots, leaves and mud possible; white diamonds."
+      },
+      "access": {
+        "name": "Goose Creek State Park — Long Leaf Trail public access, 2190 Camp Leach Road, Washington",
+        "parking": "Reach 2190 Camp Leach Road using the official N.C. 92/Whitepost detour and posted local signs; the normal approach at Upper Goose Creek bridge is closed. Public home GPS 35.4818,-76.9014 identifies the visitor-center/main access, not the closed bridge. Use marked public parking shown beside the visitor center on the park map, then the signed white-diamond Long Leaf loop; avoid reserved campsites. December main gates 8 a.m.–6 p.m.; other day-use gates close one hour earlier (5 p.m.); visitor center 9 a.m.–5 p.m. Leave before dusk and these earlier gates."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          180,
+          200
+        ]
+      },
+      "duration_h": [
+        0.75,
+        1.5
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets inside buildings.",
+        "water": "Carry water and bowl; no swimming, paddling or water contact.",
+        "shade": "Woodland with some open sections.",
+        "watch_for": [
+          "Slippery roots, wet leaves and mud",
+          "Posted closures, road detours and work barriers",
+          "Wildlife and other trail users"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "photo": {
+      "id": "atlas-plate-be3b7e188ffd",
+      "alt": "Rupert trots left through golden grass with a twig in his mouth, his mustard collar against a blue field."
+    },
+    "sources": [
+      {
+        "kind": "park",
+        "label": "Official home information",
+        "url": "https://www.ncparks.gov/state-parks/goose-creek-state-park",
+        "retrieved": "2026-12-15"
+      },
+      {
+        "kind": "park",
+        "label": "Official trails information",
+        "url": "https://www.ncparks.gov/state-parks/goose-creek-state-park/trails",
+        "retrieved": "2026-12-15"
+      },
+      {
+        "kind": "park",
+        "label": "Official news information",
+        "url": "https://www.ncparks.gov/state-parks/goose-creek-state-park/news",
+        "retrieved": "2026-12-15"
+      },
+      {
+        "kind": "park",
+        "label": "Official map information",
+        "url": "https://www.ncparks.gov/maps/goose-creek-state-park-map/open",
+        "retrieved": "2026-12-15"
+      },
+      {
+        "kind": "forecast",
+        "label": "National Weather Service — weekend forecast and active alerts",
+        "url": "https://api.weather.gov/gridpoints/MHX/48,91/forecast",
+        "retrieved": "2026-12-15"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "woodland",
+      "short-walk"
+    ],
+    "experience_id": "goose-creek-long-leaf-walk",
+    "experience_basis": {
+      "activity_id": "leashed-woodland-walk",
+      "feature_id": "goose-creek-long-leaf",
+      "format_id": "marked-loop-with-sniff-stops"
+    },
+    "panels": [
+      {
+        "label": "The named public trail",
+        "text": "1.3 miles, easy, white diamonds. Follow the official map and public route; obey all closure barriers."
+      },
+      {
+        "label": "A little winter sun",
+        "text": "Saturday’s high is near 49°F. Pack a warm layer for the stops and a towel for muddy paws. Sunday brings a slight chance of showers."
+      }
+    ],
+    "qualities": {
+      "activity": "hike",
+      "expected_heat": "unknown"
+    },
+    "artwork": {
+      "image_id": "atlas-plate-be3b7e188ffd",
+      "characters": [
+        "rupert"
+      ],
+      "brief": "Restrained environmental print. Plates 018–023 vary between close portraits and woodland and water settings without a sustained imbalance. A leftward retrieving stride across a low band of dry grass and a large blue field replaces the latest frontal resting crop and seated trail view."
+    }
+  },
+  "local_trail": {
+    "place_id": "goose-creek-long-leaf",
+    "title": "A shorter return",
+    "line": "For a shorter sniff walk, follow the first white diamonds and return the same way.",
+    "snapshot": {
+      "as_of": "2026-12-15",
+      "access": {
+        "name": "Goose Creek State Park — Long Leaf Trail public access, 2190 Camp Leach Road, Washington",
+        "parking": "Reach 2190 Camp Leach Road using the official N.C. 92/Whitepost detour and posted local signs; the normal approach at Upper Goose Creek bridge is closed. Public home GPS 35.4818,-76.9014 identifies the visitor-center/main access, not the closed bridge. Use marked public parking shown beside the visitor center on the park map, then the signed white-diamond Long Leaf loop; avoid reserved campsites. December main gates 8 a.m.–6 p.m.; other day-use gates close one hour earlier (5 p.m.); visitor center 9 a.m.–5 p.m. Leave before dusk and these earlier gates."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          180,
+          200
+        ]
+      },
+      "duration_h": [
+        0.25,
+        0.75
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets inside buildings.",
+        "water": "Carry water and bowl; no swimming, paddling or water contact.",
+        "shade": "Woodland with some open sections.",
+        "watch_for": [
+          "Slippery roots, wet leaves and mud",
+          "Posted closures, road detours and work barriers",
+          "Wildlife and other trail users"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "short-walk"
+    ]
+  },
+  "away_mission": {
+    "place_id": "goose-creek-long-leaf",
+    "title": "The complete named route",
+    "line": "The full public route is conditional on fresh access/weather clearance, footing and energy; add no connections.",
+    "snapshot": {
+      "as_of": "2026-12-15",
+      "route": {
+        "route_id": "goose-creek-long-leaf-route@1",
+        "distance_mi": 1.3,
+        "shape": "loop",
+        "difficulty": "easy",
+        "surface": "Natural woodland surface; roots, leaves and mud possible; white diamonds."
+      },
+      "access": {
+        "name": "Goose Creek State Park — Long Leaf Trail public access, 2190 Camp Leach Road, Washington",
+        "parking": "Reach 2190 Camp Leach Road using the official N.C. 92/Whitepost detour and posted local signs; the normal approach at Upper Goose Creek bridge is closed. Public home GPS 35.4818,-76.9014 identifies the visitor-center/main access, not the closed bridge. Use marked public parking shown beside the visitor center on the park map, then the signed white-diamond Long Leaf loop; avoid reserved campsites. December main gates 8 a.m.–6 p.m.; other day-use gates close one hour earlier (5 p.m.); visitor center 9 a.m.–5 p.m. Leave before dusk and these earlier gates."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          180,
+          200
+        ]
+      },
+      "duration_h": [
+        0.75,
+        1.5
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets inside buildings.",
+        "water": "Carry water and bowl; no swimming, paddling or water contact.",
+        "shade": "Woodland with some open sections.",
+        "watch_for": [
+          "Slippery roots, wet leaves and mud",
+          "Posted closures, road detours and work barriers",
+          "Wildlife and other trail users"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "short-walk"
+    ]
+  },
+  "wildcard": {
+    "place_id": "goose-creek-long-leaf",
+    "title": "Postpone the outing",
+    "line": "Postpone for unavailable weather, thunder, closures or unsafe footing. Another outdoor trail is not shelter.",
+    "snapshot": {
+      "as_of": "2026-12-15",
+      "access": {
+        "name": "Goose Creek State Park — Long Leaf Trail public access, 2190 Camp Leach Road, Washington",
+        "parking": "Reach 2190 Camp Leach Road using the official N.C. 92/Whitepost detour and posted local signs; the normal approach at Upper Goose Creek bridge is closed. Public home GPS 35.4818,-76.9014 identifies the visitor-center/main access, not the closed bridge. Use marked public parking shown beside the visitor center on the park map, then the signed white-diamond Long Leaf loop; avoid reserved campsites. December main gates 8 a.m.–6 p.m.; other day-use gates close one hour earlier (5 p.m.); visitor center 9 a.m.–5 p.m. Leave before dusk and these earlier gates."
+      },
+      "drive": {
+        "from": "chapel-hill-public",
+        "minutes": [
+          180,
+          200
+        ]
+      },
+      "duration_h": [
+        0.25,
+        0.5
+      ],
+      "dog": {
+        "leash": "Attended leash no longer than six feet; no pets inside buildings.",
+        "water": "Carry water and bowl; no swimming, paddling or water contact.",
+        "shade": "Woodland with some open sections.",
+        "watch_for": [
+          "Slippery roots, wet leaves and mud",
+          "Posted closures, road detours and work barriers",
+          "Wildlife and other trail users"
+        ]
+      },
+      "crowd": {
+        "typical_level": null,
+        "low_crowd_window": null,
+        "peak_period": null,
+        "weekend_vs_weekday": null,
+        "foot_traffic": null,
+        "dog_density": null,
+        "attendance": null,
+        "perceived_crowding": null
+      }
+    },
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "experiences": [
+      "short-walk"
+    ]
+  },
+  "mission": {
+    "text": "Let Rupert set the sniffing pace between two white diamonds. Keep him on the trail and on his leash.",
+    "tone": "explore"
+  },
+  "memory_prompt": {
+    "kind": "observation",
+    "text": "Which trail scent made Rupert pause longest?"
+  },
+  "conditions": {
+    "kind": "forecast",
+    "as_of": "2026-12-15T09:48:22-05:00",
+    "checked_at": "2026-12-15T18:33:07.027Z",
+    "source": {
+      "label": "National Weather Service",
+      "url": "https://api.weather.gov/gridpoints/MHX/48,91/forecast",
+      "issued_at": "2026-12-15T14:48:22.000Z",
+      "retrieved_at": "2026-12-15T18:33:07.027Z"
+    },
+    "days": [
+      {
+        "day": "Saturday",
+        "forecast": "Sunny, with a high near 49."
+      },
+      {
+        "day": "Sunday",
+        "forecast": "A slight chance of rain showers. Mostly sunny, with a high near 50."
+      }
+    ],
+    "summary": "Saturday: Sunny, with a high near 49. Sunday: A slight chance of rain showers. Mostly sunny, with a high near 50. Saturday night: A chance of rain showers after 7pm. Partly cloudy, with a low around 32. Chance of precipitation is 30%. Sunday night: A slight chance of rain showers. Partly cloudy, with a low around 36.",
+    "alerts": [],
+    "alerts_checked_at": "2026-12-15T18:33:07.027Z",
+    "pivot": {
+      "if": "Thunder, heavy rain, unsafe footing or a closed approach",
+      "note": "Postpone the walk. Never cross a road barrier or use another exposed trail as shelter."
+    },
+    "trail_note": "Check for slick roots under the leaves. Carry water for Rupert and keep him out of the creek."
+  },
+  "practical": {
+    "best_window": "Saturday, 11 a.m.–1 p.m., after checking the forecast, alerts and road access again. Allow extra time for the signed detour and leave well before the day-use gates close at 5 p.m.",
+    "fees": "Free ordinary day use; camping and reserved facilities excluded.",
+    "bring": [
+      "Water and bowl",
+      "Six-foot leash and waste bags",
+      "Traction shoes",
+      "Official map offline"
+    ],
+    "closures_checked": "2026-12-15",
+    "closures_note": "Hiking trails listed open. Long Leaf is an easy 1.3-mile loop marked with white diamonds. Follow the signed N.C. 92/Whitepost detour around the Camp Leach Road bridge closure to the visitor-center parking area. December main gates open 8 a.m.–6 p.m., other day-use gates close at 5 p.m. Keep dogs on an attended leash of six feet or less and outside buildings and cabins."
+  }
+}
