@@ -842,8 +842,11 @@
     .skip:focus { top: 0; }
     .nav-links { max-width: 850px; }
     .nav-name { white-space: nowrap; }
+    .hero { padding:64px 0 0; }
+    .hero-text { padding-left:8vw; }
     .hero-photo-wrap img { width: min(32vw,380px); height:auto; aspect-ratio:1; }
-    .hero-desc { max-width: 33rem; margin-bottom: 1.6rem; }
+    .hero-desc { max-width: 34rem; margin-bottom: 1.6rem; }
+    .hero-desc + .hero-desc { margin-top:-.65rem; }
     .hero-tagline { font-size: 1.35rem; line-height: 1.35; }
     .hero-eyebrow { line-height: 1.6; }
     .btn { display: inline-block; text-align: center; font-family: inherit; cursor: pointer; }
@@ -854,7 +857,7 @@
     .studies { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.5rem; }
     .studies article { display: flex; flex-direction: column; align-items: start; }
     .studies .btn { margin-top: auto; }
-    .research-item button + button { margin-left: .6rem; }
+    .cv-skills a { color:var(--navy-mid); }
     .advisor-shot { width: 100%; }
     .advisor-shot-label { background: #071932de; padding: .55rem .25rem; }
     .advisor-gallery { margin-bottom: 1.3rem; }
@@ -888,13 +891,13 @@
       .nav-links { display:none; position:absolute; inset:64px 0 auto; margin:0; padding:1rem 6vw; background:var(--paper); max-height:70dvh; overflow:auto; box-shadow:0 15px 25px #142a421c; }
       .menu[aria-expanded=true] + ul { display:block; }
       .nav-links a { display:block; padding:.8rem 0; }
-      .hero-text { padding: 2.5rem 6vw; }
+      .hero-text { padding: 2rem 6vw; }
       .hero-name { font-size:clamp(4rem,10vw,6rem); }
       .hero-cta { gap:.65rem; }
       .btn { padding:.72rem 1rem; font-size:.74rem; }
     }
     @media(max-width:768px) {
-      .hero { padding:64px 0 0; grid-template-columns:minmax(0,1fr); }
+      .hero { grid-template-columns:minmax(0,1fr); }
       .hero-photo-wrap img { width:min(66vw,300px); }
       .hero-panel { padding:2rem 6vw; }
       .contact-grid { grid-template-columns:minmax(0,1fr); }
@@ -959,7 +962,8 @@
   <div class="hero-text">
     <p class="hero-eyebrow">Applied Economics &amp; Quantitative Research</p>
     <h1 class="hero-name">Iain<br><em>Holmes</em></h1>
-    <p class="hero-desc">I study how people respond to environmental risks and how those choices shape the value of natural resources. My work combines applied econometrics and data analysis with experience in economic consulting, regional development and institutional finance.</p>
+    <p class="hero-desc">I’m an M.Sc. Economics candidate at NC State. I use econometrics and data analysis to study environmental policy, natural resource management and economic development.</p>
+    <p class="hero-desc">My background in economic consulting and institutional finance informs how I evaluate evidence and communicate uncertainty.</p>
     <div class="hero-cta">
       <a class="btn btn-primary" href="files/iholmes_resume.pdf?v=20261215" download="Iain_Holmes_Resume.pdf">Résumé (PDF) ↓</a>
       <a class="btn btn-secondary" href="#research">View research</a>
@@ -967,7 +971,7 @@
   </div>
   <div class="hero-panel">
     <div class="hero-photo-wrap"><img src="files/headshot.jpeg" alt="Iain Holmes"></div>
-    <p class="hero-tagline">M.Sc. Economics Candidate<br>North Carolina State University</p>
+    <p class="hero-tagline">North Carolina State University<br>Department of Economics</p>
     <p class="hero-affil">Raleigh, NC · Expected May 2027</p>
   </div>
 </section>
@@ -986,7 +990,7 @@
       <article class="research-item" id="dam">
         <p class="research-type">Completed empirical study · December 2025</p>
         <h3 class="research-title">A Dam Catch-22.3</h3>
-        <p class="research-abstract">How do housing values vary with distance from a dam? Across 747 North Carolina ZIP Code Tabulation Areas (ZCTAs), I estimated a quadratic hedonic model. The fitted curve changes direction at <strong>22.3 miles</strong>. Its slope reaches zero there, but the estimated total amenity value need not be zero.</p>
+        <p class="research-abstract">How do housing values vary with distance from a dam? Across 747 North Carolina ZIP Code Tabulation Areas (ZCTAs), I estimated a quadratic hedonic model. The fitted relationship turns at <strong>22.3 miles</strong>. Its slope reaches zero there, but the estimated total amenity value need not be zero.</p>
         <p class="research-abstract">The control-function instrument addresses potential endogeneity in population density. Dam proximity remains uninstrumented, so I interpret the gradient as an association.</p>
         <a href="files/dam_catch_22.pdf" class="btn btn-secondary" download>Download paper (PDF)</a>
       </article>
