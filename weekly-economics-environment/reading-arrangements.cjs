@@ -53,5 +53,10 @@ module.exports=({row,field,inset,flo,gap,join})=>({...module.exports.authored,
  '2026-12-04-household-energy':({E,O,Q,N,L,A,M})=>E+row('household-energy-incidence',L(),O,'1.45fr','1fr')+field('household-energy-response',A+M()+inset('household-energy-note',N,'76%','left'),'folio')+Q,
  '2026-12-04-urban-trees':({E,O,Q,N,A,X,M})=>flo('urban-tree-value',A,E+O,'left','58%')+row('urban-tree-identification',X(),M(),'1.2fr','1fr')+row('urban-tree-boundary',Q,N,'1.35fr','1fr'),
  '2026-12-04-nitrogen-surplus':({E,O,Q,N,T,A})=>row('nitrogen-opening',E,O,'1.35fr','1fr')+field('nitrogen-history',T()+A,'gatefold')+row('nitrogen-boundary',N,Q,'1fr','1.35fr'),
+ '2026-12-11-climate-risk':({E,O,Q,N,T,D})=>E+flo('climate-risk-transect',T(),D(),'left','57%')+row('climate-risk-design',O,N,'1.35fr','1fr')+inset('climate-risk-boundary',Q,'86%','left'),
+ '2026-12-11-eu-ets-air':({E,O,Q,N,L,D})=>row('ets-opening',E,O,'1.3fr','1fr')+field('ets-co-benefits',L()+D(),'open')+row('ets-incidence',Q,N,'1.35fr','1fr'),
+ '2026-12-11-reliability':({E,O,Q,N,D,M})=>E+row('reliability-instruments',D(),O,'1.4fr','1fr')+inset('reliability-counterfactuals',M(),'88%')+row('reliability-boundary',N,Q,'1fr','1.35fr'),
+ '2026-12-11-coalitions':({E,O,Q,N,M,X})=>row('coalition-opening',E,O,'1.35fr','1fr')+field('coalition-strategy',M()+X(),'gatefold')+row('coalition-effectiveness',N,Q,'1fr','1.35fr'),
+ '2026-12-11-fisheries':({E,O,Q,N,G,L})=>flo('fisheries-thermal-path',G(),E+O,'right','56%')+L()+row('fisheries-projection',Q,N,'1.35fr','1fr'),
 });
 module.exports.authored={};
