@@ -4448,6 +4448,68 @@
         "seed": 3980353715,
         "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"North Carolina district enrollment steps down as charter and remote enrollment rises\"><title>North Carolina district-school enrollment falls to its lowest level since 2004</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-14-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-14-05)\"><path d=\"M55 105V535H745\" stroke=\"#2c241d\" stroke-width=\"20\"/><path d=\"M105 165H285V535H105ZM305 245H485V535H305ZM505 325H685V535H505Z\" fill=\"#1b4a6b\"/><path d=\"M105 125H285M305 205H485M505 285H685\" stroke=\"#7a1f33\" stroke-width=\"25\"/><path d=\"M170 105L170 55M370 185L370 135M570 265L570 215\" stroke=\"#c4452c\" stroke-width=\"20\"/><path d=\"M625 475L680 420L725 465\" fill=\"none\" stroke=\"#1d5f47\" stroke-width=\"24\"/><circle cx=\"725\" cy=\"465\" r=\"18\" fill=\"#c98a12\"/></g></svg>"
       }
+    },
+    "2026-12-15": {
+      "01": {
+        "version": 2,
+        "date": "2026-12-15",
+        "number": "01",
+        "category": "Technology · export controls",
+        "topic": "trade",
+        "title": "Commerce imposes worldwide controls on critical quantum and semiconductor tools",
+        "composition": "quantum-chip-control-gate",
+        "signature": "plate:quantum-chip-control-gate",
+        "seed": 1673221097,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Quantum refrigeration, resonator and chip-design tools converge at a worldwide licensing gate\"><title>Commerce imposes worldwide controls on critical quantum and semiconductor tools</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-15-01\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-15-01)\"><path d=\"M55 105H235V255H55Z\" fill=\"#1b4a6b\"/><path d=\"M55 385H235V535H55Z\" fill=\"#1d5f47\"/><path d=\"M95 155H195M95 205H165M95 435H195M95 485H165\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M235 180H365M235 460H365\" stroke=\"#c98a12\" stroke-width=\"27\"/><path d=\"M365 85H500V555H365Z\" fill=\"#2c241d\"/><path d=\"M410 150H455M410 230H455M410 310H455M410 390H455M410 470H455\" stroke=\"#f4ead7\" stroke-width=\"16\"/><path d=\"M500 320H610\" stroke=\"#c4452c\" stroke-width=\"28\"/><path d=\"M610 145H745V495H610Z\" fill=\"#7a1f33\"/><path d=\"M645 210H710M645 290H710M645 370H695M645 450H710\" stroke=\"#f4ead7\" stroke-width=\"18\"/></g></svg>"
+      },
+      "02": {
+        "version": 2,
+        "date": "2026-12-15",
+        "number": "02",
+        "category": "Climate · seasonal risk",
+        "topic": "climate",
+        "title": "A strong El Niño is likely to persist through early 2027",
+        "composition": "el-nino-seasonal-risk",
+        "signature": "plate:el-nino-seasonal-risk",
+        "seed": 1928565258,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A warm equatorial Pacific signal fans into probabilistic seasonal risk bands\"><title>A strong El Niño is likely to persist through early 2027</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-15-02\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-15-02)\"><path d=\"M55 235Q165 125 275 235T495 235T745 235V405Q635 515 525 405T305 405T85 405T55 405Z\" fill=\"#c4452c\"/><path d=\"M55 320Q165 225 275 320T495 320T745 320\" fill=\"none\" stroke=\"#c98a12\" stroke-width=\"30\"/><path d=\"M120 105V205M275 75V185M430 105V205M585 75V185\" stroke=\"#1b4a6b\" stroke-width=\"21\"/><path d=\"M95 515H705\" stroke=\"#2c241d\" stroke-width=\"22\"/><path d=\"M145 475V555M300 455V555M455 485V555M610 465V555\" stroke=\"#1d5f47\" stroke-width=\"24\"/><circle cx=\"120\" cy=\"175\" r=\"24\" fill=\"#7a1f33\"/><circle cx=\"430\" cy=\"175\" r=\"24\" fill=\"#7a1f33\"/></g></svg>"
+      },
+      "03": {
+        "version": 2,
+        "date": "2026-12-15",
+        "number": "03",
+        "category": "U.S. economy · financial stability",
+        "topic": "finance",
+        "title": "FSOC shifts nonbank oversight toward activities and cost-benefit analysis",
+        "composition": "nonbank-risk-perimeter",
+        "signature": "plate:nonbank-risk-perimeter",
+        "seed": 2266729826,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Market-wide activities sit inside a perimeter while one nonbank firm approaches a designation gate\"><title>FSOC shifts nonbank oversight toward activities and cost-benefit analysis</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-15-03\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-15-03)\"><circle cx=\"265\" cy=\"320\" r=\"190\" fill=\"none\" stroke=\"#1b4a6b\" stroke-width=\"28\"/><path d=\"M125 245H405M125 320H405M125 395H405\" stroke=\"#c98a12\" stroke-width=\"22\"/><circle cx=\"205\" cy=\"245\" r=\"30\" fill=\"#1d5f47\"/><circle cx=\"315\" cy=\"320\" r=\"30\" fill=\"#7a1f33\"/><circle cx=\"230\" cy=\"395\" r=\"30\" fill=\"#c4452c\"/><path d=\"M455 320H555\" stroke=\"#2c241d\" stroke-width=\"29\" stroke-dasharray=\"23 15\"/><path d=\"M555 95H675V545H555Z\" fill=\"#2c241d\"/><path d=\"M595 165H635M595 245H635M595 325H635M595 405H635M595 485H635\" stroke=\"#f4ead7\" stroke-width=\"16\"/><path d=\"M675 320H745\" stroke=\"#c4452c\" stroke-width=\"29\"/></g></svg>"
+      },
+      "04": {
+        "version": 2,
+        "date": "2026-12-15",
+        "number": "04",
+        "category": "U.S. policy · agriculture and nutrition",
+        "topic": "government",
+        "title": "Senate opens debate on a five-year farm bill after an 83-6 vote",
+        "composition": "farm-bill-policy-branches",
+        "signature": "plate:farm-bill-policy-branches",
+        "seed": 4274563532,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A bipartisan Senate tally opens into agriculture, nutrition, conservation and fuel policy branches\"><title>Senate opens debate on a five-year farm bill after an 83-6 vote</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-15-04\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-15-04)\"><path d=\"M55 105H285V535H55Z\" fill=\"#2c241d\"/><path d=\"M95 165H245M95 240H245M95 315H205M95 390H245\" stroke=\"#f4ead7\" stroke-width=\"18\"/><circle cx=\"225\" cy=\"470\" r=\"38\" fill=\"#c98a12\"/><path d=\"M285 320H405\" stroke=\"#c4452c\" stroke-width=\"30\"/><circle cx=\"445\" cy=\"320\" r=\"48\" fill=\"#7a1f33\"/><path d=\"M493 280L565 145H745M493 305H745M493 340L565 495H745\" fill=\"none\" stroke=\"#1b4a6b\" stroke-width=\"27\"/><path d=\"M610 105H745V215H610Z\" fill=\"#1d5f47\"/><path d=\"M610 250H745V360H610Z\" fill=\"#c98a12\"/><path d=\"M610 395H745V535H610Z\" fill=\"#7c5a3e\"/></g></svg>"
+      },
+      "05": {
+        "version": 2,
+        "date": "2026-12-15",
+        "number": "05",
+        "category": "North Carolina · clean-energy employment",
+        "topic": "labor",
+        "title": "North Carolina clean-energy employment falls while grid and storage jobs grow",
+        "composition": "nc-clean-jobs-divergence",
+        "signature": "plate:nc-clean-jobs-divergence",
+        "seed": 1713771799,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"North Carolina clean-energy employment splits between a declining total and growing grid and storage work\"><title>North Carolina clean-energy employment falls while grid and storage jobs grow</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-15-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-15-05)\"><path d=\"M55 105V535H745\" stroke=\"#2c241d\" stroke-width=\"20\"/><path d=\"M110 165H255V535H110Z\" fill=\"#1b4a6b\"/><path d=\"M320 250H465V535H320Z\" fill=\"#7a1f33\"/><path d=\"M530 335H675V535H530Z\" fill=\"#1d5f47\"/><path d=\"M110 125H255\" stroke=\"#c4452c\" stroke-width=\"25\"/><path d=\"M392 215L392 140M355 175L392 140L429 175\" fill=\"none\" stroke=\"#c98a12\" stroke-width=\"20\"/><path d=\"M602 300L602 225M565 260L602 225L639 260\" fill=\"none\" stroke=\"#c98a12\" stroke-width=\"20\"/><path d=\"M145 235H220M145 310H220M355 330H430M565 415H640\" stroke=\"#f4ead7\" stroke-width=\"17\"/></g></svg>"
+      }
     }
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.FieldBriefArtworkArchive=archive;})(typeof window==='object'?window:{});

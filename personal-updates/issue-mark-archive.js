@@ -3458,5 +3458,48 @@
       "recentWindow": 3
     },
     "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 075: Cyber exposure / capacity &amp; comparison\"><title>Field Brief · 075 · Cyber exposure / capacity &amp; comparison</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 115) scale(3.15)\"><path d=\"M5 57H95V68H5ZM16 68V96M84 68V96\" fill=\"#221a14\" stroke=\"#221a14\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"22\" r=\"16\" fill=\"#8a2a36\"/><path d=\"M31 54V44Q50 29 69 44V54Z\" fill=\"#c5ad88\"/></g><g transform=\"translate(412 365) scale(1.2)\"><circle cx=\"50\" cy=\"50\" r=\"38\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><path d=\"M50 12V88M12 50H88\" stroke=\"#c5ad88\" stroke-width=\"7\"/><circle cx=\"50\" cy=\"50\" r=\"13\" fill=\"#8a2a36\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 075 / 2026-12-14</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Cyber exposure / capacity &amp; comparison</text></g></svg>"
+  },
+  "fb:2026-12-15": {
+    "key": "fb",
+    "date": "2026-12-15",
+    "no": "076",
+    "identity": "Field Brief",
+    "theme": "complements",
+    "framing": "Commerce controls critical quantum and chip-making tools, a strong El Niño extends seasonal risk, FSOC raises the process for nonbank oversight, the Senate opens farm-bill debate and North Carolina clean-energy employment divides by sector. Policy is moving from broad objectives to implementation choices The five developments span unrelated systems, but each turns a broad concern into an operational choice: which technologies require export licences, how a seasonal forecast should change preparation, when nonbank risk warrants firm-level supervision, whether a negotiated farm bill can clear the Senate and how North Carolina should respond to uneven energy-workforce change. The trade-offs differ. Security controls can fragment supply chains, climate preparation must preserve uncertainty, financial oversight balances process against speed, farm policy joins constituencies with different priorities, and workforce totals can conceal growth and contraction within the same transition.",
+    "version": 6,
+    "subject": "labor",
+    "composition": "spread-facing-measures-unfilled-station-power-junction",
+    "signature": "issue:spread-facing-measures-unfilled-station-power-junction",
+    "phrase": "Technology controls / contrasting scales",
+    "seed": 69248270,
+    "geometry": "<g transform=\"translate(60 175) scale(2.4)\"><path d=\"M8 48H92V62H8ZM20 62V96M80 62V96\" fill=\"$ink\" stroke=\"$ink\" stroke-width=\"7\"/><path d=\"M34 42V7H68V42\" fill=\"none\" stroke=\"$accent\" stroke-width=\"9\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M45 3H57V98H45ZM5 34H97V46H5Z\" fill=\"$ink\"/><circle cx=\"51\" cy=\"40\" r=\"22\" fill=\"$accent\"/><path d=\"M51 56V84H93\" fill=\"none\" stroke=\"$support\" stroke-width=\"10\"/></g><path d=\"M315 100V500\" stroke=\"$support\" stroke-width=\"5\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "labor",
+        "storyNumbers": [
+          "05"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "01",
+          "05"
+        ],
+        "score": 14
+      },
+      {
+        "concept": "risk",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 75,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 076: Technology controls / contrasting scales\"><title>Field Brief · 076 · Technology controls / contrasting scales</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(60 175) scale(2.4)\"><path d=\"M8 48H92V62H8ZM20 62V96M80 62V96\" fill=\"#221a14\" stroke=\"#221a14\" stroke-width=\"7\"/><path d=\"M34 42V7H68V42\" fill=\"none\" stroke=\"#8a2a36\" stroke-width=\"9\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M45 3H57V98H45ZM5 34H97V46H5Z\" fill=\"#221a14\"/><circle cx=\"51\" cy=\"40\" r=\"22\" fill=\"#8a2a36\"/><path d=\"M51 56V84H93\" fill=\"none\" stroke=\"#c5ad88\" stroke-width=\"10\"/></g><path d=\"M315 100V500\" stroke=\"#c5ad88\" stroke-width=\"5\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 076 / 2026-12-15</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Technology controls / contrasting scales</text></g></svg>"
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.PeriodicalsMarkArchive=archive;})(typeof window==='object'?window:{});
