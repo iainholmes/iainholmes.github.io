@@ -178,14 +178,14 @@
        HERO
        ============================================ */
     .hero {
-      min-height: 70vh;
+      min-height: 0;
       display: grid;
       grid-template-columns: 1fr 1fr;
       padding-top: 64px;
     }
     .hero-text {
       display: flex; flex-direction: column; justify-content: center;
-      padding: 4rem 6vw 4rem 8vw;
+      padding: 2.5rem 5vw 2.5rem 6vw;
       border-right: 1px solid var(--rule);
     }
     .hero-eyebrow {
@@ -308,7 +308,7 @@
       color: var(--navy-mid);
     }
 
-    section { padding: 6rem 8vw; }
+    section { padding: clamp(2.5rem, 4vw, 4rem) max(6vw, (100% - 1220px) / 2); }
     section + section { border-top: 1px solid var(--rule); }
 
     .section-label {
@@ -327,7 +327,7 @@
       font-size: clamp(1.8rem, 3vw, 2.6rem);
       font-weight: 500;
       line-height: 1.2;
-      margin-bottom: 3rem;
+      margin-bottom: 1.65rem;
       color: var(--ink);
       display: inline-block;
       padding-bottom: 0.5rem;
@@ -427,12 +427,12 @@
     /* #tools intentionally inherits paper background to alternate
        between #research (faint) above and #experience-research (faint) below. */
 
-    .research-list { display: flex; flex-direction: column; gap: 2rem; }
+    .research-list { display: flex; flex-direction: column; gap: 1.25rem; }
     .research-item {
       background: var(--paper);
       border: 1px solid var(--navy-light);
       border-top: 3px solid var(--navy);
-      padding: 2rem;
+      padding: clamp(1.25rem, 2vw, 1.75rem);
       border-radius: 2px;
       transition: box-shadow 0.2s, transform 0.2s;
     }
@@ -716,8 +716,8 @@
 
     .contact-grid {
       display: grid;
-      grid-template-columns: 1fr 1.4fr 1.4fr;
-      gap: 3.5rem;
+      grid-template-columns: repeat(2,minmax(0,1fr));
+      gap: 1.25rem 2rem;
       align-items: start;
     }
     .contact-col-label {
@@ -843,14 +843,14 @@
     .nav-links { max-width: 850px; }
     .nav-name { white-space: nowrap; }
     .hero { padding:64px 0 0; }
-    .hero-text { padding-left:8vw; }
+    .hero-text { padding-left:max(6vw, (100vw - 1220px) / 2); }
     .hero-photo-wrap img { width: min(32vw,380px); height:auto; aspect-ratio:1; }
     .hero-desc { max-width: 34rem; margin-bottom: 1.6rem; }
     .hero-desc + .hero-desc { margin-top:-.65rem; }
     .hero-tagline { font-size: 1.35rem; line-height: 1.35; }
     .hero-eyebrow { line-height: 1.6; }
     .btn { display: inline-block; text-align: center; font-family: inherit; cursor: pointer; }
-    .research-abstract, .cv-entry-bullets li { font-size: .96rem; max-width: 78ch; }
+    .research-abstract, .cv-entry-bullets li { font-size: .96rem; max-width: none; text-wrap: pretty; }
     .research-title { line-height: 1.16; font-size:1.8rem; }
     .advisor-card-econometric .research-type, .advisor-card-quant .research-type { margin-right:3rem; }
     .research-item a:not(.btn), .cv-main a, .about-body a { color: var(--navy-mid); text-underline-offset: .2em; }
@@ -861,7 +861,25 @@
     .advisor-shot { width: 100%; }
     .advisor-shot-label { background: #071932de; padding: .55rem .25rem; }
     .advisor-gallery { margin-bottom: 1.3rem; }
-    .cv-layout { gap: 3rem; }
+    .cv-layout { grid-template-columns:minmax(0, 1.55fr) minmax(0, 1fr); gap: 2rem; }
+    .cv-entry { margin-bottom: 1rem; }
+    .cv-main article:last-child, .cv-skills p:last-child { margin-bottom:0; }
+    .earlier { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin-top:1.5rem; }
+    .earlier h3 { grid-column:1/-1; margin:0; }
+    .earlier article { margin:0; }
+    .research-title, .section-title, .cv-entry-title { text-wrap:balance; }
+    .research-abstract strong { color:var(--navy); }
+    .contact-grid > div:first-child { grid-column:1/-1; }
+    @media(min-width:901px) {
+      #tools .research-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); }
+      #tools .research-item { display:flex; flex-direction:column; align-items:flex-start; }
+      #tools .advisor-gallery { grid-template-columns:1fr 1fr; width:100%; margin-top:auto; }
+      #tools .hero-cta { gap:.6rem; }
+      #tools .btn { padding:.75rem .9rem; font-size:.74rem; }
+      #research .research-list > article:first-child { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); column-gap:2rem; align-items:start; justify-items:start; }
+      #research .research-list > article :is(.research-type,h3) { grid-column:1/-1; }
+      #research .research-list > article:first-child button { grid-column:1/-1; }
+    }
     .cv-entry-header { gap: .35rem; }
     .cv-entry-date { color: #485d73; white-space: normal; }
     .cv-skills p { color: var(--ink-mid); font-size: .94rem; margin-bottom: 1rem; }
@@ -880,12 +898,9 @@
     .pager { margin:1rem 0 0; }
     [hidden] { display:none !important; }
     .menu { display:none; }
-    @media(max-width:1050px) {
-      .contact-grid { grid-template-columns: 1fr 1fr; gap:2rem; }
-      .contact-grid > div:first-child { grid-column:1/-1; }
-    }
+
     @media(max-width:900px) {
-      .studies,.about-grid,.cv-layout { grid-template-columns: minmax(0,1fr); gap:1.5rem; }
+      .studies,.about-grid,.cv-layout,.earlier { grid-template-columns: minmax(0,1fr); gap:1.5rem; }
       nav { height:64px; flex-wrap:nowrap; }
       .menu { display:block; padding:.55rem 1rem; }
       .nav-links { display:none; position:absolute; inset:64px 0 auto; margin:0; padding:1rem 6vw; background:var(--paper); max-height:70dvh; overflow:auto; box-shadow:0 15px 25px #142a421c; }
@@ -909,7 +924,7 @@
       .cv-entry { padding:1rem; }
       .tool-logo { width:34px; height:34px; right:1rem; top:1rem; }
       .edu-block .edu-content { max-width:85%; }
-      section { padding:3rem 6vw; }
+      section { padding:2rem 5vw; }
       footer { flex-wrap:wrap; gap:.6rem; }
     }
     @media(prefers-reduced-motion:reduce) {
@@ -951,8 +966,8 @@
     <li><a href="#research">Research</a></li>
     <li><a href="#tools">Projects</a></li>
     <li><a href="#experience-research">Experience</a></li>
-    <li><a href="#about">Education</a></li>
     <li><a href="#skills">Skills</a></li>
+    <li><a href="#about">Education</a></li>
     <li><a href="#contact">Contact</a></li>
     <li><a href="files/iholmes_resume.pdf?v=20261215" download="Iain_Holmes_Resume.pdf">Résumé ↓</a></li>
   </ul>
@@ -990,16 +1005,16 @@
       <article class="research-item" id="dam">
         <p class="research-type">Completed empirical study · December 2025</p>
         <h3 class="research-title">A Dam Catch-22.3</h3>
-        <p class="research-abstract">How do housing values vary with distance from a dam? Across 747 North Carolina ZIP Code Tabulation Areas (ZCTAs), I estimated a quadratic hedonic model. The fitted relationship turns at <strong>22.3 miles</strong>. Its slope reaches zero there, but the estimated total amenity value need not be zero.</p>
+        <p class="research-abstract">How do housing values vary with distance from a dam? Across 747 North Carolina ZIP Code Tabulation Areas (ZCTAs), I estimated a quadratic hedonic model. The fitted curve has a turning point at <strong>22.3 miles</strong>. At that distance the slope reaches zero. The model does not establish where amenity value disappears.</p>
         <p class="research-abstract">The control-function instrument addresses potential endogeneity in population density. Dam proximity remains uninstrumented, so I interpret the gradient as an association.</p>
         <a href="files/dam_catch_22.pdf" class="btn btn-secondary" download>Download paper (PDF)</a>
       </article>
       <article class="research-item" id="clean-energy">
         <p class="research-type">Applied research · EDPNC · Summer 2026</p>
         <h3 class="research-title">North Carolina’s clean-energy supply chain</h3>
-        <p class="research-abstract">I used Python and the Bureau of Labor Statistics’ Quarterly Census of Employment and Wages (2023–24) to compare North Carolina with five Southeastern peers. North Carolina’s composite location quotient of <strong>1.65</strong> across five core sectors ranked first among the six states.</p>
-        <p class="research-abstract">Location quotients compare industry shares of employment. These descriptive benchmarks alone cannot establish statistical significance, lasting specialization or lower procurement costs.</p>
-        <a class="btn btn-secondary" href="https://edpnc.com/resources/publications/clean-energy-white-paper/">EDPNC white paper ↗</a>
+        <p class="research-abstract">I wrote the analysis and executive summary that EDPNC used as source material for its <a href="https://edpnc.com/resources/publications/clean-energy-white-paper/">clean-energy white paper ↗</a>. Using Python and 2023–24 BLS QCEW data, I compared employment in 15 industries across North Carolina and five Southeastern peers.</p>
+        <p class="research-abstract">North Carolina ranked first with a mean location quotient of <strong>1.65</strong> across five core sectors. This measure describes relative employment concentration. It cannot establish statistical significance, long-term stability or procurement savings.</p>
+        <a class="btn btn-primary" href="files/edpnc_clean_energy_exec_summary.pdf" download="Iain_Holmes_EDPNC_Executive_Summary.pdf">Executive summary (PDF) ↓</a>
       </article>
     </div>
     <article class="research-item">
@@ -1079,7 +1094,7 @@
         </div>
         <p class="cv-entry-sub">Research Intern</p>
         <ul class="cv-entry-bullets">
-          <li>Wrote the <a href="#clean-energy">supply-chain analysis</a> and executive summary that EDPNC adopted as source material for its clean-energy white paper.</li>
+          <li>Benchmarked <a href="#clean-energy">clean-energy supply chains</a> across six states for EDPNC’s research team.</li>
           <li>Compiled regional labor, tax incentive and infrastructure data for business recruitment and proposals.</li>
         </ul>
       </article>
@@ -1114,6 +1129,21 @@
           <li>Reviewed natural resource damage cases for Richard Dunford and updated regression analyses for litigation support.</li>
         </ul>
       </article>
+    </div>
+    <aside class="cv-skills" id="skills">
+      <h3>Applied skills</h3>
+      <p><strong>Python · Regional economics</strong>Calculated employment shares and location quotients from BLS industry data for EDPNC.</p>
+      <p><strong>Stata &amp; Analytica · Environmental modeling</strong>Simulated the ecological effects of power plant water use at Veritas.</p>
+      <p><strong>Survey design · Nonmarket valuation</strong>Developed choice questions and branching logic for stated-preference research. Survey tools include Alchemer and User Interviews.</p>
+      <p><strong>Financial analytics</strong>Advanced Excel and Alteryx for financial models, fund performance and quarterly reporting.</p>
+      <h3>Graduate projects &amp; methods</h3>
+      <p><strong>R · Statistical learning</strong>Compared logistic regression, elastic net, generalized additive models, random forests and boosting for Premier League forecasts using expanding training windows and a held-out season.</p>
+      <p><strong>Applied econometrics</strong>Hedonic pricing and control functions in the <a href="#dam">dam study</a>. Coursework includes discrete choice, panel methods and count models.</p>
+      <h3>Additional training</h3>
+      <p>SQL for querying data and QGIS for geospatial analysis. Development environments include JupyterLab and VS Code.</p>
+    </aside>
+  </div>
+  <div class="earlier">
       <h3 id="experience-industry" class="cv-section-head">Institutional finance &amp; policy research</h3>
       <article class="cv-entry">
         <div class="cv-entry-header">
@@ -1155,19 +1185,6 @@
           <li>Worked with utility executives to forecast infrastructure restoration after gas explosions. The forecasts informed constituent town halls.</li>
         </ul>
       </article>
-    </div>
-    <aside class="cv-skills" id="skills">
-      <h3>Applied skills</h3>
-      <p><strong>Python · Regional economics</strong>Calculated employment shares and location quotients from BLS industry data for EDPNC.</p>
-      <p><strong>Stata &amp; Analytica · Environmental modeling</strong>Simulated the ecological effects of power plant water use at Veritas.</p>
-      <p><strong>Survey design · Nonmarket valuation</strong>Developed choice questions and branching logic for stated-preference research. Survey tools include Alchemer and User Interviews.</p>
-      <p><strong>Financial analytics</strong>Advanced Excel and Alteryx for financial models, fund performance and quarterly reporting.</p>
-      <h3>Graduate projects &amp; methods</h3>
-      <p><strong>R · Statistical learning</strong>Compared logistic regression, elastic net, generalized additive models, random forests and boosting for Premier League forecasts using expanding training windows and a held-out season.</p>
-      <p><strong>Applied econometrics</strong>Hedonic pricing and control functions in the <a href="#dam">dam study</a>. Coursework includes discrete choice, panel methods and count models.</p>
-      <h3>Additional training</h3>
-      <p>SQL for querying data and QGIS for geospatial analysis. Development environments include JupyterLab and VS Code.</p>
-    </aside>
   </div>
 </section>
 <section id="about">
