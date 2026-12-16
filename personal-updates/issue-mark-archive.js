@@ -3517,5 +3517,52 @@
     "framing": "Risk is priced through the capacity to adjust. Physical exposure becomes economic incidence through migration, portfolio ownership, electricity dispatch, capacity investment, strategic leakage, biological tolerance and management. The common policy question is which margin an instrument moves, who can use it and what it shifts elsewhere.",
     "geometry": "<path d=\"M55 455Q135 355 215 420T375 390T545 425\" fill=\"none\" stroke=\"$ink\" stroke-width=\"12\"/><path d=\"M55 485Q135 385 215 450T375 420T545 455\" fill=\"none\" stroke=\"$support\" stroke-width=\"8\"/><path d=\"M100 115V470M200 115V470M300 115V470M400 115V470M500 115V470\" stroke=\"$accent\" stroke-width=\"5\" stroke-dasharray=\"10 9\"/><path d=\"M75 235C155 175 235 275 315 215S465 175 535 240\" fill=\"none\" stroke=\"$support\" stroke-width=\"20\"/><g fill=\"$ink\"><circle cx=\"75\" cy=\"235\" r=\"16\"/><circle cx=\"190\" cy=\"230\" r=\"16\"/><circle cx=\"315\" cy=\"215\" r=\"16\"/><circle cx=\"430\" cy=\"205\" r=\"16\"/><circle cx=\"535\" cy=\"240\" r=\"16\"/></g>",
     "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Loblolly &amp; Logit, issue 012: Risk follows the margin\"><title>Loblolly &amp; Logit · 012 · Risk follows the margin</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f3f0e6\"/><g><g fill=\"none\" stroke=\"#1f4a3b\" opacity=\".16\"><path d=\"M-20 460Q150 290 300 440T620 410M-20 480Q150 310 300 460T620 430M-20 500Q150 330 300 480T620 450M-20 520Q150 350 300 500T620 470\"/></g><path d=\"M55 455Q135 355 215 420T375 390T545 425\" fill=\"none\" stroke=\"#1f4a3b\" stroke-width=\"12\"/><path d=\"M55 485Q135 385 215 450T375 420T545 455\" fill=\"none\" stroke=\"#e3b456\" stroke-width=\"8\"/><path d=\"M100 115V470M200 115V470M300 115V470M400 115V470M500 115V470\" stroke=\"#b4532e\" stroke-width=\"5\" stroke-dasharray=\"10 9\"/><path d=\"M75 235C155 175 235 275 315 215S465 175 535 240\" fill=\"none\" stroke=\"#e3b456\" stroke-width=\"20\"/><g fill=\"#1f4a3b\"><circle cx=\"75\" cy=\"235\" r=\"16\"/><circle cx=\"190\" cy=\"230\" r=\"16\"/><circle cx=\"315\" cy=\"215\" r=\"16\"/><circle cx=\"430\" cy=\"205\" r=\"16\"/><circle cx=\"535\" cy=\"240\" r=\"16\"/></g></g><path d=\"M42 570H558\" stroke=\"#1f4a3b\" stroke-width=\"2\"/><g fill=\"#1f4a3b\"><text x=\"42\" y=\"634\" font-family=\"Ectros,Georgia,serif\" font-size=\"43\">Loblolly &amp; Logit</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 012 / 2026-12-11</text><text x=\"42\" y=\"740\" font-family=\"Ectros,Georgia,serif\" font-size=\"26\">Risk follows the margin</text></g></svg>"
+  },
+  "fb:2026-12-16": {
+    "key": "fb",
+    "date": "2026-12-16",
+    "no": "077",
+    "identity": "Field Brief",
+    "theme": "change",
+    "framing": "Commerce examines battery-import security, a global temperature analysis maps unequal heat exposure, producer prices split between energy and services, a House health package moves to the Senate and Airbus expands A350 composites production in Kinston. These developments do not reduce to one policy story The five items concern different systems: strategic technology sourcing, climate exposure, inflation measurement, Medicare administration and regional manufacturing. Their common value is practical rather than thematic—each changes the evidence or decision set facing public officials, firms and households. The distinctions matter. An investigation is not a tariff, a relative U.S. heat advantage is not immunity, a negative headline price reading is not broad disinflation, a House vote is not enactment, and a jobs announcement is not employment until the performance commitments are met.",
+    "version": 6,
+    "subject": "risk",
+    "composition": "spread-long-section-exposure-field-confidence-band",
+    "signature": "issue:spread-long-section-exposure-field-confidence-band",
+    "phrase": "Battery imports / commitments & use",
+    "seed": 1041431855,
+    "geometry": "<g transform=\"translate(70 110) scale(1.75)\"><circle cx=\"50\" cy=\"50\" r=\"43\" fill=\"none\" stroke=\"$ink\" stroke-width=\"10\"/><path d=\"M16 20L81 85M8 45L56 93M42 8L93 59\" stroke=\"$support\" stroke-width=\"6\"/><circle cx=\"51\" cy=\"49\" r=\"14\" fill=\"$accent\"/></g><g transform=\"translate(265 270) scale(2.75)\"><path d=\"M8 65Q30 35 50 50T92 30V70Q72 88 50 72T8 88Z\" fill=\"$support\"/><path d=\"M8 77Q30 47 50 61T92 42\" fill=\"none\" stroke=\"$ink\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"61\" r=\"9\" fill=\"$accent\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "risk",
+        "storyNumbers": [
+          "02"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [
+          "03"
+        ],
+        "score": 15
+      },
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "labor",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 76,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 077: Battery imports / commitments &amp; use\"><title>Field Brief · 077 · Battery imports / commitments &amp; use</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(70 110) scale(1.75)\"><circle cx=\"50\" cy=\"50\" r=\"43\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"10\"/><path d=\"M16 20L81 85M8 45L56 93M42 8L93 59\" stroke=\"#c5ad88\" stroke-width=\"6\"/><circle cx=\"51\" cy=\"49\" r=\"14\" fill=\"#8a2a36\"/></g><g transform=\"translate(265 270) scale(2.75)\"><path d=\"M8 65Q30 35 50 50T92 30V70Q72 88 50 72T8 88Z\" fill=\"#c5ad88\"/><path d=\"M8 77Q30 47 50 61T92 42\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"61\" r=\"9\" fill=\"#8a2a36\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 077 / 2026-12-16</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Battery imports / commitments &amp; use</text></g></svg>"
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.PeriodicalsMarkArchive=archive;})(typeof window==='object'?window:{});

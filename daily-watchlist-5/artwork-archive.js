@@ -4510,6 +4510,68 @@
         "seed": 1713771799,
         "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"North Carolina clean-energy employment splits between a declining total and growing grid and storage work\"><title>North Carolina clean-energy employment falls while grid and storage jobs grow</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-15-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-15-05)\"><path d=\"M55 105V535H745\" stroke=\"#2c241d\" stroke-width=\"20\"/><path d=\"M110 165H255V535H110Z\" fill=\"#1b4a6b\"/><path d=\"M320 250H465V535H320Z\" fill=\"#7a1f33\"/><path d=\"M530 335H675V535H530Z\" fill=\"#1d5f47\"/><path d=\"M110 125H255\" stroke=\"#c4452c\" stroke-width=\"25\"/><path d=\"M392 215L392 140M355 175L392 140L429 175\" fill=\"none\" stroke=\"#c98a12\" stroke-width=\"20\"/><path d=\"M602 300L602 225M565 260L602 225L639 260\" fill=\"none\" stroke=\"#c98a12\" stroke-width=\"20\"/><path d=\"M145 235H220M145 310H220M355 330H430M565 415H640\" stroke=\"#f4ead7\" stroke-width=\"17\"/></g></svg>"
       }
+    },
+    "2026-12-16": {
+      "01": {
+        "version": 2,
+        "date": "2026-12-16",
+        "number": "01",
+        "category": "Technology · batteries and trade",
+        "topic": "trade",
+        "title": "Commerce opens a national-security investigation into battery imports",
+        "composition": "battery-section232-gate",
+        "signature": "plate:battery-section232-gate",
+        "seed": 2898733245,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Battery cells, grid storage and power conversion equipment converge at a Section 232 import gate\"><title>Commerce opens a national-security investigation into battery imports</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-16-01\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-16-01)\"><path d=\"M55 105H235V255H55Z\" fill=\"#1b4a6b\"/><path d=\"M55 385H235V535H55Z\" fill=\"#1d5f47\"/><path d=\"M95 155H195M95 205H165M95 435H195M95 485H165\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M235 180H355M235 460H355\" stroke=\"#c98a12\" stroke-width=\"28\"/><path d=\"M355 85H500V555H355Z\" fill=\"#2c241d\"/><path d=\"M400 150H455M400 230H455M400 310H455M400 390H455M400 470H455\" stroke=\"#f4ead7\" stroke-width=\"16\"/><path d=\"M500 320H605\" stroke=\"#c4452c\" stroke-width=\"30\"/><path d=\"M605 145H745V495H605Z\" fill=\"#7a1f33\"/><path d=\"M645 205H705M645 285H705M645 365H695M645 445H705\" stroke=\"#f4ead7\" stroke-width=\"18\"/><circle cx=\"300\" cy=\"320\" r=\"28\" fill=\"#7c5a3e\"/></g></svg>"
+      },
+      "02": {
+        "version": 2,
+        "date": "2026-12-16",
+        "number": "02",
+        "category": "Climate · heat exposure",
+        "topic": "heat",
+        "title": "Global heat waves expand while most Americans remain comparatively sheltered",
+        "composition": "global-heat-access-divide",
+        "signature": "plate:global-heat-access-divide",
+        "seed": 2775847009,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A broad global heat field divides between exposed ground and a smaller cooled shelter\"><title>Global heat waves expand while most Americans remain comparatively sheltered</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-16-02\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-16-02)\"><path d=\"M55 105H745V535H55Z\" fill=\"#7a1f33\"/><path d=\"M55 190Q225 105 395 190T745 190M55 310Q225 225 395 310T745 310M55 430Q225 345 395 430T745 430\" fill=\"none\" stroke=\"#c98a12\" stroke-width=\"40\"/><path d=\"M105 385L245 275L385 385Z\" fill=\"#1b4a6b\"/><path d=\"M135 385V520M355 385V520\" stroke=\"#2c241d\" stroke-width=\"22\"/><g fill=\"#f4ead7\"><circle cx=\"215\" cy=\"420\" r=\"25\"/><path d=\"M180 520V462Q215 435 250 462V520Z\"/></g><g fill=\"#2c241d\"><circle cx=\"565\" cy=\"315\" r=\"28\"/><path d=\"M525 505V385Q565 345 605 385V505Z\"/></g></g></svg>"
+      },
+      "03": {
+        "version": 2,
+        "date": "2026-12-16",
+        "number": "03",
+        "category": "U.S. economy · inflation",
+        "topic": "research",
+        "title": "Producer prices fall on gasoline even as underlying inflation stays firm",
+        "composition": "ppi-energy-services-split",
+        "signature": "plate:ppi-energy-services-split",
+        "seed": 500462328,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A falling energy price channel diverges from rising services and core producer-price channels\"><title>Producer prices fall on gasoline even as underlying inflation stays firm</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-16-03\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-16-03)\"><path d=\"M55 105H255V535H55Z\" fill=\"#1b4a6b\"/><path d=\"M95 175H215M95 250H215M95 325H175M95 400H215\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M255 320H365\" stroke=\"#2c241d\" stroke-width=\"29\"/><circle cx=\"405\" cy=\"320\" r=\"48\" fill=\"#c98a12\"/><path d=\"M453 285L555 155H745M453 355L555 485H745\" fill=\"none\" stroke=\"#c4452c\" stroke-width=\"29\"/><path d=\"M555 95H705V225H555Z\" fill=\"#1d5f47\"/><path d=\"M555 415H705V545H555Z\" fill=\"#7a1f33\"/><path d=\"M595 125V195M635 145V195M675 165V195\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M595 505L635 465L675 505\" fill=\"none\" stroke=\"#f4ead7\" stroke-width=\"18\"/></g></svg>"
+      },
+      "04": {
+        "version": 2,
+        "date": "2026-12-16",
+        "number": "04",
+        "category": "U.S. policy · Medicare",
+        "topic": "government",
+        "title": "House health package moves Medicare payment and prior authorization changes to the Senate",
+        "composition": "medicare-authorization-path",
+        "signature": "plate:medicare-authorization-path",
+        "seed": 3725540224,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A Medicare payment ledger passes through an electronic prior-authorization route to patient care\"><title>House health package moves Medicare payment and prior authorization changes to the Senate</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-16-04\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-16-04)\"><path d=\"M55 95H275V545H55Z\" fill=\"#1b4a6b\"/><path d=\"M95 165H235M95 245H235M95 325H195M95 405H235\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M275 320H390\" stroke=\"#c98a12\" stroke-width=\"30\"/><path d=\"M390 120H535V520H390Z\" fill=\"#2c241d\"/><path d=\"M430 185H495M430 260H495M430 335H495M430 410H495\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M535 320H620\" stroke=\"#c4452c\" stroke-width=\"29\"/><path d=\"M620 190L690 135L760 190V500H620Z\" fill=\"#1d5f47\"/><path d=\"M655 270H725M655 350H725M655 430H705\" stroke=\"#f4ead7\" stroke-width=\"18\"/><circle cx=\"345\" cy=\"320\" r=\"26\" fill=\"#7a1f33\"/></g></svg>"
+      },
+      "05": {
+        "version": 2,
+        "date": "2026-12-16",
+        "number": "05",
+        "category": "North Carolina · aerospace manufacturing",
+        "topic": "labor",
+        "title": "Airbus commits $203 million to expand A350 composites production in Kinston",
+        "composition": "nc-airbus-composites-ramp",
+        "signature": "plate:nc-airbus-composites-ramp",
+        "seed": 3564799637,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A North Carolina composites plant expands toward a higher A350 production rate and skilled jobs\"><title>Airbus commits $203 million to expand A350 composites production in Kinston</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-16-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-16-05)\"><path d=\"M55 155H315V535H55Z\" fill=\"#1b4a6b\"/><path d=\"M95 225H275M95 305H275M95 385H235M95 465H275\" stroke=\"#f4ead7\" stroke-width=\"19\"/><path d=\"M315 345H425\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M425 105H610V535H425Z\" fill=\"#2c241d\"/><path d=\"M470 170H565M470 250H565M470 330H565M470 410H565M470 490H565\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M610 235L745 165V305Z\" fill=\"#1d5f47\"/><path d=\"M610 385L745 315V455Z\" fill=\"#7a1f33\"/><path d=\"M650 145V475\" stroke=\"#c4452c\" stroke-width=\"20\"/><circle cx=\"370\" cy=\"345\" r=\"27\" fill=\"#7c5a3e\"/></g></svg>"
+      }
     }
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.FieldBriefArtworkArchive=archive;})(typeof window==='object'?window:{});
