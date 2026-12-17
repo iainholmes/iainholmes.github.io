@@ -3564,5 +3564,66 @@
       "recentWindow": 3
     },
     "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 077: Battery imports / commitments &amp; use\"><title>Field Brief · 077 · Battery imports / commitments &amp; use</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(70 110) scale(1.75)\"><circle cx=\"50\" cy=\"50\" r=\"43\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"10\"/><path d=\"M16 20L81 85M8 45L56 93M42 8L93 59\" stroke=\"#c5ad88\" stroke-width=\"6\"/><circle cx=\"51\" cy=\"49\" r=\"14\" fill=\"#8a2a36\"/></g><g transform=\"translate(265 270) scale(2.75)\"><path d=\"M8 65Q30 35 50 50T92 30V70Q72 88 50 72T8 88Z\" fill=\"#c5ad88\"/><path d=\"M8 77Q30 47 50 61T92 42\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"61\" r=\"9\" fill=\"#8a2a36\"/></g><path d=\"M70 310H225M70 330H225\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 077 / 2026-12-16</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Battery imports / commitments &amp; use</text></g></svg>"
+  },
+  "fb:2026-12-17": {
+    "key": "fb",
+    "date": "2026-12-17",
+    "no": "078",
+    "identity": "Field Brief",
+    "theme": "institutions",
+    "framing": "A federal hub begins tracking AI’s labor effects, Energy backs a gigawatt-scale geothermal expansion, G20 governments set a voluntary economic framework, the Supreme Court vacates an Alabama map judgment and North Carolina changes how hospital-bed applications are weighed. Measurement, finance and institutional boundaries The five developments alter different decision systems: how AI’s labor effects are measured, how firm low-carbon power is financed, how international economic cooperation is organized, how election judgments survive mootness and how hospital capacity is awarded in North Carolina. Each also comes with a boundary that should not be blurred. An initial workforce analysis is not a causal consensus, a conditional loan is not funded debt, a voluntary declaration is not a binding standard, vacatur is not a merits ruling, and new review criteria are not proof that competition will lower prices.",
+    "version": 6,
+    "subject": "labor",
+    "composition": "labor-aperture",
+    "signature": "issue:labor-aperture",
+    "phrase": "AI work / aperture",
+    "seed": 1611048416,
+    "geometry": "<path d=\"M85 137L250 235V385L85 484ZM515 137L350 235V385L515 484Z\" fill=\"$ink\"/><path d=\"M270 186V448M331 186V448\" stroke=\"$accent\" stroke-width=\"21\"/><path d=\"M120 310H230M370 310H481\" stroke=\"$support\" stroke-width=\"22\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "labor",
+        "storyNumbers": [
+          "01"
+        ],
+        "score": 13
+      },
+      {
+        "concept": "enforcement",
+        "storyNumbers": [
+          "04"
+        ],
+        "score": 3
+      },
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [
+          "02"
+        ],
+        "score": 3
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "evidence",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "risk",
+        "storyNumbers": [
+          "03"
+        ],
+        "score": 1
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 77,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 078: AI work / aperture\"><title>Field Brief · 078 · AI work / aperture</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><path d=\"M85 137L250 235V385L85 484ZM515 137L350 235V385L515 484Z\" fill=\"#221a14\"/><path d=\"M270 186V448M331 186V448\" stroke=\"#8a2a36\" stroke-width=\"21\"/><path d=\"M120 310H230M370 310H481\" stroke=\"#c5ad88\" stroke-width=\"22\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 078 / 2026-12-17</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">AI work / aperture</text></g></svg>"
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.PeriodicalsMarkArchive=archive;})(typeof window==='object'?window:{});

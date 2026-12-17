@@ -4572,6 +4572,68 @@
         "seed": 3564799637,
         "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A North Carolina composites plant expands toward a higher A350 production rate and skilled jobs\"><title>Airbus commits $203 million to expand A350 composites production in Kinston</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-16-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-16-05)\"><path d=\"M55 155H315V535H55Z\" fill=\"#1b4a6b\"/><path d=\"M95 225H275M95 305H275M95 385H235M95 465H275\" stroke=\"#f4ead7\" stroke-width=\"19\"/><path d=\"M315 345H425\" stroke=\"#c98a12\" stroke-width=\"31\"/><path d=\"M425 105H610V535H425Z\" fill=\"#2c241d\"/><path d=\"M470 170H565M470 250H565M470 330H565M470 410H565M470 490H565\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M610 235L745 165V305Z\" fill=\"#1d5f47\"/><path d=\"M610 385L745 315V455Z\" fill=\"#7a1f33\"/><path d=\"M650 145V475\" stroke=\"#c4452c\" stroke-width=\"20\"/><circle cx=\"370\" cy=\"345\" r=\"27\" fill=\"#7c5a3e\"/></g></svg>"
       }
+    },
+    "2026-12-17": {
+      "01": {
+        "version": 2,
+        "date": "2026-12-17",
+        "number": "01",
+        "category": "Technology · AI and work",
+        "topic": "labor",
+        "title": "Labor Department launches a public-private tracker for AI’s workforce effects",
+        "composition": "ai-workforce-hub",
+        "signature": "plate:ai-workforce-hub",
+        "seed": 3804513873,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Federal and partner data enter an AI workforce hub and leave as separate skill and job signals\"><title>Labor Department launches a public-private tracker for AI’s workforce effects</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-17-01\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-17-01)\"><path d=\"M55 105H245V535H55Z\" fill=\"#1b4a6b\"/><path d=\"M95 165H205M95 245H205M95 325H165M95 405H205\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M245 320H345\" stroke=\"#c98a12\" stroke-width=\"29\"/><circle cx=\"405\" cy=\"320\" r=\"74\" fill=\"#2c241d\"/><path d=\"M375 285H435M375 320H435M375 355H435\" stroke=\"#f4ead7\" stroke-width=\"15\"/><path d=\"M479 285L575 175H745M479 355L575 465H745\" fill=\"none\" stroke=\"#c4452c\" stroke-width=\"27\"/><path d=\"M575 105H715V245H575Z\" fill=\"#1d5f47\"/><path d=\"M575 395H715V535H575Z\" fill=\"#7a1f33\"/><path d=\"M610 145H680M610 195H660M610 435H680M610 485H660\" stroke=\"#f4ead7\" stroke-width=\"17\"/></g></svg>"
+      },
+      "02": {
+        "version": 2,
+        "date": "2026-12-17",
+        "number": "02",
+        "category": "Energy · enhanced geothermal",
+        "topic": "energy",
+        "title": "Energy offers a $4.3 billion conditional loan for a gigawatt geothermal expansion",
+        "composition": "geothermal-loan-expansion",
+        "signature": "plate:geothermal-loan-expansion",
+        "seed": 3322406508,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A conditional finance gate opens toward phased enhanced-geothermal wells and firm power\"><title>Energy offers a $4.3 billion conditional loan for a gigawatt geothermal expansion</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-17-02\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-17-02)\"><path d=\"M55 105H265V535H55Z\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"20\"/><path d=\"M95 175H225M95 250H225M95 325H185M95 400H225\" stroke=\"#1b4a6b\" stroke-width=\"18\"/><path d=\"M265 320H365\" stroke=\"#c98a12\" stroke-width=\"29\"/><path d=\"M365 85H485V555H365Z\" fill=\"#7a1f33\"/><path d=\"M405 155H445M405 235H445M405 315H445M405 395H445M405 475H445\" stroke=\"#f4ead7\" stroke-width=\"16\"/><path d=\"M485 320H575\" stroke=\"#c4452c\" stroke-width=\"29\"/><path d=\"M575 105H745V535H575Z\" fill=\"#7c5a3e\"/><path d=\"M625 115V420Q625 465 665 505M695 115V350Q695 405 735 445\" fill=\"none\" stroke=\"#1b4a6b\" stroke-width=\"24\"/><path d=\"M545 505H760\" stroke=\"#1d5f47\" stroke-width=\"27\"/><circle cx=\"545\" cy=\"505\" r=\"25\" fill=\"#c98a12\"/></g></svg>"
+      },
+      "03": {
+        "version": 2,
+        "date": "2026-12-17",
+        "number": "03",
+        "category": "Global economy · G20 coordination",
+        "topic": "trade",
+        "title": "G20 adopts a voluntary growth framework as three partners add a separate climate track",
+        "composition": "g20-parallel-frameworks",
+        "signature": "plate:g20-parallel-frameworks",
+        "seed": 2889404966,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A G20 declaration and a separate three-country framework proceed on parallel policy tracks\"><title>G20 adopts a voluntary growth framework as three partners add a separate climate track</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-17-03\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-17-03)\"><path d=\"M55 105H315V535H55Z\" fill=\"#2c241d\"/><path d=\"M95 165H275M95 240H275M95 315H225M95 390H275M95 465H245\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M315 250H430M315 390H430\" stroke=\"#c98a12\" stroke-width=\"28\"/><path d=\"M430 105H745V305H430Z\" fill=\"#1b4a6b\"/><path d=\"M475 160H700M475 225H660\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M430 345H745V535H430Z\" fill=\"#1d5f47\"/><path d=\"M475 400H700M475 465H660\" stroke=\"#f4ead7\" stroke-width=\"18\"/><circle cx=\"375\" cy=\"250\" r=\"25\" fill=\"#7a1f33\"/><circle cx=\"375\" cy=\"390\" r=\"25\" fill=\"#c4452c\"/></g></svg>"
+      },
+      "04": {
+        "version": 2,
+        "date": "2026-12-17",
+        "number": "04",
+        "category": "U.S. policy · voting rights",
+        "topic": "government",
+        "title": "Supreme Court vacates Alabama map judgment as moot without resolving the merits",
+        "composition": "voting-map-vacatur",
+        "signature": "plate:voting-map-vacatur",
+        "seed": 1436946706,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A congressional map judgment is lifted from the record through a mootness vacatur\"><title>Supreme Court vacates Alabama map judgment as moot without resolving the merits</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-17-04\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-17-04)\"><path d=\"M55 105H335V535H55Z\" fill=\"#1b4a6b\"/><path d=\"M95 145L185 125L245 205L305 175L285 315L325 405L225 505L105 465L75 335Z\" fill=\"#c98a12\" stroke=\"#2c241d\" stroke-width=\"18\"/><path d=\"M150 135L180 470M80 300L300 270M125 420L300 365\" stroke=\"#f4ead7\" stroke-width=\"16\"/><path d=\"M335 320H430\" stroke=\"#c4452c\" stroke-width=\"30\"/><path d=\"M430 105H745V535H430Z\" fill=\"#f4ead7\" stroke=\"#2c241d\" stroke-width=\"20\"/><path d=\"M475 175H700M475 250H700M475 325H635M475 400H700\" stroke=\"#7c5a3e\" stroke-width=\"18\"/><path d=\"M445 120L730 520M730 120L445 520\" stroke=\"#7a1f33\" stroke-width=\"28\"/><path d=\"M530 70H645V135H530Z\" fill=\"#1d5f47\"/></g></svg>"
+      },
+      "05": {
+        "version": 2,
+        "date": "2026-12-17",
+        "number": "05",
+        "category": "North Carolina · health-care competition",
+        "topic": "government",
+        "title": "North Carolina tells hospital-bed reviewers to weigh competition and affordability",
+        "composition": "nc-hospital-bed-competition",
+        "signature": "plate:nc-hospital-bed-competition",
+        "seed": 3243319407,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"North Carolina hospital-bed applications pass through competition, price and access review\"><title>North Carolina tells hospital-bed reviewers to weigh competition and affordability</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-17-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-17-05)\"><path d=\"M55 105H255V535H55Z\" fill=\"#1b4a6b\"/><path d=\"M95 165H215M95 240H215M95 315H175M95 390H215M95 465H195\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M255 320H355\" stroke=\"#c98a12\" stroke-width=\"29\"/><path d=\"M355 85H500V555H355Z\" fill=\"#2c241d\"/><path d=\"M400 150H455M400 230H455M400 310H455M400 390H455M400 470H455\" stroke=\"#f4ead7\" stroke-width=\"16\"/><path d=\"M500 320H590\" stroke=\"#c4452c\" stroke-width=\"29\"/><path d=\"M590 175L670 105L750 175V520H590Z\" fill=\"#1d5f47\"/><path d=\"M625 255H715M625 335H715M625 415H695\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M652 520V450H688V520\" fill=\"#7a1f33\"/><circle cx=\"305\" cy=\"320\" r=\"26\" fill=\"#7c5a3e\"/></g></svg>"
+      }
     }
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.FieldBriefArtworkArchive=archive;})(typeof window==='object'?window:{});
