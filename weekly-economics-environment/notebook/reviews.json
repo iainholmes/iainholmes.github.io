@@ -414,6 +414,45 @@
         }
       ],
       "note": "Reviewed all five readings and the synthesis. Added damage sorting as a distinct reusable concept: policy-induced reallocation can change marginal harm even when total emissions fall. The issue also revisits identification, incidence, leakage, spatial equilibrium, counterfactual reasoning and interacting distortions."
+    },
+    "2026-12-18": {
+      "reviewedOn": "2026-12-18",
+      "readings": [
+        "2026-12-18-land-carbon",
+        "2026-12-18-lead-water",
+        "2026-12-18-rare-earths",
+        "2026-12-18-energy-workforce",
+        "2026-12-18-renewable-ambition"
+      ],
+      "synthesis": "2026-12-18-connections",
+      "revisited": [],
+      "added": [
+        "conversion-capacity"
+      ],
+      "candidates": [
+        {
+          "concept": "conversion-capacity",
+          "reading": "2026-12-18-renewable-ambition",
+          "decision": "add",
+          "reason": "Across four readings and the synthesis, a distinct reusable mechanism separates an available stock or stated objective from the physical, institutional or human step that converts it into a delivered service.",
+          "sourceUrl": "https://iea.blob.core.windows.net/assets/2e56ae40-a934-4f41-ae87-d6ec38e3d7ff/COP28TriplingRenewableCapacityPledge2026_Update.pdf"
+        },
+        {
+          "concept": "environmental-infrastructure-interaction",
+          "reading": "2026-12-18-lead-water",
+          "decision": "covered",
+          "reason": "Identification already covers treatments that arise from interacting exposure conditions, while incidence covers the resulting unequal burden.",
+          "sourceUrl": "https://www.nber.org/system/files/working_papers/w36128/w36128.pdf"
+        },
+        {
+          "concept": "strategic-entry-deterrence",
+          "reading": "2026-12-18-rare-earths",
+          "decision": "covered",
+          "reason": "Existing market-power and counterfactual reasoning entries cover incumbent response and threshold-based policy comparisons.",
+          "sourceUrl": "https://www.nber.org/system/files/working_papers/w36117/w36117.pdf"
+        }
+      ],
+      "note": "Reviewed all five complete readings and the synthesis. Added conversion capacity as a distinct reusable concept: stocks and targets require physical, institutional or human conversion steps, and the binding step determines incentives and incidence."
     }
   }
 }

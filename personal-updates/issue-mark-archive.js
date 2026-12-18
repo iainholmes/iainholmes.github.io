@@ -3625,5 +3625,21 @@
       "recentWindow": 3
     },
     "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 078: AI work / aperture\"><title>Field Brief · 078 · AI work / aperture</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><path d=\"M85 137L250 235V385L85 484ZM515 137L350 235V385L515 484Z\" fill=\"#221a14\"/><path d=\"M270 186V448M331 186V448\" stroke=\"#8a2a36\" stroke-width=\"21\"/><path d=\"M120 310H230M370 310H481\" stroke=\"#c5ad88\" stroke-width=\"22\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 078 / 2026-12-17</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">AI work / aperture</text></g></svg>"
+  },
+  "sp:2026-12-18": {
+    "version": 6,
+    "key": "sp",
+    "date": "2026-12-18",
+    "no": "013",
+    "identity": "Loblolly & Logit",
+    "theme": "change",
+    "subject": "forest",
+    "composition": "cohort-parcels",
+    "signature": "loblolly:cohort-parcels",
+    "phrase": "Land, cohorts & time",
+    "seed": 2448385642,
+    "framing": "Editor's synthesisThe scarce object is often conversion capacityEach reading starts with an apparent stock—land, pipes, mineral deposits, workers or stated gigawatts—and then asks what converts it into an outcome. Farm land must become forest rather than sprawl; safe water requires infrastructure compatible with chemistry; mineral resilience requires refining; capital spending requires skilled trades; renewable ambition requires grids, permits and finance.The economic lesson is to locate the binding margin before choosing an instrument. Subsidies can preserve the wrong land use, a production floor can act through an incumbent’s response, and national targets can exceed the projects a system can connect. Incidence follows the constraint: households bear lead exposure, workers and regions face unequal training access, and consumers bear strategic supply-chain risk.Capacity is not one thing. It is a sequence of physical, institutional and human conversions, and policy moves the bottleneck as often as it removes it.",
+    "geometry": "<path d=\"M90 150H240V300H90ZM270 150H510V230H270ZM270 260H510V480H270ZM90 330H240V480H90Z\" fill=\"$ink\"/><path d=\"M165 175V275M115 225H215M300 300L475 440M475 300L300 440\" stroke=\"$support\" stroke-width=\"12\"/><path d=\"M105 400H225\" stroke=\"$accent\" stroke-width=\"24\"/>",
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Loblolly &amp; Logit, issue 013: Land, cohorts &amp; time\"><title>Loblolly &amp; Logit · 013 · Land, cohorts &amp; time</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f3f0e6\"/><g><g fill=\"none\" stroke=\"#1f4a3b\" opacity=\".16\"><path d=\"M-20 460Q150 290 300 440T620 410M-20 480Q150 310 300 460T620 430M-20 500Q150 330 300 480T620 450M-20 520Q150 350 300 500T620 470\"/></g><path d=\"M90 150H240V300H90ZM270 150H510V230H270ZM270 260H510V480H270ZM90 330H240V480H90Z\" fill=\"#1f4a3b\"/><path d=\"M165 175V275M115 225H215M300 300L475 440M475 300L300 440\" stroke=\"#e3b456\" stroke-width=\"12\"/><path d=\"M105 400H225\" stroke=\"#b4532e\" stroke-width=\"24\"/></g><path d=\"M42 570H558\" stroke=\"#1f4a3b\" stroke-width=\"2\"/><g fill=\"#1f4a3b\"><text x=\"42\" y=\"634\" font-family=\"Ectros,Georgia,serif\" font-size=\"43\">Loblolly &amp; Logit</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 013 / 2026-12-18</text><text x=\"42\" y=\"740\" font-family=\"Ectros,Georgia,serif\" font-size=\"26\">Land, cohorts &amp; time</text></g></svg>"
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.PeriodicalsMarkArchive=archive;})(typeof window==='object'?window:{});

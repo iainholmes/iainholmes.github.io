@@ -1,7 +1,7 @@
 {
   "version": 7,
   "title": "Loblolly & Logit · Editorial Decision Inventory",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-18",
   "policy": "Aim for at least two substantive, nonredundant features; document exceptions; diversity is a tie-breaker after evidence and reader value.",
   "entries": [
     {
@@ -10948,20 +10948,785 @@
           "anchor": "2026-12-11-fisheries--incidence-ledger"
         }
       ]
+    },
+    {
+      "id": "2026-12-18-land-carbon",
+      "title": "Land Leaves Farming, but Carbon Follows Its Destination",
+      "subjects": [
+        "Land use",
+        "Carbon balance"
+      ],
+      "features": [
+        {
+          "type": "long-view",
+          "title": "Seventy years of land reallocation",
+          "status": "Reported French historical series and calibrated model",
+          "stages": [
+            [
+              "1950",
+              "Agriculture occupies the largest share of land.",
+              "Observed baseline"
+            ],
+            [
+              "2020",
+              "Agricultural land is about 20% lower, urban land has tripled and forest cover is about 50% higher.",
+              "Descriptive change"
+            ],
+            [
+              "Counterfactual",
+              "Removing agricultural distortions reallocates land among farms, forests and cities.",
+              "Quantitative model"
+            ],
+            [
+              "Carbon balance",
+              "Production gets cleaner, but sprawl, housing and commuting can dominate the forest sink.",
+              "Modeled accounting"
+            ]
+          ],
+          "note": "The destination of released farmland—not structural transformation alone—determines the modeled carbon balance.",
+          "provenance": [
+            "https://www.nber.org/system/files/working_papers/w36119/w36119.pdf"
+          ],
+          "rationale": "Seventy years of land reallocation",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific economic or identification margin rather than repeating the headline.",
+            "evidentiarySupport": "Reported French historical series and calibrated model",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "The destination of released farmland—not structural transformation alone—determines the modeled carbon balance.",
+            "presentationSuitability": "long-view",
+            "informationBurden": "A bounded feature using only reviewed quantities and explicit qualifications."
+          }
+        },
+        {
+          "type": "mechanism-map",
+          "title": "From income growth to the carbon balance",
+          "status": "Editorial mechanism map grounded in the complete working paper",
+          "nodes": [
+            "Non-homothetic demand",
+            "Farm productivity and subsidies",
+            "Land leaves agriculture",
+            "Forest growth or urban expansion",
+            "Emissions and sequestration"
+          ],
+          "edges": [
+            [
+              "demand",
+              "land",
+              "calibrated link"
+            ],
+            [
+              "policy",
+              "allocation",
+              "distorted margin"
+            ],
+            [
+              "land",
+              "destination",
+              "spatial equilibrium"
+            ],
+            [
+              "destination",
+              "carbon",
+              "emission factors"
+            ]
+          ],
+          "note": "The same contraction of farming can lower or raise net emissions depending on where land goes.",
+          "provenance": [
+            "https://www.nber.org/system/files/working_papers/w36119/w36119.pdf"
+          ],
+          "rationale": "From income growth to the carbon balance",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific economic or identification margin rather than repeating the headline.",
+            "evidentiarySupport": "Editorial mechanism map grounded in the complete working paper",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "The same contraction of farming can lower or raise net emissions depending on where land goes.",
+            "presentationSuitability": "mechanism-map",
+            "informationBurden": "A bounded feature using only reviewed quantities and explicit qualifications."
+          }
+        }
+      ],
+      "edition": "2026-12-18",
+      "composition": "horizon-led",
+      "argument": "Structural transformation changes carbon through both cleaner production and the land uses that replace farming",
+      "additionalFeatureJustification": "The two selected features perform distinct functions: one defines the mechanism or policy margin and the other organizes the evidence, horizon or formal object.",
+      "rejected": [
+        [
+          "estimation-desk",
+          "A new equation would add notation without improving the source-specific comparison."
+        ]
+      ],
+      "rankedSelection": [
+        {
+          "rank": 1,
+          "feature": "long-view",
+          "reason": "Seventy years of land reallocation"
+        },
+        {
+          "rank": 2,
+          "feature": "mechanism-map",
+          "reason": "From income growth to the carbon balance"
+        }
+      ],
+      "layout": {
+        "id": "land-carbon",
+        "palette": "lichen",
+        "colorBasis": "Structural transformation changes carbon through both cleaner production and the land uses that replace farming",
+        "rationale": "A source-specific native-flow arrangement keeps evidence, interpretation and limits distinct.",
+        "docking": {
+          "note": [
+            "notebook"
+          ],
+          "heron": [
+            "opening",
+            "notebook"
+          ]
+        },
+        "variants": {}
+      },
+      "figureAssessment": "Graphical opportunity assessed; reported quantities are labeled by evidentiary status.",
+      "modelAssessment": "Causal, descriptive, theoretical and structural counterfactual claims are kept distinct.",
+      "minimumTargetReview": {
+        "substantiveFeatures": 2,
+        "heronExcluded": true,
+        "exception": false
+      },
+      "reviewed": "2026-12-18",
+      "evidenceReview": {
+        "basis": "The exact cited full-text version was inspected across question, design, estimates or propositions, robustness or qualifications, limitations and interpretation.",
+        "access": "Lawful complete working paper or official report; provenance recorded in source-evidence.json."
+      },
+      "changeRecord": {
+        "previous": [],
+        "reviewed": "2026-12-18",
+        "reason": "First publication of this reading.",
+        "selectionReview": "Two nonredundant source-specific features selected after source-and-analysis review.",
+        "retained": [],
+        "added": [
+          "long-view",
+          "mechanism-map"
+        ],
+        "replaced": []
+      },
+      "selected": [
+        {
+          "id": "long-view",
+          "name": "The Long View",
+          "anchor": "2026-12-18-land-carbon--long-view"
+        },
+        {
+          "id": "mechanism-map",
+          "name": "The Mechanism Map",
+          "anchor": "2026-12-18-land-carbon--mechanism-map"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-lead-water",
+      "title": "Water Chemistry Makes Lead Infrastructure Unequally Harmful",
+      "subjects": [
+        "Environmental health",
+        "Human capital"
+      ],
+      "features": [
+        {
+          "type": "incidence-ledger",
+          "title": "Three margins from pipes to lifetime burden",
+          "status": "Preferred interaction design in the complete working paper",
+          "rows": [
+            [
+              "Exposure",
+              "Extreme pH mobilizes lead where lead service lines are present."
+            ],
+            [
+              "Learning",
+              "Exposed applicants score at least 1.3 AFQT percentiles lower in the preferred specification."
+            ],
+            [
+              "Lifetime burden",
+              "The paper maps the score loss to earnings and compares it with replacement costs."
+            ]
+          ],
+          "note": "The first payer for pipe replacement and the eventual bearer of cognitive loss need not be the same person or government.",
+          "provenance": [
+            "https://www.nber.org/system/files/working_papers/w36128/w36128.pdf"
+          ],
+          "rationale": "Three margins from pipes to lifetime burden",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific economic or identification margin rather than repeating the headline.",
+            "evidentiarySupport": "Preferred interaction design in the complete working paper",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "The first payer for pipe replacement and the eventual bearer of cognitive loss need not be the same person or government.",
+            "presentationSuitability": "incidence-ledger",
+            "informationBurden": "A bounded feature using only reviewed quantities and explicit qualifications."
+          }
+        },
+        {
+          "type": "assumption-test",
+          "title": "Does the pH interaction isolate lead exposure?",
+          "status": "Editorial diagnostic grounded in design and robustness sections",
+          "premise": "Extreme pH affects AFQT through lead released from lead service lines.",
+          "threat": "Water chemistry or city composition could affect outcomes through other channels.",
+          "check": "Compare lead-pipe places with other piping, test pH in non-lead cities and use modern blood-lead data as a mechanism check.",
+          "consequence": "Without those exclusions, the interaction would not support the paper’s intended-exposure interpretation.",
+          "provenance": [
+            "https://www.nber.org/system/files/working_papers/w36128/w36128.pdf"
+          ],
+          "rationale": "Does the pH interaction isolate lead exposure?",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific economic or identification margin rather than repeating the headline.",
+            "evidentiarySupport": "Editorial diagnostic grounded in design and robustness sections",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "Without those exclusions, the interaction would not support the paper’s intended-exposure interpretation.",
+            "presentationSuitability": "assumption-test",
+            "informationBurden": "A bounded feature using only reviewed quantities and explicit qualifications."
+          }
+        }
+      ],
+      "edition": "2026-12-18",
+      "composition": "evidence-led",
+      "argument": "Old pipes become a larger human-capital hazard where water chemistry mobilizes lead",
+      "additionalFeatureJustification": "The two selected features perform distinct functions: one defines the mechanism or policy margin and the other organizes the evidence, horizon or formal object.",
+      "rejected": [
+        [
+          "estimation-desk",
+          "A new equation would add notation without improving the source-specific comparison."
+        ]
+      ],
+      "rankedSelection": [
+        {
+          "rank": 1,
+          "feature": "incidence-ledger",
+          "reason": "Three margins from pipes to lifetime burden"
+        },
+        {
+          "rank": 2,
+          "feature": "assumption-test",
+          "reason": "Does the pH interaction isolate lead exposure?"
+        }
+      ],
+      "layout": {
+        "id": "lead-water",
+        "palette": "copper",
+        "colorBasis": "Old pipes become a larger human-capital hazard where water chemistry mobilizes lead",
+        "rationale": "A source-specific native-flow arrangement keeps evidence, interpretation and limits distinct.",
+        "docking": {
+          "note": [
+            "notebook"
+          ],
+          "heron": [
+            "opening",
+            "notebook"
+          ]
+        },
+        "variants": {}
+      },
+      "figureAssessment": "Graphical opportunity assessed; reported quantities are labeled by evidentiary status.",
+      "modelAssessment": "Causal, descriptive, theoretical and structural counterfactual claims are kept distinct.",
+      "minimumTargetReview": {
+        "substantiveFeatures": 2,
+        "heronExcluded": true,
+        "exception": false
+      },
+      "reviewed": "2026-12-18",
+      "evidenceReview": {
+        "basis": "The exact cited full-text version was inspected across question, design, estimates or propositions, robustness or qualifications, limitations and interpretation.",
+        "access": "Lawful complete working paper or official report; provenance recorded in source-evidence.json."
+      },
+      "changeRecord": {
+        "previous": [],
+        "reviewed": "2026-12-18",
+        "reason": "First publication of this reading.",
+        "selectionReview": "Two nonredundant source-specific features selected after source-and-analysis review.",
+        "retained": [],
+        "added": [
+          "incidence-ledger",
+          "assumption-test"
+        ],
+        "replaced": []
+      },
+      "selected": [
+        {
+          "id": "incidence-ledger",
+          "name": "The Incidence Ledger",
+          "anchor": "2026-12-18-lead-water--incidence-ledger"
+        },
+        {
+          "id": "assumption-test",
+          "name": "The Assumption Test",
+          "anchor": "2026-12-18-lead-water--assumption-test"
+        },
+        {
+          "id": "heron",
+          "name": "The Heron",
+          "anchor": "heron-h-2026-12-18-lead-itt"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-rare-earths",
+      "title": "The Strategic Bottleneck Is Refining, Not Only Mining",
+      "subjects": [
+        "Critical minerals",
+        "Industrial policy"
+      ],
+      "features": [
+        {
+          "type": "decision-margin",
+          "title": "Subsidize entry or induce limit pricing?",
+          "status": "Quantitative strategic-entry counterfactuals in the complete working paper",
+          "question": "Where does a production floor create value in a concentrated rare-earth supply chain?",
+          "options": [
+            [
+              "Cross the entry threshold",
+              "A large support package can establish a domestic refiner but pays fixed and production costs."
+            ],
+            [
+              "Stay just below entry",
+              "A credible floor can induce the incumbent to limit-price without triggering subsidy payments in the model."
+            ]
+          ],
+          "rule": "Compare the welfare gain from resilience with fixed costs, fiscal cost and the incumbent’s strategic price response.",
+          "note": "The sharp threshold is a calibrated model result, not an empirical guarantee that a threatened subsidy will be credible or costless.",
+          "provenance": [
+            "https://www.nber.org/system/files/working_papers/w36117/w36117.pdf"
+          ],
+          "rationale": "Subsidize entry or induce limit pricing?",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific economic or identification margin rather than repeating the headline.",
+            "evidentiarySupport": "Quantitative strategic-entry counterfactuals in the complete working paper",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "The sharp threshold is a calibrated model result, not an empirical guarantee that a threatened subsidy will be credible or costless.",
+            "presentationSuitability": "decision-margin",
+            "informationBurden": "A bounded feature using only reviewed quantities and explicit qualifications."
+          }
+        },
+        {
+          "type": "mechanism-map",
+          "title": "The vertical chain that concentrates leverage",
+          "status": "Editorial mechanism map grounded in the calibrated supply-chain model",
+          "nodes": [
+            "Rare-earth mining",
+            "Oxide refining",
+            "Advanced manufacturing",
+            "Final demand"
+          ],
+          "edges": [
+            [
+              "ore",
+              "oxide",
+              "processing bottleneck"
+            ],
+            [
+              "oxide",
+              "components",
+              "low substitutability"
+            ],
+            [
+              "components",
+              "demand",
+              "general equilibrium"
+            ]
+          ],
+          "note": "Diversified mines help, but concentrated refining can remain the binding strategic margin.",
+          "provenance": [
+            "https://www.nber.org/system/files/working_papers/w36117/w36117.pdf"
+          ],
+          "rationale": "The vertical chain that concentrates leverage",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific economic or identification margin rather than repeating the headline.",
+            "evidentiarySupport": "Editorial mechanism map grounded in the calibrated supply-chain model",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "Diversified mines help, but concentrated refining can remain the binding strategic margin.",
+            "presentationSuitability": "mechanism-map",
+            "informationBurden": "A bounded feature using only reviewed quantities and explicit qualifications."
+          }
+        }
+      ],
+      "edition": "2026-12-18",
+      "composition": "decision-led",
+      "argument": "Supply-chain resilience depends on entry at the refining bottleneck and on how a strategic incumbent responds before entry",
+      "additionalFeatureJustification": "The two selected features perform distinct functions: one defines the mechanism or policy margin and the other organizes the evidence, horizon or formal object.",
+      "rejected": [
+        [
+          "estimation-desk",
+          "A new equation would add notation without improving the source-specific comparison."
+        ]
+      ],
+      "rankedSelection": [
+        {
+          "rank": 1,
+          "feature": "decision-margin",
+          "reason": "Subsidize entry or induce limit pricing?"
+        },
+        {
+          "rank": 2,
+          "feature": "mechanism-map",
+          "reason": "The vertical chain that concentrates leverage"
+        }
+      ],
+      "layout": {
+        "id": "rare-earths",
+        "palette": "estuary",
+        "colorBasis": "Supply-chain resilience depends on entry at the refining bottleneck and on how a strategic incumbent responds before entry",
+        "rationale": "A source-specific native-flow arrangement keeps evidence, interpretation and limits distinct.",
+        "docking": {
+          "note": [
+            "notebook"
+          ],
+          "heron": [
+            "opening",
+            "notebook"
+          ]
+        },
+        "variants": {}
+      },
+      "figureAssessment": "Graphical opportunity assessed; reported quantities are labeled by evidentiary status.",
+      "modelAssessment": "Causal, descriptive, theoretical and structural counterfactual claims are kept distinct.",
+      "minimumTargetReview": {
+        "substantiveFeatures": 2,
+        "heronExcluded": true,
+        "exception": false
+      },
+      "reviewed": "2026-12-18",
+      "evidenceReview": {
+        "basis": "The exact cited full-text version was inspected across question, design, estimates or propositions, robustness or qualifications, limitations and interpretation.",
+        "access": "Lawful complete working paper or official report; provenance recorded in source-evidence.json."
+      },
+      "changeRecord": {
+        "previous": [],
+        "reviewed": "2026-12-18",
+        "reason": "First publication of this reading.",
+        "selectionReview": "Two nonredundant source-specific features selected after source-and-analysis review.",
+        "retained": [],
+        "added": [
+          "decision-margin",
+          "mechanism-map"
+        ],
+        "replaced": []
+      },
+      "selected": [
+        {
+          "id": "decision-margin",
+          "name": "The Decision Margin",
+          "anchor": "2026-12-18-rare-earths--decision-margin"
+        },
+        {
+          "id": "mechanism-map",
+          "name": "The Mechanism Map",
+          "anchor": "2026-12-18-rare-earths--mechanism-map"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-energy-workforce",
+      "title": "Electricity’s Labor Constraint Is Becoming a System Constraint",
+      "subjects": [
+        "Energy labor",
+        "Electricity systems"
+      ],
+      "features": [
+        {
+          "type": "incidence-ledger",
+          "title": "Who bears a skilled-labor bottleneck?",
+          "status": "IEA modeled employment estimates and four targeted surveys",
+          "rows": [
+            [
+              "Workers",
+              "Scarcity can raise bargaining power, wages and training returns while limiting entry for people without recognized credentials."
+            ],
+            [
+              "Firms",
+              "Vacancies delay projects and raise delivery costs; nearly 60% of surveyed firms report labor or skills shortages."
+            ],
+            [
+              "Regions",
+              "Places without training pipelines or worker mobility can receive investment later or at higher cost."
+            ]
+          ],
+          "note": "The report’s employment totals are modeled and revised full-time-equivalent estimates; the surveys are targeted, not population-representative.",
+          "provenance": [
+            "https://iea.blob.core.windows.net/assets/3f4b59f6-f1ac-4d81-91a4-8ddbeff9a936/WorldEnergyEmployment2026.pdf"
+          ],
+          "rationale": "Who bears a skilled-labor bottleneck?",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific economic or identification margin rather than repeating the headline.",
+            "evidentiarySupport": "IEA modeled employment estimates and four targeted surveys",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "The report’s employment totals are modeled and revised full-time-equivalent estimates; the surveys are targeted, not population-representative.",
+            "presentationSuitability": "incidence-ledger",
+            "informationBurden": "A bounded feature using only reviewed quantities and explicit qualifications."
+          }
+        },
+        {
+          "type": "long-view",
+          "title": "Electricity work moves ahead of the wider labor market",
+          "status": "Reported history with conditional scenario horizons",
+          "stages": [
+            [
+              "2015",
+              "Electricity employment starts a decade of rapid expansion.",
+              "Modeled historical estimate"
+            ],
+            [
+              "2025",
+              "Energy employment reaches 78.2 million; electricity-related work is almost 60% above 2015.",
+              "Reported estimate"
+            ],
+            [
+              "2030",
+              "Training, licensing and mobility determine how quickly investment becomes operating capacity.",
+              "Policy margin"
+            ],
+            [
+              "2035",
+              "Scenario totals depend on energy-policy and investment paths.",
+              "Conditional scenario"
+            ]
+          ],
+          "note": "The constraint is occupational and geographic, not merely an aggregate headcount.",
+          "provenance": [
+            "https://iea.blob.core.windows.net/assets/3f4b59f6-f1ac-4d81-91a4-8ddbeff9a936/WorldEnergyEmployment2026.pdf"
+          ],
+          "rationale": "Electricity work moves ahead of the wider labor market",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific economic or identification margin rather than repeating the headline.",
+            "evidentiarySupport": "Reported history with conditional scenario horizons",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "The constraint is occupational and geographic, not merely an aggregate headcount.",
+            "presentationSuitability": "long-view",
+            "informationBurden": "A bounded feature using only reviewed quantities and explicit qualifications."
+          }
+        }
+      ],
+      "edition": "2026-12-18",
+      "composition": "horizon-led",
+      "argument": "Investment can expand faster than the workforce that connects, operates and maintains electricity assets",
+      "additionalFeatureJustification": "The two selected features perform distinct functions: one defines the mechanism or policy margin and the other organizes the evidence, horizon or formal object.",
+      "rejected": [
+        [
+          "estimation-desk",
+          "A new equation would add notation without improving the source-specific comparison."
+        ]
+      ],
+      "rankedSelection": [
+        {
+          "rank": 1,
+          "feature": "incidence-ledger",
+          "reason": "Who bears a skilled-labor bottleneck?"
+        },
+        {
+          "rank": 2,
+          "feature": "long-view",
+          "reason": "Electricity work moves ahead of the wider labor market"
+        }
+      ],
+      "layout": {
+        "id": "energy-workforce",
+        "palette": "pollen",
+        "colorBasis": "Investment can expand faster than the workforce that connects, operates and maintains electricity assets",
+        "rationale": "A source-specific native-flow arrangement keeps evidence, interpretation and limits distinct.",
+        "docking": {
+          "note": [
+            "notebook"
+          ],
+          "heron": [
+            "opening",
+            "notebook"
+          ]
+        },
+        "variants": {}
+      },
+      "figureAssessment": "Graphical opportunity assessed; reported quantities are labeled by evidentiary status.",
+      "modelAssessment": "Causal, descriptive, theoretical and structural counterfactual claims are kept distinct.",
+      "minimumTargetReview": {
+        "substantiveFeatures": 2,
+        "heronExcluded": true,
+        "exception": false
+      },
+      "reviewed": "2026-12-18",
+      "evidenceReview": {
+        "basis": "The exact cited full-text version was inspected across question, design, estimates or propositions, robustness or qualifications, limitations and interpretation.",
+        "access": "Lawful complete working paper or official report; provenance recorded in source-evidence.json."
+      },
+      "changeRecord": {
+        "previous": [],
+        "reviewed": "2026-12-18",
+        "reason": "First publication of this reading.",
+        "selectionReview": "Two nonredundant source-specific features selected after source-and-analysis review.",
+        "retained": [],
+        "added": [
+          "incidence-ledger",
+          "long-view"
+        ],
+        "replaced": []
+      },
+      "selected": [
+        {
+          "id": "incidence-ledger",
+          "name": "The Incidence Ledger",
+          "anchor": "2026-12-18-energy-workforce--incidence-ledger"
+        },
+        {
+          "id": "long-view",
+          "name": "The Long View",
+          "anchor": "2026-12-18-energy-workforce--long-view"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-renewable-ambition",
+      "title": "Renewable Deployment Is Outrunning Plans—and Still Missing the Pledge",
+      "subjects": [
+        "Renewable energy",
+        "Policy targets"
+      ],
+      "features": [
+        {
+          "type": "economic-figures",
+          "title": "Three different 2030 capacity objects",
+          "status": "IEA policy inventory and conditional deployment forecast",
+          "chart": {
+            "kind": "bars",
+            "unit": "Global renewable capacity in 2030 (GW)",
+            "rows": [
+              [
+                "Quantified NDC ambition",
+                1710
+              ],
+              [
+                "National plans and targets",
+                8292
+              ],
+              [
+                "IEA main-case deployment",
+                9700
+              ]
+            ]
+          },
+          "note": "The NDC figure is the subset with quantified ambition; national plans and the IEA forecast are broader but neither is the tripling benchmark.",
+          "provenance": [
+            "https://iea.blob.core.windows.net/assets/2e56ae40-a934-4f41-ae87-d6ec38e3d7ff/COP28TriplingRenewableCapacityPledge2026_Update.pdf"
+          ],
+          "rationale": "Three different 2030 capacity objects",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific economic or identification margin rather than repeating the headline.",
+            "evidentiarySupport": "IEA policy inventory and conditional deployment forecast",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "The NDC figure is the subset with quantified ambition; national plans and the IEA forecast are broader but neither is the tripling benchmark.",
+            "presentationSuitability": "economic-figures",
+            "informationBurden": "A bounded feature using only reviewed quantities and explicit qualifications."
+          }
+        },
+        {
+          "type": "assumption-test",
+          "title": "Can a target be read as a forecast?",
+          "status": "Editorial evidence-boundary test grounded in the complete IEA update",
+          "premise": "A stated 2030 capacity target describes the capacity that will be built.",
+          "threat": "Targets vary in legal status and coverage, while actual deployment also depends on permitting, grids, finance, supply chains and project economics.",
+          "check": "Report commitments, national plans and scenario-based deployment separately, with their dates and policy assumptions.",
+          "consequence": "Collapsing the three overstates implementation and hides where delivery constraints bind.",
+          "provenance": [
+            "https://iea.blob.core.windows.net/assets/2e56ae40-a934-4f41-ae87-d6ec38e3d7ff/COP28TriplingRenewableCapacityPledge2026_Update.pdf"
+          ],
+          "rationale": "Can a target be read as a forecast?",
+          "assessment": {
+            "analyticalRelevance": "Clarifies a source-specific economic or identification margin rather than repeating the headline.",
+            "evidentiarySupport": "Editorial evidence-boundary test grounded in the complete IEA update",
+            "distinctiveness": "Performs a separate analytical function from the companion feature.",
+            "readerValue": "Collapsing the three overstates implementation and hides where delivery constraints bind.",
+            "presentationSuitability": "assumption-test",
+            "informationBurden": "A bounded feature using only reviewed quantities and explicit qualifications."
+          }
+        }
+      ],
+      "edition": "2026-12-18",
+      "composition": "figure-led",
+      "argument": "Commitments, national plans and deployment forecasts are different objects, and each leaves a different policy gap",
+      "additionalFeatureJustification": "The two selected features perform distinct functions: one defines the mechanism or policy margin and the other organizes the evidence, horizon or formal object.",
+      "rejected": [
+        [
+          "estimation-desk",
+          "A new equation would add notation without improving the source-specific comparison."
+        ]
+      ],
+      "rankedSelection": [
+        {
+          "rank": 1,
+          "feature": "economic-figures",
+          "reason": "Three different 2030 capacity objects"
+        },
+        {
+          "rank": 2,
+          "feature": "assumption-test",
+          "reason": "Can a target be read as a forecast?"
+        }
+      ],
+      "layout": {
+        "id": "renewable-ambition",
+        "palette": "clay",
+        "colorBasis": "Commitments, national plans and deployment forecasts are different objects, and each leaves a different policy gap",
+        "rationale": "A source-specific native-flow arrangement keeps evidence, interpretation and limits distinct.",
+        "docking": {
+          "note": [
+            "notebook"
+          ],
+          "heron": [
+            "opening",
+            "notebook"
+          ]
+        },
+        "variants": {}
+      },
+      "figureAssessment": "Graphical opportunity assessed; reported quantities are labeled by evidentiary status.",
+      "modelAssessment": "Causal, descriptive, theoretical and structural counterfactual claims are kept distinct.",
+      "minimumTargetReview": {
+        "substantiveFeatures": 2,
+        "heronExcluded": true,
+        "exception": false
+      },
+      "reviewed": "2026-12-18",
+      "evidenceReview": {
+        "basis": "The exact cited full-text version was inspected across question, design, estimates or propositions, robustness or qualifications, limitations and interpretation.",
+        "access": "Lawful complete working paper or official report; provenance recorded in source-evidence.json."
+      },
+      "changeRecord": {
+        "previous": [],
+        "reviewed": "2026-12-18",
+        "reason": "First publication of this reading.",
+        "selectionReview": "Two nonredundant source-specific features selected after source-and-analysis review.",
+        "retained": [],
+        "added": [
+          "economic-figures",
+          "assumption-test"
+        ],
+        "replaced": []
+      },
+      "selected": [
+        {
+          "id": "economic-figures",
+          "name": "Economic Figures",
+          "anchor": "2026-12-18-renewable-ambition--economic-figures"
+        },
+        {
+          "id": "assumption-test",
+          "name": "The Assumption Test",
+          "anchor": "2026-12-18-renewable-ambition--assumption-test"
+        }
+      ]
     }
   ],
   "totals": {
-    "editions": 12,
-    "readings": 60,
+    "editions": 13,
+    "readings": 65,
     "features": {
-      "economic-figures": 26,
-      "decision-margin": 20,
+      "economic-figures": 27,
+      "decision-margin": 21,
       "estimation-desk": 19,
-      "heron": 18,
-      "incidence-ledger": 21,
-      "long-view": 18,
-      "mechanism-map": 20,
-      "assumption-test": 19
+      "heron": 19,
+      "incidence-ledger": 23,
+      "long-view": 20,
+      "mechanism-map": 22,
+      "assumption-test": 21
     }
   }
 }

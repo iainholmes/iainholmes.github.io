@@ -1741,6 +1741,274 @@
         "reviewedAt": "2026-12-11",
         "scope": "Complete working-paper PDF inspected"
       }
+    },
+    "nber-36119": {
+      "url": "https://www.nber.org/system/files/working_papers/w36119/w36119.pdf",
+      "title": "Structural Transformation of Land and the Carbon Balance",
+      "version": "NBER Working Paper 36119, December 2026 PDF",
+      "publicationStatus": "preliminary working paper",
+      "sha256": "f415e04e69e3115d05aa694c7c7a667a19d04dc2844016485d7dfe8e54b7cc98",
+      "passages": {
+        "design": {
+          "locator": "Abstract, Introduction and Sections 2–4, pp. 1–24",
+          "support": "French regional land data and quantitative spatial model",
+          "facts": {
+            "design": {
+              "kind": "modeled",
+              "performed": true
+            },
+            "history": {
+              "kind": "descriptive",
+              "performed": true
+            }
+          }
+        },
+        "results": {
+          "locator": "Sections 5–7 and appendices, pp. 25–44",
+          "support": "Land, subsidy and carbon counterfactuals with robustness",
+          "facts": {
+            "subsidies": {
+              "kind": "modeled",
+              "value": 16,
+              "unit": "percent",
+              "denominator": "total emissions under current agricultural subsidies",
+              "performed": true
+            },
+            "parity": {
+              "kind": "modeled",
+              "value": -14,
+              "unit": "percent",
+              "denominator": "emissions under equal agricultural and forest subsidy treatment",
+              "performed": true
+            }
+          }
+        }
+      },
+      "access": {
+        "httpStatus": 200,
+        "downloadedAt": "2026-12-18",
+        "fullTextReviewed": true,
+        "reviewedAt": "2026-12-18",
+        "scope": "Complete working-paper PDF inspected"
+      }
+    },
+    "nber-36128": {
+      "url": "https://www.nber.org/system/files/working_papers/w36128/w36128.pdf",
+      "title": "The Effects of Exposure to Waterborne Lead on AFQT Scores",
+      "version": "NBER Working Paper 36128, December 2026 PDF",
+      "publicationStatus": "preliminary working paper",
+      "sha256": "98e89607681dc0822f7ab00ac8f638810ce84c1fdcce6959f6cab665ee1308c1",
+      "passages": {
+        "design": {
+          "locator": "Introduction and Sections 2–5, pp. 1–25",
+          "support": "Lead-pipe by extreme-pH interaction design, samples and mechanism checks",
+          "facts": {
+            "design": {
+              "kind": "causal",
+              "performed": true
+            },
+            "sample": {
+              "kind": "descriptive",
+              "value": 6.44,
+              "unit": "million applicants",
+              "denominator": "full military applicant file",
+              "performed": true
+            }
+          }
+        },
+        "results": {
+          "locator": "Sections 6–8 and appendices, pp. 26–53",
+          "support": "AFQT estimates, earnings mapping, MVPF and robustness",
+          "facts": {
+            "afqt": {
+              "kind": "causal",
+              "value": -1.286,
+              "unit": "AFQT percentiles",
+              "denominator": "preferred IPW interaction estimate",
+              "performed": true
+            },
+            "earnings": {
+              "kind": "calculated",
+              "value": 58913,
+              "unit": "US dollars",
+              "denominator": "lifetime earnings per exposed person",
+              "performed": true
+            },
+            "mvpf": {
+              "kind": "calculated",
+              "value": 2.96,
+              "unit": "ratio",
+              "denominator": "preferred replacement-policy calculation",
+              "performed": true
+            }
+          }
+        }
+      },
+      "access": {
+        "httpStatus": 200,
+        "downloadedAt": "2026-12-18",
+        "fullTextReviewed": true,
+        "reviewedAt": "2026-12-18",
+        "scope": "Complete working-paper PDF inspected"
+      }
+    },
+    "nber-36117": {
+      "url": "https://www.nber.org/system/files/working_papers/w36117/w36117.pdf",
+      "title": "Rare Earth Supply Chains: Predatory Pricing for Strategic Dominance",
+      "version": "NBER Working Paper 36117, December 2026 PDF",
+      "publicationStatus": "preliminary working paper",
+      "sha256": "2879a4568195feecef4734eb756c0228273990dd275495eb79d1b95ca8cf783c",
+      "passages": {
+        "design": {
+          "locator": "Abstract, Introduction and Sections 2–5, pp. 1–48",
+          "support": "Vertical supply-chain model, confidential data and IV discipline",
+          "facts": {
+            "design": {
+              "kind": "modeled",
+              "performed": true
+            }
+          }
+        },
+        "results": {
+          "locator": "Sections 6–9 and appendices, pp. 49–109",
+          "support": "Entry, production-floor, export-restriction and diversification counterfactuals",
+          "facts": {
+            "entry": {
+              "kind": "modeled",
+              "value": 0.01,
+              "unit": "percent",
+              "denominator": "maximum U.S. welfare gain after entry",
+              "performed": true
+            },
+            "deterrence": {
+              "kind": "modeled",
+              "value": 0.13,
+              "unit": "percent",
+              "denominator": "U.S. welfare gain just below entry threshold",
+              "performed": true
+            }
+          }
+        }
+      },
+      "access": {
+        "httpStatus": 200,
+        "downloadedAt": "2026-12-18",
+        "fullTextReviewed": true,
+        "reviewedAt": "2026-12-18",
+        "scope": "Complete working-paper PDF inspected"
+      }
+    },
+    "iea-employment-2026": {
+      "url": "https://iea.blob.core.windows.net/assets/3f4b59f6-f1ac-4d81-91a4-8ddbeff9a936/WorldEnergyEmployment2026.pdf",
+      "title": "World Energy Employment 2026",
+      "version": "IEA World Energy Employment 2026, 15 December 2026 PDF",
+      "publicationStatus": "official institutional report",
+      "sha256": "28de1aad950a4666ede826e3b5141b6c7819035865cf7329e72c75195d0958e0",
+      "passages": {
+        "design": {
+          "locator": "Executive summary and Methodology, pp. 9–18 and 137–155",
+          "support": "Employment estimation method, revisions and survey scope",
+          "facts": {
+            "jobs": {
+              "kind": "descriptive",
+              "value": 78.2,
+              "unit": "million FTE jobs",
+              "denominator": "global energy employment in 2025",
+              "performed": true
+            },
+            "survey": {
+              "kind": "descriptive",
+              "value": 750,
+              "unit": "responses",
+              "denominator": "four targeted surveys",
+              "performed": true
+            }
+          }
+        },
+        "results": {
+          "locator": "Executive summary and Chapters 1–5, pp. 9–136",
+          "support": "Employment growth, electricity jobs and shortage evidence",
+          "facts": {
+            "shortage": {
+              "kind": "descriptive",
+              "value": 60,
+              "unit": "percent",
+              "denominator": "approximately, surveyed firms reporting shortages",
+              "performed": true
+            },
+            "electricity": {
+              "kind": "descriptive",
+              "value": 5.7,
+              "unit": "percent",
+              "denominator": "electricity-related employment growth in 2025",
+              "performed": true
+            }
+          }
+        }
+      },
+      "access": {
+        "httpStatus": 200,
+        "downloadedAt": "2026-12-18",
+        "fullTextReviewed": true,
+        "reviewedAt": "2026-12-18",
+        "scope": "Complete official-report PDF inspected"
+      }
+    },
+    "iea-renewables-pledge-2026": {
+      "url": "https://iea.blob.core.windows.net/assets/2e56ae40-a934-4f41-ae87-d6ec38e3d7ff/COP28TriplingRenewableCapacityPledge2026_Update.pdf",
+      "title": "COP28 Tripling Renewable Capacity Pledge 2026: Update",
+      "version": "IEA update, 18 December 2026 PDF",
+      "publicationStatus": "official institutional report",
+      "sha256": "6f82e4794eb2f0f161612f252577e9913e951429fa2290e8df2609e4eab3b30a",
+      "passages": {
+        "design": {
+          "locator": "Executive summary and methodology notes, pp. 3–7 and 20–23",
+          "support": "191-country NDC and target inventory with cutoff dates",
+          "facts": {
+            "countries": {
+              "kind": "descriptive",
+              "value": 191,
+              "unit": "countries",
+              "denominator": "countries assessed",
+              "performed": true
+            }
+          }
+        },
+        "results": {
+          "locator": "Executive summary and Sections 1–3, pp. 3–19",
+          "support": "NDC ambitions, national plans and IEA forecast cases",
+          "facts": {
+            "ndc": {
+              "kind": "descriptive",
+              "value": 1710,
+              "unit": "GW",
+              "denominator": "quantified 2030 NDC ambition",
+              "performed": true
+            },
+            "plans": {
+              "kind": "descriptive",
+              "value": 8292,
+              "unit": "GW",
+              "denominator": "national plans and targets for 2030",
+              "performed": true
+            },
+            "forecast": {
+              "kind": "modeled",
+              "value": 9700,
+              "unit": "GW",
+              "denominator": "IEA main-case 2030 deployment",
+              "performed": true
+            }
+          }
+        }
+      },
+      "access": {
+        "httpStatus": 200,
+        "downloadedAt": "2026-12-18",
+        "fullTextReviewed": true,
+        "reviewedAt": "2026-12-18",
+        "scope": "Complete official-report PDF inspected"
+      }
     }
   },
   "readings": {
@@ -14658,7 +14926,1307 @@
           }
         }
       ]
+    },
+    "2026-12-18-land-carbon": {
+      "edition": "2026-12-18",
+      "components": [
+        {
+          "id": "entry-head",
+          "sha256": "e7d1a7a53f4a39ee4398c70272cf7b429fd0108437ee571df431ac3aeb9c1f0b",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36119",
+              "passage": "results",
+              "sha256": "f415e04e69e3115d05aa694c7c7a667a19d04dc2844016485d7dfe8e54b7cc98"
+            }
+          ],
+          "mapping": "This entry-head component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Structural land-allocation and carbon results are calibrated counterfactuals, not causal policy estimates."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "reading-deck",
+          "sha256": "e67ef996ed930ea1ddd6906738d170005f7b0560aa3f2552bae0fb756e23795f",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36119",
+              "passage": "results",
+              "sha256": "f415e04e69e3115d05aa694c7c7a667a19d04dc2844016485d7dfe8e54b7cc98"
+            }
+          ],
+          "mapping": "This reading-deck component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Structural land-allocation and carbon results are calibrated counterfactuals, not causal policy estimates."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "finding",
+          "sha256": "e67ef996ed930ea1ddd6906738d170005f7b0560aa3f2552bae0fb756e23795f",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36119",
+              "passage": "results",
+              "sha256": "f415e04e69e3115d05aa694c7c7a667a19d04dc2844016485d7dfe8e54b7cc98"
+            }
+          ],
+          "mapping": "This finding component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Structural land-allocation and carbon results are calibrated counterfactuals, not causal policy estimates."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "analysis-01",
+          "sha256": "aa3748b1a35c63f4724e6efb122226a86545af0eaf90c48c590ac6a8ad868d76",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36119",
+              "passage": "results",
+              "sha256": "f415e04e69e3115d05aa694c7c7a667a19d04dc2844016485d7dfe8e54b7cc98"
+            }
+          ],
+          "mapping": "This analysis-01 component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Structural land-allocation and carbon results are calibrated counterfactuals, not causal policy estimates."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "ll-argument",
+          "sha256": "0d1dbfef6d7bd93088cb536619ca5c2e7306356d02008cc24ae4ecadb7c64410",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36119",
+              "passage": "results",
+              "sha256": "f415e04e69e3115d05aa694c7c7a667a19d04dc2844016485d7dfe8e54b7cc98"
+            }
+          ],
+          "mapping": "This ll-argument component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Structural land-allocation and carbon results are calibrated counterfactuals, not causal policy estimates."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "long-view",
+          "sha256": "86d9ff6c673bef098191e33436da500c0b1c4e83b3aea34bc33351aadb122548",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36119",
+              "passage": "results",
+              "sha256": "f415e04e69e3115d05aa694c7c7a667a19d04dc2844016485d7dfe8e54b7cc98"
+            }
+          ],
+          "mapping": "This long-view component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Structural land-allocation and carbon results are calibrated counterfactuals, not causal policy estimates."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "analysis-02",
+          "sha256": "fa9e3b75b84ac2546e4d99772456e5110801a211b16d9f08d1a8f160ff1a55b8",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36119",
+              "passage": "results",
+              "sha256": "f415e04e69e3115d05aa694c7c7a667a19d04dc2844016485d7dfe8e54b7cc98"
+            }
+          ],
+          "mapping": "This analysis-02 component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Structural land-allocation and carbon results are calibrated counterfactuals, not causal policy estimates."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "mechanism-map",
+          "sha256": "f9724dfaa6a82dd720f64ffab6565d416e5e98ccea07978ad0c5555c62ddff34",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36119",
+              "passage": "results",
+              "sha256": "f415e04e69e3115d05aa694c7c7a667a19d04dc2844016485d7dfe8e54b7cc98"
+            }
+          ],
+          "mapping": "This mechanism-map component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Structural land-allocation and carbon results are calibrated counterfactuals, not causal policy estimates."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "analysis-03",
+          "sha256": "67eccee1d30b43714e1086733b6c5d1e62007a588eb561686cb48eab0025e431",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36119",
+              "passage": "results",
+              "sha256": "f415e04e69e3115d05aa694c7c7a667a19d04dc2844016485d7dfe8e54b7cc98"
+            }
+          ],
+          "mapping": "This analysis-03 component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Structural land-allocation and carbon results are calibrated counterfactuals, not causal policy estimates."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "research-note",
+          "sha256": "a3c2a5b5da2f5a653f26a201786bf572197b8599d1f59706519e70d6a36e786c",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36119",
+              "passage": "results",
+              "sha256": "f415e04e69e3115d05aa694c7c7a667a19d04dc2844016485d7dfe8e54b7cc98"
+            }
+          ],
+          "mapping": "This research-note component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Structural land-allocation and carbon results are calibrated counterfactuals, not causal policy estimates."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        }
+      ]
+    },
+    "2026-12-18-lead-water": {
+      "edition": "2026-12-18",
+      "components": [
+        {
+          "id": "entry-head",
+          "sha256": "d5d44829bfcbfa68d6cbacd0cfebdd2da5329c964d824848dcd37dc014e6ac4d",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36128",
+              "passage": "results",
+              "sha256": "98e89607681dc0822f7ab00ac8f638810ce84c1fdcce6959f6cab665ee1308c1"
+            }
+          ],
+          "mapping": "This entry-head component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "The interaction is an intention-to-treat exposure design; actual dose and childhood residence are imperfectly measured."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "reading-deck",
+          "sha256": "d7fd97da50e951813984ad40751b4edcef9fda1b57d3c0df92c87f5d315f9134",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36128",
+              "passage": "results",
+              "sha256": "98e89607681dc0822f7ab00ac8f638810ce84c1fdcce6959f6cab665ee1308c1"
+            }
+          ],
+          "mapping": "This reading-deck component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "The interaction is an intention-to-treat exposure design; actual dose and childhood residence are imperfectly measured."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "finding",
+          "sha256": "d7fd97da50e951813984ad40751b4edcef9fda1b57d3c0df92c87f5d315f9134",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36128",
+              "passage": "results",
+              "sha256": "98e89607681dc0822f7ab00ac8f638810ce84c1fdcce6959f6cab665ee1308c1"
+            }
+          ],
+          "mapping": "This finding component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "The interaction is an intention-to-treat exposure design; actual dose and childhood residence are imperfectly measured."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "analysis-01",
+          "sha256": "9ab2cd731c12c4d791c347460cc00bb0b8f643874e0a212d0c42339a3a353a12",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36128",
+              "passage": "results",
+              "sha256": "98e89607681dc0822f7ab00ac8f638810ce84c1fdcce6959f6cab665ee1308c1"
+            }
+          ],
+          "mapping": "This analysis-01 component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "The interaction is an intention-to-treat exposure design; actual dose and childhood residence are imperfectly measured."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "ll-argument",
+          "sha256": "029ad8522e69908e6354b74c2dc01be4633f944a5daabe69e49c7fed8516e359",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36128",
+              "passage": "results",
+              "sha256": "98e89607681dc0822f7ab00ac8f638810ce84c1fdcce6959f6cab665ee1308c1"
+            }
+          ],
+          "mapping": "This ll-argument component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "The interaction is an intention-to-treat exposure design; actual dose and childhood residence are imperfectly measured."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "analysis-02",
+          "sha256": "becc5a7c56f9dd6c6e7e75e3320eeced4a09c5621dbe8b3b5417348606d34573",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36128",
+              "passage": "results",
+              "sha256": "98e89607681dc0822f7ab00ac8f638810ce84c1fdcce6959f6cab665ee1308c1"
+            }
+          ],
+          "mapping": "This analysis-02 component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "The interaction is an intention-to-treat exposure design; actual dose and childhood residence are imperfectly measured."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "incidence-ledger",
+          "sha256": "041178908afe5b8f191478c7f5335125b4d9a440e90485f6efd09f27f70500b7",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36128",
+              "passage": "results",
+              "sha256": "98e89607681dc0822f7ab00ac8f638810ce84c1fdcce6959f6cab665ee1308c1"
+            }
+          ],
+          "mapping": "This incidence-ledger component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "The interaction is an intention-to-treat exposure design; actual dose and childhood residence are imperfectly measured."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "assumption-test",
+          "sha256": "e5538988e95a7f0763341aa028d518515396c3e678a8964f6f2f3fd8b199245c",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36128",
+              "passage": "results",
+              "sha256": "98e89607681dc0822f7ab00ac8f638810ce84c1fdcce6959f6cab665ee1308c1"
+            }
+          ],
+          "mapping": "This assumption-test component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "The interaction is an intention-to-treat exposure design; actual dose and childhood residence are imperfectly measured."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "analysis-03",
+          "sha256": "8f60650595b08faa3db481e8f7e44296324bb044bc459327ec5260a4307e7f27",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36128",
+              "passage": "results",
+              "sha256": "98e89607681dc0822f7ab00ac8f638810ce84c1fdcce6959f6cab665ee1308c1"
+            }
+          ],
+          "mapping": "This analysis-03 component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "The interaction is an intention-to-treat exposure design; actual dose and childhood residence are imperfectly measured."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "research-note",
+          "sha256": "abc7a9ba48cec7bcba4c64e3e8f3cfdb7b4a85b64ec0b74f333cd05b460d4fce",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36128",
+              "passage": "results",
+              "sha256": "98e89607681dc0822f7ab00ac8f638810ce84c1fdcce6959f6cab665ee1308c1"
+            }
+          ],
+          "mapping": "This research-note component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "The interaction is an intention-to-treat exposure design; actual dose and childhood residence are imperfectly measured."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "heron-h-2026-12-18-lead-itt",
+          "sha256": "1ad3e1f7a81eaf7b7b25541f709b610860a0b8bd9f74ffb5d235a2cbb498761a",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36128",
+              "passage": "results",
+              "sha256": "98e89607681dc0822f7ab00ac8f638810ce84c1fdcce6959f6cab665ee1308c1"
+            }
+          ],
+          "mapping": "This heron-h-2026-12-18-lead-itt component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "The interaction is an intention-to-treat exposure design; actual dose and childhood residence are imperfectly measured."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        }
+      ]
+    },
+    "2026-12-18-rare-earths": {
+      "edition": "2026-12-18",
+      "components": [
+        {
+          "id": "entry-head",
+          "sha256": "8201c016e72d198c1f2bc5eab09c8290cf0912d31ab093a7023534916732a4f1",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36117",
+              "passage": "results",
+              "sha256": "2879a4568195feecef4734eb756c0228273990dd275495eb79d1b95ca8cf783c"
+            }
+          ],
+          "mapping": "This entry-head component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Entry thresholds and welfare discontinuities depend on calibrated conduct, substitution and fixed costs."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "reading-deck",
+          "sha256": "4310f30a13a0136c919b553193edf9a328d76fb21acac4c49315d40d312f846d",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36117",
+              "passage": "results",
+              "sha256": "2879a4568195feecef4734eb756c0228273990dd275495eb79d1b95ca8cf783c"
+            }
+          ],
+          "mapping": "This reading-deck component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Entry thresholds and welfare discontinuities depend on calibrated conduct, substitution and fixed costs."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "finding",
+          "sha256": "4310f30a13a0136c919b553193edf9a328d76fb21acac4c49315d40d312f846d",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36117",
+              "passage": "results",
+              "sha256": "2879a4568195feecef4734eb756c0228273990dd275495eb79d1b95ca8cf783c"
+            }
+          ],
+          "mapping": "This finding component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Entry thresholds and welfare discontinuities depend on calibrated conduct, substitution and fixed costs."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "analysis-01",
+          "sha256": "708ef3c9d70179021b38e949b6c773b751eaa4d45c66cf1e9f9b183ca92550ff",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36117",
+              "passage": "results",
+              "sha256": "2879a4568195feecef4734eb756c0228273990dd275495eb79d1b95ca8cf783c"
+            }
+          ],
+          "mapping": "This analysis-01 component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Entry thresholds and welfare discontinuities depend on calibrated conduct, substitution and fixed costs."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "ll-argument",
+          "sha256": "dcfc427640e077a19d297e03e4ed4fe77ea6f6f637319add9bd5ec8b656e1afb",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36117",
+              "passage": "results",
+              "sha256": "2879a4568195feecef4734eb756c0228273990dd275495eb79d1b95ca8cf783c"
+            }
+          ],
+          "mapping": "This ll-argument component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Entry thresholds and welfare discontinuities depend on calibrated conduct, substitution and fixed costs."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "decision-margin",
+          "sha256": "aa1ed29e7af2f07222893da06f5994678b71bf475645cbc1445680e18351fd54",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36117",
+              "passage": "results",
+              "sha256": "2879a4568195feecef4734eb756c0228273990dd275495eb79d1b95ca8cf783c"
+            }
+          ],
+          "mapping": "This decision-margin component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Entry thresholds and welfare discontinuities depend on calibrated conduct, substitution and fixed costs."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "analysis-02",
+          "sha256": "9e9643952defb8afd39401a26fd7b04b35fab2e7308c2765d07ab5d22512df99",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36117",
+              "passage": "results",
+              "sha256": "2879a4568195feecef4734eb756c0228273990dd275495eb79d1b95ca8cf783c"
+            }
+          ],
+          "mapping": "This analysis-02 component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Entry thresholds and welfare discontinuities depend on calibrated conduct, substitution and fixed costs."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "mechanism-map",
+          "sha256": "2850f7e49f95af1d870944d5c105a297b90a1324440f295f6ff7ca9c224d5cd5",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "nber-36117",
+              "passage": "results",
+              "sha256": "2879a4568195feecef4734eb756c0228273990dd275495eb79d1b95ca8cf783c"
+            }
+          ],
+          "mapping": "This mechanism-map component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Entry thresholds and welfare discontinuities depend on calibrated conduct, substitution and fixed costs."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "analysis-03",
+          "sha256": "5b4356bf327cc3c023666b1945653a874840dc49b48d2be2f8e578c108ff4dd5",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36117",
+              "passage": "results",
+              "sha256": "2879a4568195feecef4734eb756c0228273990dd275495eb79d1b95ca8cf783c"
+            }
+          ],
+          "mapping": "This analysis-03 component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Entry thresholds and welfare discontinuities depend on calibrated conduct, substitution and fixed costs."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "research-note",
+          "sha256": "d542642a4b59b8a0dc6a6dd332b295a6009abbe2af409ddeb25bb6b540c2314c",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "nber-36117",
+              "passage": "results",
+              "sha256": "2879a4568195feecef4734eb756c0228273990dd275495eb79d1b95ca8cf783c"
+            }
+          ],
+          "mapping": "This research-note component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Entry thresholds and welfare discontinuities depend on calibrated conduct, substitution and fixed costs."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete preliminary working paper across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        }
+      ]
+    },
+    "2026-12-18-energy-workforce": {
+      "edition": "2026-12-18",
+      "components": [
+        {
+          "id": "entry-head",
+          "sha256": "1c22d661e717dabeb16a2aa249c9dc68957997ff1fae73a81d69938adedbb07b",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "iea-employment-2026",
+              "passage": "results",
+              "sha256": "28de1aad950a4666ede826e3b5141b6c7819035865cf7329e72c75195d0958e0"
+            }
+          ],
+          "mapping": "This entry-head component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Employment totals are modeled and revised; targeted surveys are not population-representative."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete official institutional report across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "reading-deck",
+          "sha256": "f4fa9f5b88422a1c6c64d9e702176e8f1200630481d0af41bb3bf22c7aaaab47",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "iea-employment-2026",
+              "passage": "results",
+              "sha256": "28de1aad950a4666ede826e3b5141b6c7819035865cf7329e72c75195d0958e0"
+            }
+          ],
+          "mapping": "This reading-deck component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Employment totals are modeled and revised; targeted surveys are not population-representative."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete official institutional report across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "finding",
+          "sha256": "f4fa9f5b88422a1c6c64d9e702176e8f1200630481d0af41bb3bf22c7aaaab47",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "iea-employment-2026",
+              "passage": "results",
+              "sha256": "28de1aad950a4666ede826e3b5141b6c7819035865cf7329e72c75195d0958e0"
+            }
+          ],
+          "mapping": "This finding component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Employment totals are modeled and revised; targeted surveys are not population-representative."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete official institutional report across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "analysis-01",
+          "sha256": "bff46f1ba0961bd66f713dd334c5f4e1114c49b7dfb2675ecdd065b70205d748",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "iea-employment-2026",
+              "passage": "results",
+              "sha256": "28de1aad950a4666ede826e3b5141b6c7819035865cf7329e72c75195d0958e0"
+            }
+          ],
+          "mapping": "This analysis-01 component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Employment totals are modeled and revised; targeted surveys are not population-representative."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete official institutional report across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "ll-argument",
+          "sha256": "86fb8f0f4ab19b493ff26fc1f0392c7adb1bae36cb0eaf3074fba9e91071daec",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "iea-employment-2026",
+              "passage": "results",
+              "sha256": "28de1aad950a4666ede826e3b5141b6c7819035865cf7329e72c75195d0958e0"
+            }
+          ],
+          "mapping": "This ll-argument component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Employment totals are modeled and revised; targeted surveys are not population-representative."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete official institutional report across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "analysis-02",
+          "sha256": "5958bff9ed76db64cbef8277dd8029bd5ad9521a416c074c2e974676a72f018f",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "iea-employment-2026",
+              "passage": "results",
+              "sha256": "28de1aad950a4666ede826e3b5141b6c7819035865cf7329e72c75195d0958e0"
+            }
+          ],
+          "mapping": "This analysis-02 component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Employment totals are modeled and revised; targeted surveys are not population-representative."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete official institutional report across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "incidence-ledger",
+          "sha256": "1fcd729a2e2465a0989b788120a9381a307cbb9b13ba07be036ec35cce6030e7",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "iea-employment-2026",
+              "passage": "results",
+              "sha256": "28de1aad950a4666ede826e3b5141b6c7819035865cf7329e72c75195d0958e0"
+            }
+          ],
+          "mapping": "This incidence-ledger component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Employment totals are modeled and revised; targeted surveys are not population-representative."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete official institutional report across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "long-view",
+          "sha256": "7d0169383998c4665af4d2af3fa3eaa778b412c8076d47e5a15649c2c2fa6aa7",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "iea-employment-2026",
+              "passage": "results",
+              "sha256": "28de1aad950a4666ede826e3b5141b6c7819035865cf7329e72c75195d0958e0"
+            }
+          ],
+          "mapping": "This long-view component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Employment totals are modeled and revised; targeted surveys are not population-representative."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete official institutional report across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "analysis-03",
+          "sha256": "5951b40d59684e9fd7f740a6f883f87912a95c33cd323b678bce0c471da38ddf",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "iea-employment-2026",
+              "passage": "results",
+              "sha256": "28de1aad950a4666ede826e3b5141b6c7819035865cf7329e72c75195d0958e0"
+            }
+          ],
+          "mapping": "This analysis-03 component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Employment totals are modeled and revised; targeted surveys are not population-representative."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete official institutional report across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "research-note",
+          "sha256": "d76f21559cbe3821819a5b1b0d886f1700fceed82e1135938d0075940778e8d2",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "iea-employment-2026",
+              "passage": "results",
+              "sha256": "28de1aad950a4666ede826e3b5141b6c7819035865cf7329e72c75195d0958e0"
+            }
+          ],
+          "mapping": "This research-note component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Employment totals are modeled and revised; targeted surveys are not population-representative."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete official institutional report across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        }
+      ]
+    },
+    "2026-12-18-renewable-ambition": {
+      "edition": "2026-12-18",
+      "components": [
+        {
+          "id": "entry-head",
+          "sha256": "c6feb6f151994d932cde227316280607240501f9855e6168aeabc82fce68d0db",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "iea-renewables-pledge-2026",
+              "passage": "results",
+              "sha256": "6f82e4794eb2f0f161612f252577e9913e951429fa2290e8df2609e4eab3b30a"
+            }
+          ],
+          "mapping": "This entry-head component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Commitments, national plans and conditional forecasts are distinct evidence objects."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete official institutional report across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "reading-deck",
+          "sha256": "7d54fb97c34b30b634f328554de4cbe745438f73a2a48fa6032fb004aa77b31c",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "iea-renewables-pledge-2026",
+              "passage": "results",
+              "sha256": "6f82e4794eb2f0f161612f252577e9913e951429fa2290e8df2609e4eab3b30a"
+            }
+          ],
+          "mapping": "This reading-deck component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Commitments, national plans and conditional forecasts are distinct evidence objects."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete official institutional report across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "finding",
+          "sha256": "7d54fb97c34b30b634f328554de4cbe745438f73a2a48fa6032fb004aa77b31c",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "iea-renewables-pledge-2026",
+              "passage": "results",
+              "sha256": "6f82e4794eb2f0f161612f252577e9913e951429fa2290e8df2609e4eab3b30a"
+            }
+          ],
+          "mapping": "This finding component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Commitments, national plans and conditional forecasts are distinct evidence objects."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete official institutional report across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "economic-figures",
+          "sha256": "a923fc4edea1ae9a6a0ddb83b10659afb9b95aea873357a9ffdebb4e0ab519b8",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "iea-renewables-pledge-2026",
+              "passage": "results",
+              "sha256": "6f82e4794eb2f0f161612f252577e9913e951429fa2290e8df2609e4eab3b30a"
+            }
+          ],
+          "mapping": "This economic-figures component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Commitments, national plans and conditional forecasts are distinct evidence objects."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete official institutional report across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "analysis-01",
+          "sha256": "ed35be655388924ef5be029c0d440e89c55097b2ae9248a15576c5fab13a5215",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "iea-renewables-pledge-2026",
+              "passage": "results",
+              "sha256": "6f82e4794eb2f0f161612f252577e9913e951429fa2290e8df2609e4eab3b30a"
+            }
+          ],
+          "mapping": "This analysis-01 component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Commitments, national plans and conditional forecasts are distinct evidence objects."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete official institutional report across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "ll-argument",
+          "sha256": "6a494686a144eaa6392f83bb341a3bb4406bf328366a2170ccbfe47e90d1ba2e",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "iea-renewables-pledge-2026",
+              "passage": "results",
+              "sha256": "6f82e4794eb2f0f161612f252577e9913e951429fa2290e8df2609e4eab3b30a"
+            }
+          ],
+          "mapping": "This ll-argument component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Commitments, national plans and conditional forecasts are distinct evidence objects."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete official institutional report across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "analysis-02",
+          "sha256": "6bdd3d9037cd49f8c49d6023b04232b451ee77a53d4df4414413c54847f211ff",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "iea-renewables-pledge-2026",
+              "passage": "results",
+              "sha256": "6f82e4794eb2f0f161612f252577e9913e951429fa2290e8df2609e4eab3b30a"
+            }
+          ],
+          "mapping": "This analysis-02 component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Commitments, national plans and conditional forecasts are distinct evidence objects."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete official institutional report across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "assumption-test",
+          "sha256": "8ef5e5e7af5983d915e3246aca4e6bcb43cf9d2aa7dbaa6e9c2951e8c84c6369",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "paraphrased",
+          "evidence": [
+            {
+              "document": "iea-renewables-pledge-2026",
+              "passage": "results",
+              "sha256": "6f82e4794eb2f0f161612f252577e9913e951429fa2290e8df2609e4eab3b30a"
+            }
+          ],
+          "mapping": "This assumption-test component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Commitments, national plans and conditional forecasts are distinct evidence objects."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete official institutional report across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "analysis-03",
+          "sha256": "2707411e3911f1d67c6559d7a3b2353543b3ec82ac5128ee2e30600b90cc9bd5",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "iea-renewables-pledge-2026",
+              "passage": "results",
+              "sha256": "6f82e4794eb2f0f161612f252577e9913e951429fa2290e8df2609e4eab3b30a"
+            }
+          ],
+          "mapping": "This analysis-03 component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Commitments, national plans and conditional forecasts are distinct evidence objects."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete official institutional report across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        },
+        {
+          "id": "research-note",
+          "sha256": "bc00b80cf59c1b7449ca9a10a9b32b04a80a6388f57bfcc9c6ed9fcb9e6a39d7",
+          "status": "verified",
+          "scope": "whole-component",
+          "basis": "editorial-interpretation",
+          "evidence": [
+            {
+              "document": "iea-renewables-pledge-2026",
+              "passage": "results",
+              "sha256": "6f82e4794eb2f0f161612f252577e9913e951429fa2290e8df2609e4eab3b30a"
+            }
+          ],
+          "mapping": "This research-note component was checked against the complete cited document; descriptive, causal, modeled and editorial claims are separated in the prose.",
+          "claims": [],
+          "qualifications": [
+            "Commitments, national plans and conditional forecasts are distinct evidence objects."
+          ],
+          "verification": {
+            "reviewer": "Loblolly & Logit editorial review",
+            "reviewedAt": "2026-12-18",
+            "method": "source-and-analysis",
+            "reasoning": "Reviewed the complete official institutional report across question, data or model, identification, estimates or propositions, robustness, limitations and welfare interpretation; checked this component’s claims and numerical statements against the cited passages."
+          }
+        }
+      ]
     }
   },
-  "reviewed": "2026-12-11"
+  "reviewed": "2026-12-18"
 }

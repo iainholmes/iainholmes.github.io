@@ -58,5 +58,10 @@ module.exports=({row,field,inset,flo,gap,join})=>({...module.exports.authored,
  '2026-12-11-reliability':({E,O,Q,N,D,M})=>E+row('reliability-instruments',D(),O,'1.4fr','1fr')+inset('reliability-counterfactuals',M(),'88%')+row('reliability-boundary',N,Q,'1fr','1.35fr'),
  '2026-12-11-coalitions':({E,O,Q,N,M,X})=>row('coalition-opening',E,O,'1.35fr','1fr')+field('coalition-strategy',M()+X(),'gatefold')+row('coalition-effectiveness',N,Q,'1fr','1.35fr'),
  '2026-12-11-fisheries':({E,O,Q,N,G,L})=>flo('fisheries-thermal-path',G(),E+O,'right','56%')+L()+row('fisheries-projection',Q,N,'1.35fr','1fr'),
+ '2026-12-18-land-carbon':({E,O,Q,N,T,G})=>E+flo('land-carbon-horizon',T(),O,'left','57%')+G()+row('land-carbon-boundary',Q,N,'1.35fr','1fr'),
+ '2026-12-18-lead-water':({E,O,Q,N,L,X})=>row('lead-opening',E,O,'1.35fr','1fr')+field('lead-evidence',L()+X(),'open')+row('lead-boundary',Q,N,'1.35fr','1fr'),
+ '2026-12-18-rare-earths':({E,O,Q,N,D,G})=>E+row('rare-choice',D(),O,'1.35fr','1fr')+G()+row('rare-boundary',Q,N,'1.35fr','1fr'),
+ '2026-12-18-energy-workforce':({E,O,Q,N,L,T})=>row('workforce-opening',E,O,'1.35fr','1fr')+field('workforce-capacity',L()+T(),'folio')+row('workforce-boundary',Q,N,'1.35fr','1fr'),
+ '2026-12-18-renewable-ambition':({E,O,Q,N,A,X})=>A+row('renewables-opening',E,O,'1.35fr','1fr')+X()+row('renewables-boundary',Q,N,'1.35fr','1fr'),
 });
 module.exports.authored={};
