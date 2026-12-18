@@ -3855,6 +3855,144 @@ confetti or gamified copy. Verify desktop and ~390px mobile before one coherent 
           "refs": "Breslow & Chatterjee (1999), Applied Statistics; Lumley (2010), Complex Surveys."
         }
       ]
+    },
+    {
+      "no": 21,
+      "date": "2026-12-18",
+      "minutes": 30,
+      "questions": [
+        {
+          "id": "q1",
+          "field": "Econometrics",
+          "kind": "multi",
+          "stem": "<p>A researcher estimates a smooth regression function near the lower boundary of a policy variable's support. She compares local-constant and local-linear estimators and wants valid confidence intervals. Which statements are defensible?</p>",
+          "options": [
+            "Local-linear regression can reduce boundary bias because it fits a slope rather than averaging observations symmetrically where no data exist.",
+            "Choosing a smaller bandwidth always improves mean squared error because it reduces smoothing bias without affecting variance.",
+            "A bandwidth selected for point estimation need not make conventional confidence intervals valid if remaining smoothing bias is large relative to the standard error.",
+            "Robust bias correction can estimate and remove leading bias while adjusting the interval's variance for the correction."
+          ],
+          "correct": [0, 2, 3],
+          "concepts": ["Local polynomial regression", "Boundary bias", "Robust bias correction"],
+          "assistance": "<p>At a support boundary, a kernel window contains observations on only one side of the target. Ask how fitting a local slope changes the extrapolation to the target compared with a weighted local mean.</p><p>Keep point-estimation bandwidth choice separate from inference. Shrinking a bandwidth reduces bias but discards effective observations; explicit bias correction also has sampling variability.</p>",
+          "explanation": "<p><b>(A), (C), and (D) are correct.</b> A local-linear fit adapts to the one-sided design at a boundary and removes the leading design-bias term that troubles a local constant. Bandwidth reduction trades lower smoothing bias for higher variance, so (B) is false. A mean-squared-error-optimal bandwidth may leave bias of the same asymptotic order as the standard error, invalidating an interval centered on the uncorrected estimate. Robust bias correction estimates the leading bias, recenters the statistic, and includes the extra variability from that estimate.</p>",
+          "refs": "Fan & Gijbels (1996), Local Polynomial Modelling and Its Applications; Calonico, Cattaneo & Farrell (2018), Journal of the American Statistical Association."
+        },
+        {
+          "id": "q2",
+          "field": "Microeconomics",
+          "kind": "single",
+          "stem": "<p>A monopolist sells a perfectly durable good to patient consumers whose valuations are privately known. The firm cannot commit to future prices and has negligible marginal cost. What is the central force behind the Coase-conjecture result as offers become very frequent?</p>",
+          "options": [
+            "Consumers buy immediately because durability makes future prices irrelevant.",
+            "Consumers anticipate later price cuts and may wait, limiting the seller's ability to sustain a high initial price.",
+            "The monopolist gains commitment power because it observes all valuations after the first offer.",
+            "Frequent offers eliminate intertemporal substitution and restore the static monopoly price."
+          ],
+          "correct": [1],
+          "concepts": ["Durable-goods monopoly", "Commitment problem", "Coase conjecture"],
+          "assistance": "<p>Compare the seller's desired current price with its incentive after high-valuation consumers have purchased. Once those buyers exit, lowering the price can profitably reach lower valuations.</p><p>Forward-looking consumers understand that future incentive. Their option to wait changes current demand even though the physical product does not depreciate.</p>",
+          "explanation": "<p><b>(B) is correct.</b> Without commitment, the seller wants to lower its price after serving high-value buyers. Patient consumers anticipate this sequence and delay purchases unless the current offer compensates them for giving up the option to wait. As the time between offers shrinks under the classic assumptions, that strategic waiting erodes monopoly power and can push price toward marginal cost. Durability therefore strengthens rather than removes the intertemporal commitment problem; the seller neither learns every valuation automatically nor restores the static monopoly outcome, so (A), (C), and (D) are false.</p>",
+          "refs": "Coase (1972), Journal of Law and Economics; Gul, Sonnenschein & Wilson (1986), Journal of Economic Theory."
+        },
+        {
+          "id": "q3",
+          "field": "Macroeconomics",
+          "kind": "multi",
+          "stem": "<p>A government has issued fixed-rate nominal bonds with long average maturity. An unexpected one-time increase in the price level occurs, while future primary surpluses and real discount rates are initially unchanged. Which statements are defensible?</p>",
+          "options": [
+            "The surprise reduces the real value of outstanding nominal promises and transfers wealth from bondholders to the issuer.",
+            "Long-duration nominal debt can experience a larger valuation change than very short debt because more fixed nominal payments remain exposed.",
+            "Inflation-indexed debt is mechanically devalued by the same proportion because its principal is fixed in nominal terms.",
+            "The fiscal benefit need not persist if investors subsequently demand higher nominal yields when the government rolls over debt."
+          ],
+          "correct": [0, 1, 3],
+          "concepts": ["Nominal government debt", "Debt maturity", "Inflation revaluation"],
+          "assistance": "<p>Write each promised nominal payment in real units by dividing by the price level. A surprise in today's price level changes the real burden of payments that were fixed before the surprise.</p><p>Separate the revaluation of legacy debt from the terms on new borrowing. Indexed principal and future nominal yields respond differently from existing fixed nominal coupons.</p>",
+          "explanation": "<p><b>(A), (B), and (D) are correct.</b> An unanticipated price-level increase lowers the purchasing power of fixed nominal payments, producing a capital loss for creditors and a real liability reduction for the government. With more legacy payments outstanding, longer-duration nominal debt has greater exposure to that revaluation than debt that is almost immediately refinanced. Indexed debt adjusts with the price level, so (C) is false. The initial fiscal gain is a legacy-debt effect; if the surprise changes inflation expectations or credibility, higher yields on rollover can offset it over time.</p>",
+          "refs": "Hall & Sargent (2011), American Economic Review; Sims (2013), American Economic Review."
+        },
+        {
+          "id": "q4",
+          "field": "Resource economics",
+          "kind": "multi",
+          "stem": "<p>Owners of a finite fossil-fuel stock learn that a credible carbon tax will begin five years from now, while extraction before that date remains untaxed. Which statements are consistent with the green-paradox mechanism?</p>",
+          "options": [
+            "The announcement can lower the future net price of extraction and induce owners to move some extraction before the tax begins.",
+            "Earlier extraction is impossible because a future tax affects only consumers after implementation.",
+            "The size and even relevance of acceleration depend on expectations, extraction costs, scarcity rents, market power, and the entire announced policy path.",
+            "An immediate, comprehensive policy or a credible restriction on cumulative extraction can reduce the untaxed window that creates the acceleration incentive."
+          ],
+          "correct": [0, 2, 3],
+          "concepts": ["Green paradox", "Anticipated carbon policy", "Extraction timing"],
+          "assistance": "<p>A resource owner chooses when to convert an underground asset into financial wealth. Compare the discounted after-tax return from extracting just before and just after the announced start date.</p><p>The label describes a possible intertemporal response, not a universal theorem that every climate announcement raises cumulative emissions. Policy coverage and the path of scarcity rents matter.</p>",
+          "explanation": "<p><b>(A), (C), and (D) are correct.</b> A future tax lowers the anticipated producer value of post-policy extraction relative to untaxed extraction, so forward-looking owners may accelerate supply. That response operates through asset values before implementation, making (B) false. Its magnitude depends on resource heterogeneity, costs, expectations, strategic behavior, discounting, and whether the policy changes cumulative demand or merely its timing. Immediate coverage, credible quantity limits, or policies that eliminate the tax-free interval can weaken the incentive to race extraction forward.</p>",
+          "refs": "Sinn (2008), International Tax and Public Finance; Hoel (2011), Scandinavian Journal of Economics."
+        },
+        {
+          "id": "q5",
+          "field": "Causal inference",
+          "kind": "single",
+          "stem": "<p>One state adopts a policy while many states remain untreated. Outcomes are observed for several periods before and after adoption. A synthetic difference-in-differences estimator is proposed. Which description is most accurate?</p>",
+          "options": [
+            "It identifies the effect merely by including state and year fixed effects, so pre-treatment fit is irrelevant.",
+            "It combines unit weights that balance the treated state's pre-treatment path with time weights that reduce sensitivity to persistent level differences, under assumptions supporting the weighted counterfactual.",
+            "It requires every control state to receive a positive weight and forbids an intercept adjustment.",
+            "It is unbiased whenever the treated state has the largest pre-policy outcome, regardless of latent trends."
+          ],
+          "correct": [1],
+          "concepts": ["Synthetic difference-in-differences", "Unit and time weights", "Weighted counterfactual"],
+          "assistance": "<p>Ordinary difference-in-differences relies on an unweighted comparison of changes; synthetic control emphasizes weighted pre-treatment fit. The hybrid uses both unit and time weighting.</p><p>Ask what the weights are designed to balance, and remember that good pre-period fit is evidence about—but not proof of—the counterfactual assumptions.</p>",
+          "explanation": "<p><b>(B) is correct.</b> Synthetic difference-in-differences chooses control-unit weights to reproduce the treated unit's pre-treatment evolution and time weights to balance pre/post comparisons in a way that limits bias from level differences and latent factors. It also permits regularization and an intercept adjustment. Fixed effects alone do not define the estimator, not every control must receive positive weight, and an extreme baseline does not guarantee a valid counterfactual. Thus (A), (C), and (D) mistake implementation details or outcome rank for identification.</p>",
+          "refs": "Arkhangelsky, Athey, Hirshberg, Imbens & Wager (2021), American Economic Review."
+        },
+        {
+          "id": "q6",
+          "field": "Statistics & inference",
+          "kind": "multi",
+          "stem": "<p>A researcher fits a linear regression as a descriptive best linear approximation even though the conditional mean is nonlinear and the error variance changes with covariates. Which statements about heteroskedasticity-consistent sandwich inference are defensible?</p>",
+          "options": [
+            "Under suitable regularity conditions, OLS can converge to the population linear-projection coefficient even when the conditional mean is not exactly linear.",
+            "A heteroskedasticity-consistent covariance estimator can estimate sampling uncertainty around that projection without making the working linear model literally true.",
+            "Robust standard errors transform the projection coefficient into the average causal effect of each regressor.",
+            "The target coefficient can depend on the covariate distribution, so transporting it to a population with different regressor weights may change the estimand."
+          ],
+          "correct": [0, 1, 3],
+          "concepts": ["Model-robust regression", "Sandwich covariance", "Best linear approximation"],
+          "assistance": "<p>Define the target as the coefficient minimizing population mean squared prediction error. That projection exists even when the conditional response curve is not a line.</p><p>Separate three questions: what coefficient OLS targets, how its sampling variance is estimated, and whether that target has a causal interpretation. A variance correction addresses only the second.</p>",
+          "explanation": "<p><b>(A), (B), and (D) are correct.</b> OLS estimates the population least-squares projection under standard sampling and moment conditions, even if the conditional mean is nonlinear. The sandwich covariance accommodates heteroskedasticity and model misspecification for inference about that projection. It cannot create causal identification, so (C) is false. Under misspecification, the projection averages local relationships using the population's regressor distribution; changing that distribution can therefore change the target coefficient itself.</p>",
+          "refs": "White (1980), Econometrica; Buja et al. (2019), Statistical Science."
+        },
+        {
+          "id": "q7",
+          "field": "Environmental economics",
+          "kind": "single",
+          "stem": "<p>An agency transfers a willingness-to-pay estimate for wetland restoration from a published study site to a proposed policy site. Which practice most improves the credibility of the benefit transfer?</p>",
+          "options": [
+            "Use the largest published estimate because conservative transfers systematically understate benefits.",
+            "Adjust for differences in affected population, income, ecological change, substitutes, and study design, and report transfer error or sensitivity rather than treating the source estimate as exact.",
+            "Ignore the quantity and quality of ecological change because willingness to pay is a property of wetlands in general.",
+            "Multiply the per-household estimate by every household nationally regardless of the relevant market extent."
+          ],
+          "correct": [1],
+          "concepts": ["Benefit transfer", "Transfer error", "Policy-site comparability"],
+          "assistance": "<p>A transferred value is conditional on the original population, environmental change, available substitutes, payment setting, and valuation method. Compare those components before scaling.</p><p>Aggregation also requires a defensible affected population and distance or market extent. Uncertainty from moving across contexts does not disappear because the source study was well designed.</p>",
+          "explanation": "<p><b>(B) is correct.</b> Credible transfer begins with similarity in the commodity, baseline, scale of ecological change, population, substitutes, income, geography, and elicitation design. Function transfer or meta-analytic adjustment can make those differences explicit, while sensitivity analysis acknowledges transfer error. Selecting the maximum value, treating all wetlands as equivalent, or aggregating to an unjustified national population ignores the economic object and affected market, so (A), (C), and (D) overstate benefits without evidence.</p>",
+          "refs": "Johnston et al. (2015), Journal of the Association of Environmental and Resource Economists; Rosenberger & Loomis (2017), Benefit Transfer of Outdoor Recreation Use Values."
+        },
+        {
+          "id": "q8",
+          "field": "Empirical research design",
+          "kind": "tf",
+          "stem": "<p>In a cluster-crossover trial, schools alternate between two instructional programs across periods. True or false: randomizing the sequence controls fixed school characteristics, but period effects and carryover from one program into the next period still require design or modeling attention.</p>",
+          "options": ["True", "False"],
+          "correct": [0],
+          "concepts": ["Cluster-crossover trials", "Period effects", "Carryover"],
+          "assistance": "<p>Each school contributes observations under both programs, so stable school-level differences are differenced by design. Now identify what changes between periods even if the assigned program did not.</p><p>A washout period, sequence restrictions, and explicit period or carryover terms address different threats. Random sequence alone cannot erase learning that persists after a program ends.</p>",
+          "explanation": "<p><b>True.</b> Crossover makes each cluster its own comparison and random sequence protects against systematic assignment of stable school traits. Calendar shocks, maturation, secular trends, and period-specific composition can still affect outcomes, so period adjustment remains important. If instruction changes skills or teacher behavior beyond its assigned period, later outcomes may contain carryover from the prior program; washout, longer periods, restricted estimands, or explicit carryover modeling may be needed. Sequence randomization does not make those dynamic effects vanish.</p>",
+          "refs": "Turner, White & Croudace (2007), Statistical Medicine; Arnup et al. (2017), Trials."
+        }
+      ]
     }
   ]
 }
