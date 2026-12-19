@@ -10073,7 +10073,7 @@
       ],
       "layout": {
         "id": "renewable-ambition",
-        "palette": "clay",
+        "palette": "tidal",
         "colorBasis": "Commitments, national plans and deployment forecasts are different objects, and each leaves a different policy gap",
         "rationale": "A source-specific native-flow arrangement keeps evidence, interpretation and limits distinct.",
         "docking": {
