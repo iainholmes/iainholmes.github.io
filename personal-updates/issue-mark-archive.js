@@ -3641,5 +3641,50 @@
     "framing": "Editor's synthesisThe scarce object is often conversion capacityEach reading starts with an apparent stock—land, pipes, mineral deposits, workers or stated gigawatts—and then asks what converts it into an outcome. Farm land must become forest rather than sprawl; safe water requires infrastructure compatible with chemistry; mineral resilience requires refining; capital spending requires skilled trades; renewable ambition requires grids, permits and finance.The economic lesson is to locate the binding margin before choosing an instrument. Subsidies can preserve the wrong land use, a production floor can act through an incumbent’s response, and national targets can exceed the projects a system can connect. Incidence follows the constraint: households bear lead exposure, workers and regions face unequal training access, and consumers bear strategic supply-chain risk.Capacity is not one thing. It is a sequence of physical, institutional and human conversions, and policy moves the bottleneck as often as it removes it.",
     "geometry": "<path d=\"M90 150H240V300H90ZM270 150H510V230H270ZM270 260H510V480H270ZM90 330H240V480H90Z\" fill=\"$ink\"/><path d=\"M165 175V275M115 225H215M300 300L475 440M475 300L300 440\" stroke=\"$support\" stroke-width=\"12\"/><path d=\"M105 400H225\" stroke=\"$accent\" stroke-width=\"24\"/>",
     "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Loblolly &amp; Logit, issue 013: Land, cohorts &amp; time\"><title>Loblolly &amp; Logit · 013 · Land, cohorts &amp; time</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f3f0e6\"/><g><g fill=\"none\" stroke=\"#1f4a3b\" opacity=\".16\"><path d=\"M-20 460Q150 290 300 440T620 410M-20 480Q150 310 300 460T620 430M-20 500Q150 330 300 480T620 450M-20 520Q150 350 300 500T620 470\"/></g><path d=\"M90 150H240V300H90ZM270 150H510V230H270ZM270 260H510V480H270ZM90 330H240V480H90Z\" fill=\"#1f4a3b\"/><path d=\"M165 175V275M115 225H215M300 300L475 440M475 300L300 440\" stroke=\"#e3b456\" stroke-width=\"12\"/><path d=\"M105 400H225\" stroke=\"#b4532e\" stroke-width=\"24\"/></g><path d=\"M42 570H558\" stroke=\"#1f4a3b\" stroke-width=\"2\"/><g fill=\"#1f4a3b\"><text x=\"42\" y=\"634\" font-family=\"Ectros,Georgia,serif\" font-size=\"43\">Loblolly &amp; Logit</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 013 / 2026-12-18</text><text x=\"42\" y=\"740\" font-family=\"Ectros,Georgia,serif\" font-size=\"26\">Land, cohorts &amp; time</text></g></svg>"
+  },
+  "fb:2026-12-18": {
+    "key": "fb",
+    "date": "2026-12-18",
+    "no": "079",
+    "identity": "Field Brief",
+    "theme": "complements",
+    "framing": "Congress sets NASA's next institutional course, the Bank of Japan raises rates to a 31-year high, EPA rewrites heavy-truck compliance, the Senate passes a five-year farm bill and RDU commits more than $200 million to regional aviation infrastructure. Long-lived commitments meet execution risk The five developments create commitments with effects that extend beyond a single budget or news cycle: a national space architecture, a new Japanese rate level, revised truck rules, a five-year agriculture framework and major Triangle airport construction. Each also separates authorization from outcome. NASA still needs appropriations, the Bank of Japan must observe earlier tightening, EPA's modeled savings and emissions require real-world validation, the farm bill requires implementation and RDU's construction does not guarantee airline demand.",
+    "version": 6,
+    "subject": "infrastructure",
+    "composition": "spread-unequal-dialogue-frequency-loop-two-stage-review",
+    "signature": "issue:spread-unequal-dialogue-frequency-loop-two-stage-review",
+    "phrase": "Space policy / capacity & comparison",
+    "seed": 1878949029,
+    "geometry": "<g transform=\"translate(65 115) scale(3.15)\"><path d=\"M12 20H75Q90 20 90 35V75H25Q10 75 10 60Z\" fill=\"none\" stroke=\"$ink\" stroke-width=\"9\"/><circle cx=\"25\" cy=\"75\" r=\"10\" fill=\"$accent\"/><circle cx=\"78\" cy=\"20\" r=\"10\" fill=\"$support\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M5 15H38V48H5ZM62 52H95V85H62Z\" fill=\"$ink\"/><path d=\"M38 31H50V68H62\" fill=\"none\" stroke=\"$accent\" stroke-width=\"8\"/><circle cx=\"50\" cy=\"50\" r=\"8\" fill=\"$support\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"$support\" stroke-width=\"7\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [],
+        "score": 14
+      },
+      {
+        "concept": "enforcement",
+        "storyNumbers": [
+          "03"
+        ],
+        "score": 3
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "risk",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 78,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 079: Space policy / capacity &amp; comparison\"><title>Field Brief · 079 · Space policy / capacity &amp; comparison</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 115) scale(3.15)\"><path d=\"M12 20H75Q90 20 90 35V75H25Q10 75 10 60Z\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><circle cx=\"25\" cy=\"75\" r=\"10\" fill=\"#8a2a36\"/><circle cx=\"78\" cy=\"20\" r=\"10\" fill=\"#c5ad88\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M5 15H38V48H5ZM62 52H95V85H62Z\" fill=\"#221a14\"/><path d=\"M38 31H50V68H62\" fill=\"none\" stroke=\"#8a2a36\" stroke-width=\"8\"/><circle cx=\"50\" cy=\"50\" r=\"8\" fill=\"#c5ad88\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 079 / 2026-12-18</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Space policy / capacity &amp; comparison</text></g></svg>"
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.PeriodicalsMarkArchive=archive;})(typeof window==='object'?window:{});

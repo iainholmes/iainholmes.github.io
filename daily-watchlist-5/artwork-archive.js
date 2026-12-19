@@ -4634,6 +4634,68 @@
         "seed": 3243319407,
         "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"North Carolina hospital-bed applications pass through competition, price and access review\"><title>North Carolina tells hospital-bed reviewers to weigh competition and affordability</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-17-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-17-05)\"><path d=\"M55 105H255V535H55Z\" fill=\"#1b4a6b\"/><path d=\"M95 165H215M95 240H215M95 315H175M95 390H215M95 465H195\" stroke=\"#f4ead7\" stroke-width=\"17\"/><path d=\"M255 320H355\" stroke=\"#c98a12\" stroke-width=\"29\"/><path d=\"M355 85H500V555H355Z\" fill=\"#2c241d\"/><path d=\"M400 150H455M400 230H455M400 310H455M400 390H455M400 470H455\" stroke=\"#f4ead7\" stroke-width=\"16\"/><path d=\"M500 320H590\" stroke=\"#c4452c\" stroke-width=\"29\"/><path d=\"M590 175L670 105L750 175V520H590Z\" fill=\"#1d5f47\"/><path d=\"M625 255H715M625 335H715M625 415H695\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M652 520V450H688V520\" fill=\"#7a1f33\"/><circle cx=\"305\" cy=\"320\" r=\"26\" fill=\"#7c5a3e\"/></g></svg>"
       }
+    },
+    "2026-12-18": {
+      "01": {
+        "version": 2,
+        "date": "2026-12-18",
+        "number": "01",
+        "category": "Technology · space policy",
+        "topic": "government",
+        "title": "Congress sends NASA a $26 billion authorization built around lunar continuity",
+        "composition": "nasa-lunar-authorization",
+        "signature": "plate:nasa-lunar-authorization",
+        "seed": 135329391,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A congressional authorization ledger extends from lunar missions to the International Space Station\"><title>Congress sends NASA a $26 billion authorization built around lunar continuity</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-18-01\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-18-01)\"><path d=\"M55 95H315V545H55Z\" fill=\"#2c241d\"/><path d=\"M95 165H275M95 240H275M95 315H225M95 390H275M95 465H245\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M315 320H405\" stroke=\"#c98a12\" stroke-width=\"30\"/><circle cx=\"485\" cy=\"235\" r=\"88\" fill=\"#1b4a6b\"/><path d=\"M425 235Q485 175 545 235Q485 295 425 235Z\" fill=\"#f4ead7\"/><path d=\"M485 147V95\" stroke=\"#c4452c\" stroke-width=\"22\"/><path d=\"M545 320L645 185L745 320L645 455Z\" fill=\"#7a1f33\"/><path d=\"M605 320H685M645 280V360\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M485 323V505H645\" fill=\"none\" stroke=\"#1d5f47\" stroke-width=\"26\"/></g></svg>"
+      },
+      "02": {
+        "version": 2,
+        "date": "2026-12-18",
+        "number": "02",
+        "category": "Global economy · monetary policy",
+        "topic": "finance",
+        "title": "Bank of Japan raises its policy rate to a 31-year high",
+        "composition": "boj-rate-normalization",
+        "signature": "plate:boj-rate-normalization",
+        "seed": 138060171,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"The Bank of Japan raises its policy-rate step while a divided vote marks the decision\"><title>Bank of Japan raises its policy rate to a 31-year high</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-18-02\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-18-02)\"><path d=\"M55 105V535H745\" stroke=\"#2c241d\" stroke-width=\"20\"/><path d=\"M105 455H245V535H105ZM275 345H415V535H275ZM445 215H585V535H445Z\" fill=\"#1b4a6b\"/><path d=\"M105 415H245M275 305H415M445 175H585\" stroke=\"#7a1f33\" stroke-width=\"25\"/><path d=\"M175 415V355M345 305V245M515 175V115\" stroke=\"#c98a12\" stroke-width=\"22\"/><path d=\"M620 105H745V315H620Z\" fill=\"#2c241d\"/><circle cx=\"660\" cy=\"165\" r=\"17\" fill=\"#1d5f47\"/><circle cx=\"705\" cy=\"165\" r=\"17\" fill=\"#1d5f47\"/><circle cx=\"660\" cy=\"220\" r=\"17\" fill=\"#1d5f47\"/><circle cx=\"705\" cy=\"220\" r=\"17\" fill=\"#c4452c\"/><path d=\"M620 385H745V535H620Z\" fill=\"#f4ead7\" stroke=\"#7c5a3e\" stroke-width=\"18\"/></g></svg>"
+      },
+      "03": {
+        "version": 2,
+        "date": "2026-12-18",
+        "number": "03",
+        "category": "Environment · transport regulation",
+        "topic": "trade",
+        "title": "EPA eases heavy-truck compliance while retaining most projected NOx cuts",
+        "composition": "truck-emissions-rule",
+        "signature": "plate:truck-emissions-rule",
+        "seed": 582507267,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A heavy-truck emissions rule moves warranty, useful-life and DEF requirements through separate compliance lanes\"><title>EPA eases heavy-truck compliance while retaining most projected NOx cuts</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-18-03\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-18-03)\"><path d=\"M55 120H300V500H55Z\" fill=\"#1b4a6b\"/><path d=\"M95 190H260M95 270H260M95 350H220M95 430H260\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M300 310H410\" stroke=\"#c98a12\" stroke-width=\"30\"/><path d=\"M410 85H535V555H410Z\" fill=\"#2c241d\"/><path d=\"M450 150H495M450 230H495M450 310H495M450 390H495M450 470H495\" stroke=\"#f4ead7\" stroke-width=\"16\"/><path d=\"M535 200H745M535 320H745M535 440H745\" stroke=\"#c4452c\" stroke-width=\"28\"/><path d=\"M585 135H705V265H585Z\" fill=\"#1d5f47\"/><path d=\"M585 375H705V505H585Z\" fill=\"#7a1f33\"/><circle cx=\"350\" cy=\"310\" r=\"27\" fill=\"#7c5a3e\"/></g></svg>"
+      },
+      "04": {
+        "version": 2,
+        "date": "2026-12-18",
+        "number": "04",
+        "category": "U.S. policy · agriculture and nutrition",
+        "topic": "government",
+        "title": "Senate passes the first new five-year farm bill since 2018",
+        "composition": "farm-bill-final-passage",
+        "signature": "plate:farm-bill-final-passage",
+        "seed": 4125936629,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A final Senate vote opens five-year agriculture, nutrition and conservation authorities\"><title>Senate passes the first new five-year farm bill since 2018</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-18-04\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-18-04)\"><path d=\"M55 105H280V535H55Z\" fill=\"#2c241d\"/><circle cx=\"105\" cy=\"165\" r=\"17\" fill=\"#1d5f47\"/><circle cx=\"160\" cy=\"165\" r=\"17\" fill=\"#1d5f47\"/><circle cx=\"215\" cy=\"165\" r=\"17\" fill=\"#1d5f47\"/><circle cx=\"105\" cy=\"220\" r=\"17\" fill=\"#1d5f47\"/><circle cx=\"160\" cy=\"220\" r=\"17\" fill=\"#1d5f47\"/><circle cx=\"215\" cy=\"220\" r=\"17\" fill=\"#c4452c\"/><path d=\"M95 310H240M95 380H205M95 450H240\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M280 320H400\" stroke=\"#c98a12\" stroke-width=\"30\"/><circle cx=\"445\" cy=\"320\" r=\"48\" fill=\"#7a1f33\"/><path d=\"M493 280L585 145H745M493 320H745M493 360L585 495H745\" fill=\"none\" stroke=\"#1b4a6b\" stroke-width=\"27\"/><circle cx=\"630\" cy=\"145\" r=\"34\" fill=\"#1d5f47\"/><rect x=\"585\" y=\"270\" width=\"120\" height=\"100\" fill=\"#c98a12\"/><path d=\"M585 495L645 405L705 495Z\" fill=\"#7c5a3e\"/></g></svg>"
+      },
+      "05": {
+        "version": 2,
+        "date": "2026-12-18",
+        "number": "05",
+        "category": "North Carolina · regional infrastructure",
+        "topic": "infrastructure",
+        "title": "RDU commits more than $200 million as Terminal 2 expansion advances",
+        "composition": "rdu-terminal-expansion",
+        "signature": "plate:rdu-terminal-expansion",
+        "seed": 4075401484,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"RDU terminal halls and an airfield work zone expand together under separate capital contracts\"><title>RDU commits more than $200 million as Terminal 2 expansion advances</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-18-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-18-05)\"><path d=\"M55 105H360V535H55Z\" fill=\"#1b4a6b\"/><path d=\"M95 175H320M95 250H320M95 325H260M95 400H320\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M145 535V455M270 535V455\" stroke=\"#2c241d\" stroke-width=\"24\"/><path d=\"M360 320H455\" stroke=\"#c98a12\" stroke-width=\"30\"/><path d=\"M455 105H745V535H455Z\" fill=\"#2c241d\"/><path d=\"M500 145V495M570 145V495M640 145V495M710 145V495\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M465 245H735M465 395H735\" stroke=\"#c4452c\" stroke-width=\"25\"/><path d=\"M520 185L600 120L680 185\" fill=\"none\" stroke=\"#1d5f47\" stroke-width=\"24\"/></g></svg>"
+      }
     }
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.FieldBriefArtworkArchive=archive;})(typeof window==='object'?window:{});
