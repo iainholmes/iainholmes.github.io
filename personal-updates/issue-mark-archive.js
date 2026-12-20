@@ -3686,5 +3686,50 @@
       "recentWindow": 3
     },
     "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 079: Space policy / capacity &amp; comparison\"><title>Field Brief · 079 · Space policy / capacity &amp; comparison</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(65 115) scale(3.15)\"><path d=\"M12 20H75Q90 20 90 35V75H25Q10 75 10 60Z\" fill=\"none\" stroke=\"#221a14\" stroke-width=\"9\"/><circle cx=\"25\" cy=\"75\" r=\"10\" fill=\"#8a2a36\"/><circle cx=\"78\" cy=\"20\" r=\"10\" fill=\"#c5ad88\"/></g><g transform=\"translate(412 365) scale(1.2)\"><path d=\"M5 15H38V48H5ZM62 52H95V85H62Z\" fill=\"#221a14\"/><path d=\"M38 31H50V68H62\" fill=\"none\" stroke=\"#8a2a36\" stroke-width=\"8\"/><circle cx=\"50\" cy=\"50\" r=\"8\" fill=\"#c5ad88\"/></g><path d=\"M65 490H380M420 105V315\" stroke=\"#c5ad88\" stroke-width=\"7\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 079 / 2026-12-18</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Space policy / capacity &amp; comparison</text></g></svg>"
+  },
+  "fb:2026-12-19": {
+    "key": "fb",
+    "date": "2026-12-19",
+    "no": "080",
+    "identity": "Field Brief",
+    "theme": "change",
+    "framing": "Antitrust agencies define reverse acquihires as potentially reportable asset deals, Energy keeps two Indiana coal units available, the New York Fed links demand pressure to higher rates, incoming House leaders set their opening agenda and Apex ends a license-plate camera contract. Policy signals still depend on execution The five developments redraw institutional boundaries: antitrust agencies pull a novel technology deal structure into premerger review, Energy extends emergency control over generation, a central banker reframes inflation pressure, incoming House leaders set their sequence and Apex rejects one surveillance vendor. None settles the underlying outcome. Enforcement will turn on facts and thresholds, coal units may run only when needed, interest rates remain a committee decision, congressional priorities face presidential power and Apex still wants an alternative plate-reader system.",
+    "version": 6,
+    "subject": "evidence",
+    "composition": "spread-facing-measures-provisional-series-aperture-frame",
+    "signature": "issue:spread-facing-measures-provisional-series-aperture-frame",
+    "phrase": "Competition / capability limits",
+    "seed": 1703988556,
+    "geometry": "<g transform=\"translate(60 175) scale(2.4)\"><path d=\"M8 88V12M8 88H95\" stroke=\"$ink\" stroke-width=\"8\"/><path d=\"M20 70L40 52L58 61L82 25\" fill=\"none\" stroke=\"$accent\" stroke-width=\"8\"/><circle cx=\"82\" cy=\"25\" r=\"9\" fill=\"$support\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M5 7H95V93H5ZM27 29V72H73V29Z\" fill=\"$ink\" fill-rule=\"evenodd\"/><path d=\"M40 15V85M60 15V85\" stroke=\"$accent\" stroke-width=\"7\"/></g><path d=\"M315 100V500\" stroke=\"$support\" stroke-width=\"5\"/>",
+    "supportedConcepts": [
+      {
+        "concept": "evidence",
+        "storyNumbers": [
+          "03"
+        ],
+        "score": 3
+      },
+      {
+        "concept": "capacity",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "enforcement",
+        "storyNumbers": [],
+        "score": 2
+      },
+      {
+        "concept": "infrastructure",
+        "storyNumbers": [],
+        "score": 2
+      }
+    ],
+    "originality": {
+      "policy": 2,
+      "compared": 79,
+      "recentWindow": 3
+    },
+    "frozen": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 800\" role=\"img\" aria-label=\"Field Brief, issue 080: Competition / capability limits\"><title>Field Brief · 080 · Competition / capability limits</title><desc>Conceptual issue illustration derived from the current edition’s framing; not a measured result.</desc><rect width=\"600\" height=\"800\" fill=\"#f1e6d0\"/><g><g transform=\"translate(60 175) scale(2.4)\"><path d=\"M8 88V12M8 88H95\" stroke=\"#221a14\" stroke-width=\"8\"/><path d=\"M20 70L40 52L58 61L82 25\" fill=\"none\" stroke=\"#8a2a36\" stroke-width=\"8\"/><circle cx=\"82\" cy=\"25\" r=\"9\" fill=\"#c5ad88\"/></g><g transform=\"translate(345 175) scale(1.95)\"><path d=\"M5 7H95V93H5ZM27 29V72H73V29Z\" fill=\"#221a14\" fill-rule=\"evenodd\"/><path d=\"M40 15V85M60 15V85\" stroke=\"#8a2a36\" stroke-width=\"7\"/></g><path d=\"M315 100V500\" stroke=\"#c5ad88\" stroke-width=\"5\"/></g><path d=\"M42 570H558\" stroke=\"#221a14\" stroke-width=\"2\"/><g fill=\"#221a14\"><text x=\"42\" y=\"634\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"48\">Field Brief</text><text x=\"42\" y=\"683\" font-family=\"IBM Plex Sans Condensed, sans-serif\" font-size=\"19\" letter-spacing=\"2\">ISSUE 080 / 2026-12-19</text><text x=\"42\" y=\"740\" font-family=\"Instrument Serif,Georgia,serif\" font-size=\"26\">Competition / capability limits</text></g></svg>"
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.PeriodicalsMarkArchive=archive;})(typeof window==='object'?window:{});

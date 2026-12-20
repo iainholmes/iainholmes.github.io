@@ -4696,6 +4696,68 @@
         "seed": 4075401484,
         "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"RDU terminal halls and an airfield work zone expand together under separate capital contracts\"><title>RDU commits more than $200 million as Terminal 2 expansion advances</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-18-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-18-05)\"><path d=\"M55 105H360V535H55Z\" fill=\"#1b4a6b\"/><path d=\"M95 175H320M95 250H320M95 325H260M95 400H320\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M145 535V455M270 535V455\" stroke=\"#2c241d\" stroke-width=\"24\"/><path d=\"M360 320H455\" stroke=\"#c98a12\" stroke-width=\"30\"/><path d=\"M455 105H745V535H455Z\" fill=\"#2c241d\"/><path d=\"M500 145V495M570 145V495M640 145V495M710 145V495\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M465 245H735M465 395H735\" stroke=\"#c4452c\" stroke-width=\"25\"/><path d=\"M520 185L600 120L680 185\" fill=\"none\" stroke=\"#1d5f47\" stroke-width=\"24\"/></g></svg>"
       }
+    },
+    "2026-12-19": {
+      "01": {
+        "version": 2,
+        "date": "2026-12-19",
+        "number": "01",
+        "category": "Technology · competition policy",
+        "topic": "government",
+        "title": "DOJ and FTC put reverse acquihires inside the premerger-review system",
+        "composition": "reverse-acquihire-asset-bundle",
+        "signature": "plate:reverse-acquihire-asset-bundle",
+        "seed": 3816256670,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A technology license and employee group converge into one reportable asset transfer\"><title>DOJ and FTC put reverse acquihires inside the premerger-review system</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-19-01\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-19-01)\"><path d=\"M55 105H275V285H55Z\" fill=\"#1b4a6b\"/><path d=\"M95 165H235M95 225H205\" stroke=\"#f4ead7\" stroke-width=\"18\"/><circle cx=\"165\" cy=\"445\" r=\"72\" fill=\"#1d5f47\"/><path d=\"M130 500V465Q165 430 200 465V500\" fill=\"#f4ead7\"/><path d=\"M275 195L405 300M237 445L405 340\" fill=\"none\" stroke=\"#c98a12\" stroke-width=\"29\"/><circle cx=\"445\" cy=\"320\" r=\"58\" fill=\"#7a1f33\"/><path d=\"M503 320H600\" stroke=\"#c4452c\" stroke-width=\"30\"/><path d=\"M600 95H745V545H600Z\" fill=\"#2c241d\"/><path d=\"M640 165H705M640 245H705M640 325H705M640 405H705M640 485H685\" stroke=\"#f4ead7\" stroke-width=\"17\"/></g></svg>"
+      },
+      "02": {
+        "version": 2,
+        "date": "2026-12-19",
+        "number": "02",
+        "category": "Energy · grid reliability",
+        "topic": "energy",
+        "title": "DOE extends an emergency order keeping two Indiana coal units available",
+        "composition": "schahfer-winter-dispatch",
+        "signature": "plate:schahfer-winter-dispatch",
+        "seed": 4270242761,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Two coal units remain available behind a winter emergency dispatch gate\"><title>DOE extends an emergency order keeping two Indiana coal units available</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-19-02\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-19-02)\"><path d=\"M55 430H320V535H55Z\" fill=\"#7c5a3e\"/><path d=\"M105 430V185H165V430M220 430V145H280V430\" fill=\"#2c241d\"/><path d=\"M135 145Q105 105 145 75M250 105Q220 65 260 45\" fill=\"none\" stroke=\"#f4ead7\" stroke-width=\"24\"/><path d=\"M320 320H430\" stroke=\"#c98a12\" stroke-width=\"30\"/><path d=\"M430 85H555V555H430Z\" fill=\"#7a1f33\"/><path d=\"M470 155H515M470 235H515M470 315H515M470 395H515M470 475H515\" stroke=\"#f4ead7\" stroke-width=\"16\"/><path d=\"M555 320H650\" stroke=\"#c4452c\" stroke-width=\"30\"/><path d=\"M650 135H745V505H650Z\" fill=\"#1b4a6b\"/><path d=\"M680 200V450M680 450H720\" stroke=\"#f4ead7\" stroke-width=\"17\"/></g></svg>"
+      },
+      "03": {
+        "version": 2,
+        "date": "2026-12-19",
+        "number": "03",
+        "category": "U.S. economy · monetary policy",
+        "topic": "finance",
+        "title": "New York Fed's Williams says demand-driven inflation may require higher rates",
+        "composition": "ai-inflation-balance",
+        "signature": "plate:ai-inflation-balance",
+        "seed": 2726252690,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"AI-driven demand and productive supply sit on opposite sides of a monetary-policy balance\"><title>New York Fed&#39;s Williams says demand-driven inflation may require higher rates</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-19-03\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-19-03)\"><path d=\"M400 105V525M205 525H595M95 260H705\" stroke=\"#2c241d\" stroke-width=\"28\"/><path d=\"M145 260L70 440H300ZM655 260L500 440H730Z\" fill=\"#1b4a6b\"/><path d=\"M95 440Q185 525 275 440M525 440Q615 525 705 440\" fill=\"#c98a12\"/><path d=\"M285 65H515V165H285Z\" fill=\"#7a1f33\"/><path d=\"M325 100H475M325 135H445\" stroke=\"#f4ead7\" stroke-width=\"15\"/><circle cx=\"185\" cy=\"215\" r=\"30\" fill=\"#1d5f47\"/><path d=\"M565 215H665\" stroke=\"#c4452c\" stroke-width=\"23\"/></g></svg>"
+      },
+      "04": {
+        "version": 2,
+        "date": "2026-12-19",
+        "number": "04",
+        "category": "U.S. policy · congressional agenda",
+        "topic": "government",
+        "title": "Incoming House leaders set a 100-hour agenda for divided government",
+        "composition": "house-agenda-clock",
+        "signature": "plate:house-agenda-clock",
+        "seed": 3226380067,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"A first-100-hours clock opens into a longer congressional agenda\"><title>Incoming House leaders set a 100-hour agenda for divided government</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-19-04\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-19-04)\"><path d=\"M55 105H285V535H55Z\" fill=\"#1b4a6b\"/><path d=\"M95 175H245M95 250H245M95 325H205M95 400H245\" stroke=\"#f4ead7\" stroke-width=\"18\"/><path d=\"M285 320H390\" stroke=\"#c98a12\" stroke-width=\"30\"/><circle cx=\"455\" cy=\"320\" r=\"82\" fill=\"#2c241d\"/><circle cx=\"455\" cy=\"320\" r=\"50\" fill=\"#f4ead7\"/><path d=\"M455 320V280M455 320L490 345\" stroke=\"#c4452c\" stroke-width=\"15\"/><path d=\"M537 285L625 165H745M537 355L625 475H745\" fill=\"none\" stroke=\"#1d5f47\" stroke-width=\"28\"/><path d=\"M625 105H745V225H625ZM625 415H745V535H625Z\" fill=\"#7a1f33\"/></g></svg>"
+      },
+      "05": {
+        "version": 2,
+        "date": "2026-12-19",
+        "number": "05",
+        "category": "North Carolina · municipal technology",
+        "topic": "infrastructure",
+        "title": "Apex votes to remove Flock license-plate cameras after privacy debate",
+        "composition": "apex-alpr-removal",
+        "signature": "plate:apex-alpr-removal",
+        "seed": 3115621372,
+        "frozen": "<svg viewBox=\"0 0 800 640\" role=\"img\" aria-label=\"Apex disconnects a networked plate-reader camera from its vendor contract\"><title>Apex votes to remove Flock license-plate cameras after privacy debate</title><desc>Conceptual linocut illustration, not a measured diagram.</desc><defs><filter id=\"fb-art-2026-12-19-05\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\".018 .11\" numOctaves=\"2\" seed=\"7\" result=\"n\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"n\" scale=\"2.2\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><rect width=\"800\" height=\"640\" fill=\"#dfc7a3\"/><g filter=\"url(#fb-art-2026-12-19-05)\"><path d=\"M55 105H255V535H55Z\" fill=\"#1b4a6b\"/><path d=\"M115 175H195V255H115Z\" fill=\"#2c241d\"/><circle cx=\"155\" cy=\"215\" r=\"23\" fill=\"#f4ead7\"/><path d=\"M155 255V465M95 465H215\" stroke=\"#2c241d\" stroke-width=\"22\"/><path d=\"M255 320H365\" stroke=\"#c98a12\" stroke-width=\"30\"/><path d=\"M365 120L515 270M515 120L365 270\" stroke=\"#7a1f33\" stroke-width=\"30\"/><path d=\"M515 320H600\" stroke=\"#c4452c\" stroke-width=\"29\" stroke-dasharray=\"23 15\"/><path d=\"M600 105H745V535H600Z\" fill=\"#2c241d\"/><path d=\"M640 175H705M640 255H705M640 335H705M640 415H685\" stroke=\"#f4ead7\" stroke-width=\"17\"/></g></svg>"
+      }
     }
   }
 };if(typeof module==='object'&&module.exports)module.exports=archive;else root.FieldBriefArtworkArchive=archive;})(typeof window==='object'?window:{});
